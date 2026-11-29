@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27\n"
+"POT-Creation-Date: 2026-11-29\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -57,6 +57,7 @@ msgid "# Read this first\n"
 "\n"
 "We solve goals in Lean using *Tactics*, and the first tactic we're\n"
 "going to learn is called §8, which proves all theorems of the form §9.\n"
+"The name is short for \"reflexivity\".\n"
 "\n"
 "Prove that §10 by executing the §11 tactic."
 msgstr ""
@@ -444,7 +445,7 @@ msgstr ""
 #. §7: `2 + succ 1 = 4`
 #. §8: `rw [two_eq_succ_one]`
 #. §9: `succ 1 + succ 1 = 4`
-#: Game/Levels/Tutorial/L02rw.lean:141
+#: Game/Levels/Tutorial/L02rw.lean:128
 msgid "## Summary\n"
 "\n"
 "If §0 and there are several §1s in the goal, then\n"
@@ -837,7 +838,7 @@ msgstr ""
 #. §9: `symm at h`
 #. §10: `h`
 #. §11: `5 ≠ 2 + 2`
-#: Game/Levels/Implication/L10one_ne_zero.lean:20
+#: Game/Levels/Implication/L10one_ne_zero.lean:21
 msgid "## Summary\n"
 "\n"
 "The §0 tactic will change a goal or hypothesis of\n"
@@ -913,6 +914,7 @@ msgstr ""
 #. §2: `repeat rw [add_zero]`
 #. §3: `a + 0 + (0 + (0 + 0)) = b + 0 + 0`
 #. §4: `a = b`
+#: Game/Levels/Tutorial/L02rw.lean:112
 #: Game/Levels/Tutorial/L05add_zero.lean:51
 msgid "## Summary\n"
 "\n"
@@ -926,49 +928,6 @@ msgid "## Summary\n"
 "§3\n"
 "into the goal\n"
 "§4."
-msgstr ""
-
-#. §0: `repeat t`
-#. §1: `t`
-#. §2: `repeat rw [add_zero]`
-#. §3: `a + 0 + (0 + (0 + 0)) = b + 0 + 0`
-#. §4: `a = b`
-#. §5: `h : X = Y`
-#. §6: `X`
-#. §7: `nth_rewrite 3 [h]`
-#. §8: `X`
-#. §9: `Y`
-#. §10: `2 + 2 = 4`
-#. §11: `nth_rewrite 2 [two_eq_succ_one]`
-#. §12: `2 + succ 1 = 4`
-#. §13: `rw [two_eq_succ_one]`
-#. §14: `succ 1 + succ 1 = 4`
-#: Game/Levels/Tutorial/L02rw.lean:112
-msgid "## Summary\n"
-"\n"
-"§0 repeatedly applies the tactic §1\n"
-"to the goal. You don't need to use this\n"
-"tactic, it just speeds things up sometimes.\n"
-"\n"
-"## Example\n"
-"\n"
-"§2 will turn the goal\n"
-"§3\n"
-"into the goal\n"
-"§4.\n"
-"\"\n"
-"\n"
-"TacticDoc nth_rewrite \"\n"
-"## Summary\n"
-"\n"
-"If §5 and there are several §6s in the goal, then\n"
-"§7 will just change the third §8 to a §9.\n"
-"\n"
-"## Example\n"
-"\n"
-"If the goal is §10 then §11\n"
-"will change the goal to §12. In contrast, §13\n"
-"will change the goal to §14."
 msgstr ""
 
 #. §0: `0`
@@ -1004,7 +963,7 @@ msgid "## The birth of number.\n"
 "This gives us plenty of numbers to be getting along with.\n"
 "\n"
 "The *proof* that §12 is called §13.\n"
-"Check out the \"012\" tab in the list of lemmas on the right\n"
+"Check out the \"012\" tab under \"Theorems\" on the right\n"
 "for this and other proofs.\n"
 "\n"
 "Let's prove that §14 is the number after the number after zero."
@@ -1253,7 +1212,7 @@ msgid "Can you take it from here? (note: if you try §0 again, it will\n"
 "take you back to where you started!)"
 msgstr ""
 
-#: Game/Levels/Tutorial/L02rw.lean:176
+#: Game/Levels/Tutorial/L02rw.lean:163
 msgid "Can you take it from here? Click on \"Show more help!\" if you need a hint."
 msgstr ""
 
@@ -1266,7 +1225,7 @@ msgstr ""
 #. §1: `rfl`
 #. §2: `rfl`
 #. §3: `rw`
-#: Game/Levels/Tutorial/L01rfl.lean:77
+#: Game/Levels/Tutorial/L01rfl.lean:78
 msgid "Congratulations! You completed your first verified proof!\n"
 "\n"
 "Remember that §0 is a *tactic*. If you ever want information about the §1 tactic,\n"
@@ -1377,7 +1336,7 @@ msgstr ""
 #. §0: `rw [h]`
 #. §1: `y`
 #. §2: `x + 7`
-#: Game/Levels/Tutorial/L02rw.lean:174
+#: Game/Levels/Tutorial/L02rw.lean:161
 msgid "First execute §0 to replace the §1 with §2."
 msgstr ""
 
@@ -1705,9 +1664,17 @@ msgstr ""
 #. right
 #. rfl
 #. ```
+#. §1: `⊢`
+#. §2: `at hx ⊢`
+#. §3: `hx`
+#. §4: `⊢`
+#. §5: `\\|-`
 #: Game/Levels/LessOrEqual/L10le_one.lean:30
 msgid "Here's my proof:\n"
 "§0\n"
+"\n"
+"The §1 in §2 stands for the goal, so that line rewrites\n"
+"in §3 and in the goal at the same time. Type §4 with §5.\n"
 "\n"
 "If you solved this level then you should be fine with the next level!"
 msgstr ""
@@ -1845,7 +1812,7 @@ msgstr ""
 #. §0: $x$
 #. §1: $q$
 #. §2: $37x+q=37x+q.$
-#: Game/Levels/Tutorial/L01rfl.lean:70
+#: Game/Levels/Tutorial/L01rfl.lean:71
 msgid "If §0 and §1 are arbitrary natural numbers, then §2"
 msgstr ""
 
@@ -1861,7 +1828,7 @@ msgstr ""
 #. §1: $y$
 #. §2: $y = x + 7$
 #. §3: $2y = 2(x + 7)$
-#: Game/Levels/Tutorial/L02rw.lean:171
+#: Game/Levels/Tutorial/L02rw.lean:158
 msgid "If §0 and §1 are natural numbers, and §2, then §3."
 msgstr ""
 
@@ -2053,7 +2020,7 @@ msgid "In Advanced Addition World we will prove some basic\n"
 msgstr ""
 
 #. §0: `rfl`
-#: Game/Levels/Tutorial/L01rfl.lean:73
+#: Game/Levels/Tutorial/L01rfl.lean:74
 msgid "In order to use the tactic §0 you can enter it in the text box\n"
 "under the goal and hit \"Execute\"."
 msgstr ""
@@ -2121,7 +2088,7 @@ msgstr ""
 #. §7: $y$
 #. §8: `h`
 #. §9: `rw`
-#: Game/Levels/Tutorial/L02rw.lean:159
+#: Game/Levels/Tutorial/L02rw.lean:146
 msgid "In this level the *goal* is §0 but to help us we\n"
 "have an *assumption* §1 saying that §2. Check that you can see §3 in\n"
 "your list of assumptions. Lean thinks of §4 as being a secret proof of the\n"
@@ -2129,7 +2096,7 @@ msgid "In this level the *goal* is §0 but to help us we\n"
 "\n"
 "Before we can use §6, we have to \"substitute in for §7\".\n"
 "We do this in Lean by *rewriting* the goal with §8,\n"
-"using the §9 tactic."
+"using the §9 tactic. The name is short for \"rewrite\"."
 msgstr ""
 
 #. §0: `a * b = a * c`
@@ -2431,8 +2398,8 @@ msgstr ""
 msgid "Multiplication usually makes a number bigger, but multiplication by zero can make\n"
 "it smaller. Thus many lemmas about inequalities and multiplication need the\n"
 "hypothesis §0. Here is a key lemma that enables us to use this hypothesis.\n"
-"To help us with the proof, we can use the §1 tactic. Click on the tactic's name\n"
-"on the right to see what it does."
+"To help us with the proof, we can use the §1 tactic. The name is short for\n"
+"\"tautology\". Click on the tactic's name on the right to see what it does."
 msgstr ""
 
 #. §0: ```
@@ -2673,7 +2640,7 @@ msgid "Now §0 will change §1 into §2."
 msgstr ""
 
 #. §0: `rfl`
-#: Game/Levels/Tutorial/L02rw.lean:177
+#: Game/Levels/Tutorial/L02rw.lean:164
 msgid "Now §0 will work."
 msgstr ""
 
@@ -2859,7 +2826,7 @@ msgid "So that's the algorithm: now let's use automation to perform it\n"
 "automatically."
 msgstr ""
 
-#. §0: `simp only [add_left_comm, add_comm]`
+#. §0: `simp [add_left_comm, add_comm]`
 #: Game/Levels/Algorithm/L03add_algo2.lean:36
 msgid "Solve this level in one line with §0"
 msgstr ""
@@ -3363,7 +3330,8 @@ msgid "We know §0 is a proof of §1 -- but what\n"
 "\n"
 "The §3 tactic changes a goal §4 to §5, and a goal §6\n"
 "to §7. And §8\n"
-"does the same for a hypothesis §9. We've proved §10 and called\n"
+"does the same for a hypothesis §9. The name is short for \"symmetry\".\n"
+"We've proved §10 and called\n"
 "the proof §11; now try proving §12."
 msgstr ""
 
@@ -3666,7 +3634,7 @@ msgstr ""
 #. exact zero_ne_one
 #. ```
 #. §1: `exact`
-#: Game/Levels/Implication/L10one_ne_zero.lean:47
+#: Game/Levels/Implication/L10one_ne_zero.lean:48
 msgid "What do you think of this two-liner:\n"
 "§0\n"
 "\n"
@@ -3694,10 +3662,10 @@ msgstr ""
 
 #. §0: ```
 #. macro \"simp_add\" : tactic => `(tactic|(
-#.   simp only [add_assoc, add_left_comm, add_comm]))
+#.   simp [add_assoc, add_left_comm, add_comm]))
 #. ```
 #. §1: `simp_add`
-#. §2: `simp only [add_assoc, add_left_comm, add_comm]`
+#. §2: `simp [add_assoc, add_left_comm, add_comm]`
 #. §3: `simp_add`
 #: Game/Levels/Algorithm/L04add_algo3.lean:25
 msgid "You can make your own tactics in Lean.\n"
@@ -3768,7 +3736,7 @@ msgid "You might want to think about whether induction\n"
 msgstr ""
 
 #. §0: `2 + 2 = 4`
-#: Game/Levels/Tutorial/L02rw.lean:180
+#: Game/Levels/Tutorial/L02rw.lean:167
 msgid "You now know enough tactics to prove §0! Let's begin the journey."
 msgstr ""
 
@@ -4308,7 +4276,7 @@ msgstr ""
 #: Game/Levels/Addition/L02succ_add.lean:19
 #: Game/Levels/Multiplication/L08add_mul.lean:15
 #: Game/Levels/Power/L04one_pow.lean:9
-#: Game/Levels/Implication/L10one_ne_zero.lean:39
+#: Game/Levels/Implication/L10one_ne_zero.lean:40
 #: Game/Levels/Algorithm/L01add_left_comm.lean:11
 #: Game/Levels/LessOrEqual/L02zero_le.lean:14
 #: Game/Levels/LessOrEqual/L03le_succ_self.lean:9
@@ -4679,7 +4647,7 @@ msgstr ""
 #: Game/Levels/Implication/L06intro.lean:34
 #: Game/Levels/Implication/L07intro2.lean:14
 #: Game/Levels/Implication/L09zero_ne_succ.lean:33
-#: Game/Levels/Implication/L10one_ne_zero.lean:42
+#: Game/Levels/Implication/L10one_ne_zero.lean:43
 #: Game/Levels/Implication/L11two_add_two_ne_five.lean:17
 #: Game/Levels/Algorithm/L02add_algo1.lean:34
 #: Game/Levels/Algorithm/L06is_zero.lean:51
