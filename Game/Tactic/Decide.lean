@@ -10,7 +10,7 @@ theorem ofNat_succ : (OfNat.ofNat (Nat.succ n) : ℕ) = MyNat.succ (OfNat.ofNat 
 simp call to reduce numerals like `1 + 1` to
 `MyNat.succ (MyNat.succ MyNat.zero)
 -/
-macro "decide" : tactic => `(tactic|(
+macro (priority := high) "decide" : tactic => `(tactic|(
   try simp only [MyNat_decide]
   try decide
 ))

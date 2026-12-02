@@ -20,8 +20,8 @@ end LeftRight
 
 open LeftRight
 
-elab "left" : tactic => do
+elab (priority := high) "left" : tactic => do
   Lean.Elab.Tactic.liftMetaTactic (leftRightMeta `left 0 2)
 
-elab "right" : tactic => do
+elab (priority := high) "right" : tactic => do
   Lean.Elab.Tactic.liftMetaTactic (leftRightMeta `right 1 2)

@@ -19,7 +19,7 @@ Note that the version for this game is somewhat weaker than the real one. For ex
 automatically tries to apply `rfl` afterwards.
 -/
 -- @[inherit_doc Mathlib.Tactic.useSyntax]
-elab (name := MyNat.useSyntax) "use" ppSpace args:term,+ : tactic => do
+elab (name := MyNat.useSyntax) (priority := high) "use" ppSpace args:term,+ : tactic => do
   -- use Mathlib's `use` without any discharger
   let discharger := evalTactic (← `(tactic|skip))
   runUse false discharger args.getElems.toList

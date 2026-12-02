@@ -31,7 +31,7 @@ namespace MyNat
 `rfl` closes goals of the form `A = A`.
 
 Note that the version for this game is somewhat weaker than the real one. -/
-syntax (name := rfl) "rfl" : tactic
+syntax (name := rfl) (priority := high) "rfl" : tactic
 
 @[tactic MyNat.rfl] def evalRfl : Tactic := fun _ =>
   liftMetaTactic fun mvarId => withReducible do
