@@ -17,7 +17,7 @@ open Lean.Meta Lean.Elab.Tactic Lean.Parser.Tactic
 /--
 Modified `rw` tactic. For this game, `rw` works exactly like `rewrite`.
 -/
-syntax (name := rewriteSeq) "rw" (config)? rwRuleSeq (location)? : tactic
+syntax (name := rewriteSeq) (priority := high) "rw" (config)? rwRuleSeq (location)? : tactic
 
 @[tactic MyNat.rewriteSeq] def evalRewriteSeq : Tactic := fun stx => do
   let cfg ← elabRewriteConfig stx[1]

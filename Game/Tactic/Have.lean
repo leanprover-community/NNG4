@@ -25,9 +25,9 @@ namespace Game.Tactic
 
 open Lean Elab.Tactic Meta
 
-syntax "have" Parser.Term.haveIdLhs' : tactic
-syntax "let " Parser.Term.haveIdLhs' : tactic
-syntax "suffices" Parser.Term.haveIdLhs' : tactic
+syntax (priority := high) "have" Parser.Term.haveIdLhs' : tactic
+syntax (priority := high) "let " Parser.Term.haveIdLhs' : tactic
+syntax (priority := high) "suffices" Parser.Term.haveIdLhs' : tactic
 
 open Elab Term in
 def haveLetCore (goal : MVarId) (name : Option Syntax) (bis : Array Syntax)
