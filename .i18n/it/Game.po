@@ -1,5 +1,5 @@
 #
-#
+# Translator:
 # Federico Dal Pio Luogo <dalpio23@gmail.com>, 2024.
 msgid ""
 msgstr ""
