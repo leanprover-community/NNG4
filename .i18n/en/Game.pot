@@ -2383,9 +2383,9 @@ msgstr ""
 #. §0: $a$
 #. §1: $b$
 #. §2: $c$
-#. §3: $(a + b) \\times c = ac + bc$
+#. §3: $(a + b)c = ac + bc$
 #: Game/Levels/Multiplication/L08add_mul.lean:20
-msgid "Multiplication is distributive over addition.\n"
+msgid "Multiplication is distributive over addition on the right.\n"
 "In other words, for all natural numbers §0, §1 and §2, we have\n"
 "§3."
 msgstr ""
