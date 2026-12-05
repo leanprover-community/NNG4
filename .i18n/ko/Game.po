@@ -1,11 +1,13 @@
+# Translator:
+# Won Seong <https://github.com/wonseong-s1>
 msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-19\n"
 "PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: none\n"
+"Last-Translator: Won Seong <https://github.com/wonseong-s1>\n"
+"Language-Team: Korean\n"
 "Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
