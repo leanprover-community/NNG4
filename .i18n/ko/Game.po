@@ -791,7 +791,7 @@ msgstr "`t = 0`인 경우에도 작동하는 쉬운 문제로 몸을 풀어 봅�
 #: Game.Levels.Implication.L07intro2
 msgid ""
 "Let's see if you can use the tactics we've learnt to prove $x+1=y+1\\implies x=y$.\n"
-"Try this one by yourself; if you need help then click on \"Show more help!\"."
+"Try this one by yourself; if you need help then click on \"Next hint\"."
 msgstr "지금까지 배운 택틱들을 사용해 $x+1=y+1\\implies x=y$를 증명해 보세요. 먼저 혼자 시도해 보고, 도움이 필요하면 \"도움말 더 보기!\"를 누르세요."
 
 #: Game.Levels.Implication.L09zero_ne_succ
@@ -3369,7 +3369,7 @@ msgid "Can you take it from here?"
 msgstr "이제부터는 스스로 할 수 있겠나요?"
 
 #: Game.Levels.Tutorial.L02rw
-msgid "Can you take it from here? Click on \"Show more help!\" if you need a hint."
+msgid "Can you take it from here? Click on \"Next hint\" if you need a hint."
 msgstr "이제부터는 스스로 할 수 있겠나요? 힌트가 필요하면 \"도움말 더 보기!\"를 누르세요."
 
 #: Game.Levels.Implication.L04succ_inj
@@ -4528,7 +4528,7 @@ msgid ""
 "you can prove the resulting goal!\n"
 "\n"
 "I've left hidden hints; if you need them, retry from the beginning\n"
-"and click on \"Show more help!\""
+"and click on \"Next hint\""
 msgstr ""
 "제 생각에는 지금까지 가장 어려운 레벨입니다. 팁: `a`가 수라면 `cases a with b`은 `a = 0`와 `a = succ b`의 경우로 나눕니다. 그리고 가정이 결과 목표를 증명할 수 있음을 보장하기 전에는 왼쪽이나 오른쪽을 선택하지 마세요!\n"
 "\n"
@@ -4817,7 +4817,7 @@ msgstr ""
 msgid ""
 "We want to reduce this to a hypothesis `b = 0` and a goal `a * b = 0`,\n"
 "which is logically equivalent but much easier to prove. Remember that `X ≠ 0`\n"
-"is notation for `X = 0 → False`. Click on `Show more help!` if you need hints."
+"is notation for `X = 0 → False`. Click on `Next hint` if you need hints."
 msgstr "이를 가정 `b = 0`와 목표 `a * b = 0`으로 환원하고 싶습니다. 논리적으로 동치지만 훨씬 증명하기 쉽습니다. `X ≠ 0`가 `X = 0 → False`의 표기법이라는 점을 기억하세요. 힌트가 필요하면 `도움말 더 보기!`를 클릭하세요."
 
 #: Game.Levels.AdvMultiplication.L06mul_right_eq_one

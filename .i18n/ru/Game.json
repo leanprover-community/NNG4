@@ -217,7 +217,7 @@
  "Мы хотим доказать §0, но прямо сейчас\nдаже не можем ничего *сформулировать*,\nпотому что ещё не определили сложение.\n\n## Определяем сложение.\n\nКак мы будем прибавлять §1 к произвольному числу §2?\nВ игре есть всего два способа создавать числа: §3\nи следующие числа. Поэтому, чтобы определить §4, нам нужно\nзнать, чему равно §5 и чему равно §6.\nНачнём со сложения с §7.\n\n### Прибавляем 0\n\nЧтобы сложение совпадало с нашей интуицией, мы должны *определить* §8\nкак §9. Обобщение — мы должны определить §10 как §11 для\nлюбого числа §12. Название этого доказательства в Lean — §13.\nНапример, §14 — доказательство §15,\n§16 — доказательство §17, а §18 — доказательство\n§19.\n\nМы пишем §20, то есть двоеточие служит разделителем — `доказательство : высказывание`.",
  "We want to use §0, but we need a hypothesis §1\nwhich we don't have. Yet. Execute §2 (you can type §3 with §4).\nYou'll be asked to\nprove it, and then you'll have a new hypothesis which you can apply\n§5 to.":
  "Мы хотим использовать §0, но нам нужна гипотеза §1,\nкоторой у нас нет. Пока что. Выполни §2 (можно ввести §3 как §4).\nБудет необходимо\nэто доказать, после чего у тебя будет новая гипотеза, к которой ты сможешь применить\n§5.",
- "We want to reduce this to a hypothesis §0 and a goal §1,\nwhich is logically equivalent but much easier to prove. Remember that §2\nis notation for §3. Click on \"Show more help!\" if you need hints.":
+ "We want to reduce this to a hypothesis §0 and a goal §1,\nwhich is logically equivalent but much easier to prove. Remember that §2\nis notation for §3. Click on \"Next hint\" if you need hints.":
  "Мы хотим свести все к гипотезе §0 и цели §1,\nкоторая логически эквивалентна, но доказывается намного проще. Напомню, что §2\n— обозначение для §3. Если нужны подсказки, нажми на «Показать дополнительные подсказки!».",
  "We still can't prove §0 because we have not talked about the\ndefinition of §1. In Lean, §2 is *notation* for §3.\nHere §4 is a generic false proposition, and §5 is Lean's notation\nfor \"implies\". In logic we learn\nthat §6 is false, but §7 is true. Hence\n§8 is the logical opposite of §9.\n\nEven though §10 does not look like an implication,\nyou should treat it as an implication. The next two levels will show you how.\n\n§11 is a goal which you cannot deduce from a consistent set of assumptions!\nSo if your goal is §12 then you had better hope that your hypotheses\nare contradictory, which they are in this level.":
  "Мы всё ещё не можем доказать §0, потому что не говорили об\nопределении §1. В Lean §2 — *обозначение* для §3.\nЗдесь §4 — всегда ложное утверждение, а §5 — обозначение Lean\nдля «следует». В логике мы учим,\nчто §6 — ложь, а §7 — истина. Значит,\n§8 — логическая противоположность §9.\n\nХотя высказывание §10 и не выглядит как импликация,\nобращаться с ним следует именно как с импликацией. Следующие два уровня покажут, каким именно образом.\n\n§11 — цель, которую нельзя вывести из непротиворечивого набора гипотез!\nТак что если твоя цель — §12, то тебе лучше надеяться, что твои гипотезы\nпротиворечивы — а в этом уровне так и есть.",
@@ -267,7 +267,7 @@
  "На этом уровне необходимо доказать *антисимметричность* для §0.\nИными словами, если §1 и §2, то §3.\nЭто самое сложное из всего, что было до сих пор. Удачи!",
  "This lemma would have been easy if we had known that §0. That theorem\n  is called §1 and it is *true*, but unfortunately its proof *uses* both\n  §2 and §3!\n\n  Let's continue on our journey to §4, the proof of §5.":
  "С этой леммой было бы проще, если бы мы могли применять §0. Соответствующая \nтеорема  называется §1 и она *истинна*, но, к сожалению, её доказательство *использует* и\n  §2, и §3!\n\n Давай продолжим наше путешествие к §4 — доказательству §5.",
- "This is I think the toughest level yet. Tips: if §0 is a number\nthen §1 will split into cases §2 and §3.\nAnd don't go left or right until your hypotheses guarantee that\nyou can prove the resulting goal!\n\nI've left hidden hints; if you need them, retry from the beginning\nand click on \"Show more help!\"":
+ "This is I think the toughest level yet. Tips: if §0 is a number\nthen §1 will split into cases §2 and §3.\nAnd don't go left or right until your hypotheses guarantee that\nyou can prove the resulting goal!\n\nI've left hidden hints; if you need them, retry from the beginning\nand click on \"Next hint\"":
  "Мне кажется, этот уровень пока что самый сложный. Подсказки: если §0 — число,\nто §1 разобьёт цель на случаи §2 и §3.\nВыбирай только те подцели, для которых твои гипотезы гарантируют\nвозможность доказательства!\n\nЯ оставил скрытые подсказки; если они нужны, начни заново\nи нажми «Показать дополнительные подсказки!»",
  "The §0 tactic.": "Тактика §0.",
  "The §0 tactic": "Тактика §0",
@@ -435,7 +435,7 @@
  "Многим легко даётся §0, некоторых сбивает с толку §1.\nЕсли тебя это путает, тогда просто рассуждай в прямом порядке.\n\nО тактике §2 можно почитать в её документации, которую можно открыть,\nкликнув по названию в списке справа.",
  "Let's warm up with an easy one, which works even if §0.":
  "Давай разомнёмся на простеньком примере — он работает даже если §0.",
- "Let's see if you can use the tactics we've learnt to prove §0.\nTry this one by yourself; if you need help then click on \"Show more help!\".":
+ "Let's see if you can use the tactics we've learnt to prove §0.\nTry this one by yourself; if you need help then click on \"Next hint\".":
  "Посмотрим, сможешь ли ты с помощью тактик, которые мы выучили, доказать §0.\nПопробуй самостоятельно; если нужна помощь, нажми «Показать дополнительные подсказки!».",
  "Let's now move on to a more efficient approach to questions\ninvolving numerals, such as §0.":
  "Давай теперь применим более эффективный подход к задачам\nс числами, например §0.",
@@ -594,7 +594,7 @@
  "Congratulations! You completed your first verified proof!\n\nRemember that §0 is a *tactic*. If you ever want information about the §1 tactic,\nyou can click on §2 in the list of tactics on the right.\n\nNow click on \"Next\" to learn about the §3 tactic.":
  "Поздравляем с завершением первого верифицированного доказательства!\n\nНапомню, что §0 — *тактика*. Если тебе понадобится информация о тактике §1,\nможно кликнуть на §2 во вкладке «Тактики» справа.\n\nТеперь нажми «Далее», чтобы узнать о тактике §3.",
  "Concretely: §0.": "А именно: §0.",
- "Can you take it from here? Click on \"Show more help!\" if you need a hint.":
+ "Can you take it from here? Click on \"Next hint\" if you need a hint.":
  "Сможешь дальше самостоятельно? Если что — нажми «Показать дополнительные подсказки!».",
  "Can you take it from here? (note: if you try §0 again, it will\ntake you back to where you started!)":
  "Сможешь дальше самостоятельно? (Примечание: если попробуешь §0 ещё раз, \nотправишься обратно, туда, где все началось!)",

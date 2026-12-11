@@ -1070,7 +1070,7 @@ msgstr ""
 #: Game.Levels.Implication.L07intro2
 msgid ""
 "Let's see if you can use the tactics we've learnt to prove §0.\n"
-"Try this one by yourself; if you need help then click on \"Show more help!\"."
+"Try this one by yourself; if you need help then click on \"Next hint\"."
 msgstr ""
 "Mal sehen, ob du die Taktiken, die wir gelernt haben, verwenden kannst, um "
 "§0 zu beweisen.\n"
@@ -3207,12 +3207,12 @@ msgstr ""
 msgid ""
 "We want to reduce this to a hypothesis §0 and a goal §1,\n"
 "which is logically equivalent but much easier to prove. Remember that §2\n"
-"is notation for §3. Click on \"Show more help!\" if you need hints."
+"is notation for §3. Click on \"Next hint\" if you need hints."
 msgstr ""
 "Wir wollen diese Aufgabe auf eine Annahme §0 und ein Ziel §1 zurückführen,\n"
 "was logisch äquivalent, aber viel einfacher zu beweisen ist. Denk daran, "
 "dass §2\n"
-"eine Notation für §3 ist. Klicke auf „Mehr Hilfe“, wenn du Hinweise brauchst."
+"eine Notation für §3 ist. Klicke auf „Nächster Hinweis“, wenn du Hinweise brauchst."
 
 #. §0: `repeat rw [add_zero]`
 #: Game.Levels.Tutorial.L05add_zero
@@ -4888,9 +4888,9 @@ msgstr "x ≤ succ x"
 
 #: Game.Levels.Tutorial.L02rw
 msgid ""
-"Can you take it from here? Click on \"Show more help!\" if you need a hint."
+"Can you take it from here? Click on \"Next hint\" if you need a hint."
 msgstr ""
-"Kommst du ab hier alleine weiter? Klicke auf „Mehr Hilfe“, wenn du einen "
+"Kommst du ab hier alleine weiter? Klicke auf „Nächster Hinweis“, wenn du einen "
 "Tipp brauchst."
 
 #. §0: `contrapose h`
@@ -5985,7 +5985,7 @@ msgid ""
 "you can prove the resulting goal!\n"
 "\n"
 "I've left hidden hints; if you need them, retry from the beginning\n"
-"and click on \"Show more help!\""
+"and click on \"Next hint\""
 msgstr ""
 "Das ist meiner Meinung nach das bisher schwierigste Level. Tipps: Wenn §0 "
 "eine Zahl\n"
@@ -5996,7 +5996,7 @@ msgstr ""
 "\n"
 "Ich habe versteckte Hinweise hinterlassen; wenn du sie brauchst, beginne von "
 "vorn\n"
-"und klicke auf „Mehr Hilfe“."
+"und klicke auf „Nächster Hinweis“."
 
 #. §0: `ℕ`
 #: Game.Levels.LessOrEqual.L08le_total

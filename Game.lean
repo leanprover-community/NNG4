@@ -96,7 +96,7 @@ Alternatively, if you experience issues / bugs you can also open github issues:
 
 "
 
--- Dependency Implication → Power -- `Power` uses `≠` which is introduced in `Implication`
+Dependency Implication → Power -- `Power` uses `≠` which is introduced in `Implication`
 
 /-! Information to be displayed on the servers landing page. -/
 Languages "de" "en" "fr" "it" "ko" "pt-BR" "ru" "uk" "zh"
