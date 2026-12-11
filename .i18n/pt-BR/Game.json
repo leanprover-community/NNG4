@@ -213,7 +213,7 @@
  "Gostaríamos de provar §0 mas neste momento\nnem sequer conseguimos *enunciar* isso\nporque ainda não definimos a adição.\n\n## Definindo a adição.\n\nComo vamos somar §1 a um número arbitrário §2? Bem,\nsó existem duas maneiras de construir números neste jogo: §3\ne sucessores. Então, para definir §4 vamos precisar\nsaber o que é §5 e o que é §6.\nVamos começar somando §7.\n\n### Somando 0\n\nPara que a adição concorde com nossa intuição, devemos *definir* §8\ncomo §9. De modo mais geral, devemos definir §10 como §11 para\nqualquer número §12. O nome dessa prova em Lean é §13.\nPor exemplo, §14 é uma prova de §15,\n§16 é uma prova de §17, e §18 é uma prova\nde §19.\n\nEscrevemos §20, ou seja, `prova : enunciado`.",
  "We want to use §0, but we need a hypothesis §1\nwhich we don't have. Yet. Execute §2 (you can type §3 with §4).\nYou'll be asked to\nprove it, and then you'll have a new hypothesis which you can apply\n§5 to.":
  "Queremos usar §0, mas precisamos de uma hipótese §1\nque não temos. Ainda. Execute §2 (você pode digitar §3 com §4).\nVocê terá que\nprová-la, e então terá uma nova hipótese à qual poderá aplicar\n§5.",
- "We want to reduce this to a hypothesis §0 and a goal §1,\nwhich is logically equivalent but much easier to prove. Remember that §2\nis notation for §3. Click on \"Show more help!\" if you need hints.":
+ "We want to reduce this to a hypothesis §0 and a goal §1,\nwhich is logically equivalent but much easier to prove. Remember that §2\nis notation for §3. Click on \"Next hint\" if you need hints.":
  "Queremos reduzir isso a uma hipótese §0 e um objetivo §1,\nque é logicamente equivalente mas muito mais fácil de provar. Lembre que §2\né notação para §3. Clique em \"Mostrar mais ajuda!\" se precisar de dicas.",
  "We still can't prove §0 because we have not talked about the\ndefinition of §1. In Lean, §2 is *notation* for §3.\nHere §4 is a generic false proposition, and §5 is Lean's notation\nfor \"implies\". In logic we learn\nthat §6 is false, but §7 is true. Hence\n§8 is the logical opposite of §9.\n\nEven though §10 does not look like an implication,\nyou should treat it as an implication. The next two levels will show you how.\n\n§11 is a goal which you cannot deduce from a consistent set of assumptions!\nSo if your goal is §12 then you had better hope that your hypotheses\nare contradictory, which they are in this level.":
  "Ainda não podemos provar §0 porque não falamos sobre a\ndefinição de §1. Em Lean, §2 é *notação* para §3.\nAqui §4 é uma proposição falsa genérica, e §5 é a notação de Lean\npara \"implica\". Em lógica aprendemos\nque §6 é falso, mas §7 é verdadeiro. Logo,\n§8 é o oposto lógico de §9.\n\nMesmo que §10 não pareça uma implicação,\nvocê deve tratá-lo como uma implicação. Os dois próximos níveis vão te mostrar como.\n\n§11 é um objetivo que você não consegue deduzir de um conjunto consistente de hipóteses!\nEntão, se seu objetivo é §12, é melhor torcer para que suas hipóteses\nsejam contraditórias, o que é o caso neste nível.",
@@ -265,7 +265,7 @@
  "Este nível pede que você prove a *antissimetria* de §0.\nEm outras palavras, se §1 e §2 então §3.\nÉ o mais complicado até agora. Boa sorte!",
  "This lemma would have been easy if we had known that §0. That theorem\n  is called §1 and it is *true*, but unfortunately its proof *uses* both\n  §2 and §3!\n\n  Let's continue on our journey to §4, the proof of §5.":
  "Este lema teria sido fácil se soubéssemos que §0. Esse teorema\n  se chama §1 e é *verdadeiro*, mas infelizmente sua prova *usa* tanto\n  §2 quanto §3!\n\n  Vamos continuar nossa jornada rumo a §4, a prova de que §5.",
- "This is I think the toughest level yet. Tips: if §0 is a number\nthen §1 will split into cases §2 and §3.\nAnd don't go left or right until your hypotheses guarantee that\nyou can prove the resulting goal!\n\nI've left hidden hints; if you need them, retry from the beginning\nand click on \"Show more help!\"":
+ "This is I think the toughest level yet. Tips: if §0 is a number\nthen §1 will split into cases §2 and §3.\nAnd don't go left or right until your hypotheses guarantee that\nyou can prove the resulting goal!\n\nI've left hidden hints; if you need them, retry from the beginning\nand click on \"Next hint\"":
  "Este é, eu acho, o nível mais difícil até agora. Dicas: se §0 é um número,\nentão §1 vai dividir em dois casos, §2 e §3.\nE não vá para a esquerda nem para a direita até que suas hipóteses garantam que\nvocê consegue provar o objetivo resultante!\n\nDeixei dicas escondidas; se você precisar delas, recomece do início\ne clique em \"Mostrar mais ajuda!\"",
  "The §0 tactic.": "A tática §0.",
  "The §0 tactic": "A tática §0",
@@ -429,7 +429,7 @@
  "Muita gente acha §0 fácil, mas algumas pessoas acham §1 confuso.\nSe você achar confuso, então argumente para frente.\n\nVocê pode ler mais sobre a tática §2 na documentação dela, que você pode ver\nclicando na tática na lista à direita.",
  "Let's warm up with an easy one, which works even if §0.":
  "Vamos aquecer com um fácil, que vale mesmo se §0.",
- "Let's see if you can use the tactics we've learnt to prove §0.\nTry this one by yourself; if you need help then click on \"Show more help!\".":
+ "Let's see if you can use the tactics we've learnt to prove §0.\nTry this one by yourself; if you need help then click on \"Next hint\".":
  "Vamos ver se você consegue usar as táticas que aprendemos para provar §0.\nTente este sozinho; se precisar de ajuda, clique em \"Mostrar mais ajuda!\".",
  "Let's now move on to a more efficient approach to questions\ninvolving numerals, such as §0.":
  "Vamos agora partir para uma abordagem mais eficiente para questões\nenvolvendo numerais, como §0.",
@@ -590,7 +590,7 @@
  "Congratulations! You completed your first verified proof!\n\nRemember that §0 is a *tactic*. If you ever want information about the §1 tactic,\nyou can click on §2 in the list of tactics on the right.\n\nNow click on \"Next\" to learn about the §3 tactic.":
  "Parabéns! Você completou sua primeira prova verificada!\n\nLembre-se de que §0 é uma *tática*. Se algum dia você quiser informações sobre a tática §1,\npode clicar em §2 na lista de táticas à direita.\n\nAgora clique em \"Próximo\" para aprender sobre a tática §3.",
  "Concretely: §0.": "Concretamente: §0.",
- "Can you take it from here? Click on \"Show more help!\" if you need a hint.":
+ "Can you take it from here? Click on \"Next hint\" if you need a hint.":
  "Consegue seguir daqui? Clique em \"Mostrar mais ajuda!\" se precisar de uma dica.",
  "Can you take it from here? (note: if you try §0 again, it will\ntake you back to where you started!)":
  "Consegue seguir daqui? (nota: se você tentar §0 de novo, ele vai\nte levar de volta para onde você começou!)",

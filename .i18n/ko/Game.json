@@ -297,7 +297,7 @@
  "`2 + 2 = 4`를 증명하고 싶지만, 우리는 아직 덧셈을 정의하지 않았기 때문에 `2+2`의 의미도 명확하지 않습니다.\n\n## 덧셈 정의하기\n\n임의의 수 $x$에 $37$을 어떻게 더할까요? 이 게임에서 수를 만드는 방법은 $0$과 다음수뿐입니다. 따라서 `37 + x`를 정의하려면 `37 + 0`와 `37 + succ x`가 무엇인지 정해야 합니다. 먼저 `0`을 더하는 것부터 시작합시다.\n\n### 0 더하기\n\n덧셈이 우리의 직관과 맞으려면 `37 + 0`을 `37`로 “정의”해야 합니다. 더 일반적으로는 모든 수 `a`에 대해 `a+0`을 `a`로 정의해야 합니다. Lean에서 이 증명의 이름은 `add_zero a`입니다. 예를 들어 `add_zero x`는 `x + 0 = x`의 증명이고, `add_zero 37`은 `37 + 0 = 37`의 증명이며, `add_zero`은 `? + 0 = ?`의 증명입니다.\n\n우리는 `add_zero x : x + 0 = x`처럼 씁니다. 따라서 Lean 코드에서 `statement`의 증명을 `proof`라고 하면, `proof:statement`입니다.",
  "We want to use `le_mul_right`, but we need a hypothesis `x * y ≠ 0`\nwhich we don't have. Yet. Execute `have h2 : x * y ≠ 0` (you can type `≠` with `\\ne`).\nYou'll be asked to\nprove it, and then you'll have a new hypothesis which you can apply\n`le_mul_right` to.":
  "`le_mul_right`를 쓰고 싶지만 필요한 가정 `x * y ≠ 0`이 아직 없습니다. `have h2 : x * y ≠ 0`를 실행하세요(`≠`은 `\\ne`로 입력할 수 있습니다). 그 명제를 증명하라는 목표가 생기고, 증명하고 나면 `le_mul_right`를 적용할 수 있는 새 가정이 생깁니다.",
- "We want to reduce this to a hypothesis `b = 0` and a goal `a * b = 0`,\nwhich is logically equivalent but much easier to prove. Remember that `X ≠ 0`\nis notation for `X = 0 → False`. Click on `Show more help!` if you need hints.":
+ "We want to reduce this to a hypothesis `b = 0` and a goal `a * b = 0`,\nwhich is logically equivalent but much easier to prove. Remember that `X ≠ 0`\nis notation for `X = 0 → False`. Click on `Next hint` if you need hints.":
  "이를 가정 `b = 0`와 목표 `a * b = 0`으로 환원하고 싶습니다. 논리적으로 동치지만 훨씬 증명하기 쉽습니다. `X ≠ 0`가 `X = 0 → False`의 표기법이라는 점을 기억하세요. 힌트가 필요하면 `도움말 더 보기!`를 클릭하세요.",
  "We still can't prove `2 + 2 ≠ 5` because we have not talked about the\ndefinition of `≠`. In Lean, `a ≠ b` is *notation* for `a = b → False`.\nHere `False` is a generic false proposition, and `→` is Lean's notation\nfor \"implies\". In logic we learn\nthat `True → False` is false, but `False → False` is true. Hence\n`X → False` is the logical opposite of `X`.\n\nEven though `a ≠ b` does not look like an implication,\nyou should treat it as an implication. The next two levels will show you how.\n\n`False` is a goal which you cannot deduce from a consistent set of assumptions!\nSo if your goal is `False` then you had better hope that your hypotheses\nare contradictory, which they are in this level.":
  "아직 `2 + 2 ≠ 5`를 증명할 수 없습니다. `≠`의 정의에 대해 이야기하지 않았기 때문입니다.\nLean에서 `a ≠ b`는 `a = b → False`의 *표기법* 입니다. 여기서 `False`는 일반적인\n거짓 명제이고, `→`는 Lean의 \"조건문\" 표기입니다. 논리학을 배웠다면 `True → False`은\n거짓이지만 `False → False`은 참이라고 알고 있을 겁니다. 따라서 `X → False`은 `X`과 논리적으로 정반대입니다.\n\n`a ≠ b`는 겉보기에는 조건문처럼 보이지 않지만 조건문처럼 다뤄야 합니다. 다음 두 레벨에서 방법을 봅니다.\n\n`False`은 모순 없는 가정들에서는 도저히 이끌어낼 수 없는 목표입니다! 그러므로 목표가 `False`라면 가정들이 모순이기를 바라야 하는데, 이 레벨에서는 실제로 그렇습니다.",
@@ -354,7 +354,7 @@
  "이 레벨에서는 $\\leq$의 *반대칭성* 을 증명합니다. 즉 $x \\leq y$이고 $y \\leq x$이면 $x = y$임을 보입니다. 지금까지 중 가장 까다롭습니다. 행운을 빕니다!",
  "This lemma would have been easy if we had known that `x + y = y + x`. That theorem\n  is called `add_comm` and it is *true*, but unfortunately its proof *uses* both\n  `add_zero` and `zero_add`!\n\n  Let's continue on our journey to `add_comm`, the proof of `x + y = y + x`.":
  "`x + y = y + x`를 알고 있었다면 이 정리는 쉬웠을 겁니다. 그 정리는 `add_comm`이라고 하며 실제로 *참* 이지만, 안타깝게도 그 증명은 `add_zero`와 `zero_add`을 모두 사용합니다!\n\n`x + y = y + x`의 증명 `add_comm`를 향한 여정을 계속합시다.",
- "This is I think the toughest level yet. Tips: if `a` is a number\nthen `cases a with b` will split into cases `a = 0` and `a = succ b`.\nAnd don't go left or right until your hypotheses guarantee that\nyou can prove the resulting goal!\n\nI've left hidden hints; if you need them, retry from the beginning\nand click on \"Show more help!\"":
+ "This is I think the toughest level yet. Tips: if `a` is a number\nthen `cases a with b` will split into cases `a = 0` and `a = succ b`.\nAnd don't go left or right until your hypotheses guarantee that\nyou can prove the resulting goal!\n\nI've left hidden hints; if you need them, retry from the beginning\nand click on \"Next hint\"":
  "제 생각에는 지금까지 가장 어려운 레벨입니다. 팁: `a`가 수라면 `cases a with b`은 `a = 0`와 `a = succ b`의 경우로 나눕니다. 그리고 가정이 결과 목표를 증명할 수 있음을 보장하기 전에는 왼쪽이나 오른쪽을 선택하지 마세요!\n\n숨겨 둔 힌트가 있습니다. 필요하면 처음부터 다시 시작하고 \"도움말 더 보기!\"를 누르세요.",
  "The way to start this proof is `induction b with d hd generalizing c`.":
  "이 증명은 `induction b with d hd generalizing c`로 시작해야 합니다.",
@@ -544,7 +544,7 @@
  "많은 사람은 `apply t at h`는 쉽다고 느끼지만 `apply t`은 헷갈려 합니다. 헷갈린다면 그냥 앞에서부터 추론하세요.\n\n`apply` 택틱에 대한 자세한 설명은 오른쪽 택틱 목록에서 클릭해 볼 수 있습니다.",
  "Let's warm up with an easy one, which works even if `t = 0`.":
  "`t = 0`인 경우에도 작동하는 쉬운 문제로 몸을 풀어 봅시다.",
- "Let's see if you can use the tactics we've learnt to prove $x+1=y+1\\implies x=y$.\nTry this one by yourself; if you need help then click on \"Show more help!\".":
+ "Let's see if you can use the tactics we've learnt to prove $x+1=y+1\\implies x=y$.\nTry this one by yourself; if you need help then click on \"Next hint\".":
  "지금까지 배운 택틱들을 사용해 $x+1=y+1\\implies x=y$를 증명해 보세요. 먼저 혼자 시도해 보고, 도움이 필요하면 \"도움말 더 보기!\"를 누르세요.",
  "Let's now move on to a more efficient approach to questions\ninvolving numerals, such as `20 + 20 = 40`.":
  "이제 `20 + 20 = 40` 같은 숫자 관련 문제를 더 효율적으로 푸는 방법으로 넘어갑시다.",
@@ -756,7 +756,7 @@
  "축하합니다! 첫 번째 검증된 증명을 완성했습니다!\n\n`rfl`가 *택틱* 이라는 점을 기억하세요. `rfl` 택틱에 대해 궁금하면 오른쪽 택틱 목록의 `rfl`를 클릭하면 됩니다.\n\n이제 \"Next\"를 눌러 `rw` 택틱을 배워 봅시다.",
  "Concretely: `rw [← succ_eq_add_one] at h`.":
  "구체적으로는 `rw [← succ_eq_add_one] at h`입니다.",
- "Can you take it from here? Click on \"Show more help!\" if you need a hint.":
+ "Can you take it from here? Click on \"Next hint\" if you need a hint.":
  "이제부터는 스스로 할 수 있겠나요? 힌트가 필요하면 \"도움말 더 보기!\"를 누르세요.",
  "Can you take it from here? (note: if you try `contrapose h` again, it will\ntake you back to where you started!)":
  "이제부터는 스스로 할 수 있겠나요? (주의: `contrapose h`를 다시 시도하면 시작 지점으로 돌아옵니다!)",

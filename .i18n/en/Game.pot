@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.36.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27\n"
+"POT-Creation-Date: 2026-12-11\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -1205,13 +1205,13 @@ msgid "Can you take it from here?"
 msgstr ""
 
 #. §0: `contrapose h`
-#: Game/Levels/Algorithm/L07succ_ne_succ.lean:66
+#: Game/Levels/Algorithm/L07succ_ne_succ.lean:65
 msgid "Can you take it from here? (note: if you try §0 again, it will\n"
 "take you back to where you started!)"
 msgstr ""
 
 #: Game/Levels/Tutorial/L02rw.lean:163
-msgid "Can you take it from here? Click on \"Show more help!\" if you need a hint."
+msgid "Can you take it from here? Click on \"Next hint\" if you need a hint."
 msgstr ""
 
 #. §0: `rw [← succ_eq_add_one] at h`
@@ -1946,7 +1946,7 @@ msgstr ""
 #: Game/Levels/Implication/L04succ_inj.lean:52
 #: Game/Levels/Implication/L05succ_inj2.lean:21
 #: Game/Levels/Algorithm/L05pred.lean:38
-#: Game/Levels/Algorithm/L07succ_ne_succ.lean:61
+#: Game/Levels/Algorithm/L07succ_ne_succ.lean:60
 #: Game/Levels/AdvAddition/L05add_right_eq_zero.lean:76
 #: Game/Levels/AdvAddition/L06add_left_eq_zero.lean:19
 #: Game/Levels/LessOrEqual/L09le_of_succ_le_succ.lean:20
@@ -2304,7 +2304,7 @@ msgstr ""
 #. §0: $x+1=y+1\\implies x=y$
 #: Game/Levels/Implication/L07intro2.lean:9
 msgid "Let's see if you can use the tactics we've learnt to prove §0.\n"
-"Try this one by yourself; if you need help then click on \"Show more help!\"."
+"Try this one by yourself; if you need help then click on \"Next hint\"."
 msgstr ""
 
 #. §0: `t = 0`
@@ -2903,7 +2903,7 @@ msgstr ""
 #. §0: `contrapose h`
 #. §1: `succ m = succ n`
 #. §2: `m = n`
-#: Game/Levels/Algorithm/L07succ_ne_succ.lean:63
+#: Game/Levels/Algorithm/L07succ_ne_succ.lean:62
 msgid "Start with §0, to change the goal into its\n"
 "contrapositive, namely a hypothesis of §1 and a goal of §2."
 msgstr ""
@@ -3064,7 +3064,7 @@ msgid "This is I think the toughest level yet. Tips: if §0 is a number\n"
 "you can prove the resulting goal!\n"
 "\n"
 "I've left hidden hints; if you need them, retry from the beginning\n"
-"and click on \"Show more help!\""
+"and click on \"Next hint\""
 msgstr ""
 
 #. §0: `x + y = y + x`
@@ -3434,7 +3434,7 @@ msgstr ""
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:19
 msgid "We want to reduce this to a hypothesis §0 and a goal §1,\n"
 "which is logically equivalent but much easier to prove. Remember that §2\n"
-"is notation for §3. Click on \"Show more help!\" if you need hints."
+"is notation for §3. Click on \"Next hint\" if you need hints."
 msgstr ""
 
 #. §0: `le_mul_right`
@@ -4461,7 +4461,7 @@ msgstr ""
 #: Game/Levels/Multiplication/L01mul_one.lean:40
 #: Game/Levels/Multiplication/L01mul_one.lean:45
 #: Game/Levels/Multiplication/L06two_mul.lean:15
-#: Game/Levels/Algorithm/L07succ_ne_succ.lean:58
+#: Game/Levels/Algorithm/L07succ_ne_succ.lean:57
 msgid "§0 is the proof that §1."
 msgstr ""
 
