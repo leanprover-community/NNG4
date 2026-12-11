@@ -2829,10 +2829,10 @@ msgstr ""
 msgid "Solve this level in one line with §0"
 msgstr ""
 
-#. §0: `c = 0`
-#. §1: `c = succ e`
-#. §2: `cases c with e`
-#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:44
+#. §0: `«{c}» = 0`
+#. §1: `«{c}» = succ e`
+#. §2: `cases «{c}» with e`
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:47
 msgid "Split into cases §0 and §1 with §2."
 msgstr ""
 
@@ -2945,14 +2945,17 @@ msgstr ""
 msgid "The goal in this level is one of our hypotheses. Solve the goal by executing §0."
 msgstr ""
 
-#. §0: `hd`
-#. §1: `c`
-#. §2: `a * d = a * c → d = c`
+#. §0: `«{hd}»`
+#. §1: `?`
+#. §2: `«{a}» * «{d}» = «{a}» * ? → «{d}» = ?`
 #. §3: `apply`
 #. §4: `at`
-#. §5: `a * d = a * ?`
+#. §5: `«{a}» * «{d}» = «{a}» * ?`
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:42
-msgid "The inductive hypothesis §0 is \"For all natural numbers §1, §2\".\n"
+msgid "The inductive hypothesis §0 is\n"
+"\n"
+"> For all natural numbers §1, §2.\n"
+"\n"
 "You can §3 it §4 any hypothesis of the form §5."
 msgstr ""
 
@@ -3037,7 +3040,7 @@ msgstr ""
 msgid "The rfl tactic"
 msgstr ""
 
-#. §0: `induction b with d hd generalizing c`
+#. §0: `induction «{b}» with d hd generalizing «{c}»`
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:31
 msgid "The way to start this proof is §0."
 msgstr ""
@@ -3235,8 +3238,8 @@ msgstr ""
 
 #. §0: `mul_eq_zero`
 #. §1: `tauto`
-#. §2: `a = 0`
-#. §3: `a ≠ 0`
+#. §2: `«{a}» = 0`
+#. §3: `«{a}» ≠ 0`
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:33
 msgid "Use §0 and remember that §1 will solve a goal\n"
 "if there are hypotheses §2 and §3."
@@ -3748,10 +3751,10 @@ msgid "You still don't know which way to go, so do §0."
 msgstr ""
 
 #. §0: `add_right_eq_zero`
-#. §1: `symm at`
+#. §1: `symm at «{hy}»`
 #: Game/Levels/LessOrEqual/L05le_zero.lean:26
 msgid "You want to use §0, which you already\n"
-"proved, but you'll have to start with §1 your hypothesis."
+"proved, but you'll have to start with §1."
 msgstr ""
 
 #. §0: `a = 0`

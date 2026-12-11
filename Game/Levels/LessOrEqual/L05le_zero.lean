@@ -24,7 +24,7 @@ TheoremDoc MyNat.le_zero as "le_zero" in "≤"
 Statement le_zero (x : ℕ) (hx : x ≤ 0) : x = 0 := by
   cases hx with y hy
   Hint (hidden := true) "You want to use `add_right_eq_zero`, which you already
-  proved, but you'll have to start with `symm at` your hypothesis."
+  proved, but you'll have to start with `symm at {hy}`."
   symm at hy
   apply add_right_eq_zero at hy
   exact hy
