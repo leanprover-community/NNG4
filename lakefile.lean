@@ -69,9 +69,6 @@ require "leanprover-community" / mathlib @ git leanVersion
 
 require "leanprover-community" / mathlib @ git leanVersion
 
--- FIXME: temporary
-require "hhu-adam" / i18n @ git "main"
-
 /-!
 # PACKAGE CONFIGURATION
 
