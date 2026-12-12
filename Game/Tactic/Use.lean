@@ -1,3 +1,13 @@
+/-
+Copyright (c) 2022 Arthur Paulino. All rights reserved.
+Released under Apache 2.0 license as described in the file `licenses/LICENSE_MATHLIB_APACHE`.
+Authors: Arthur Paulino, Gabriel Ebner, Kyle Miller
+
+Copied and modified from Mathlib (`Mathlib/Tactic/Use.lean`, tactic `use`).
+
+Modifications by: Jon Eugster
+-/
+
 module
 
 public meta import Mathlib.Tactic.Use

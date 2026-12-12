@@ -1,6 +1,6 @@
 /-
 Copyright (c) 2022 Mario Carneiro. All rights reserved.
-Released under Apache 2.0 license as described in the file LICENSE.
+Released under Apache 2.0 license as described in the file `licenses/LICENSE_MATHLIB_APACHE`.
 Authors: Mario Carneiro
 
 Copied and modified from mathlib (`Mathlib/Tactic/Cases.lean`, tactic `cases'`).
