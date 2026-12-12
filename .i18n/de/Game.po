@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11\n"
+"POT-Creation-Date: 2026-12-12\n"
 "PO-Revision-Date: 2026-10-05 18:31+0200\n"
 "Last-Translator: leo <leonid@ryvkin.eu>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -1861,7 +1861,7 @@ msgstr "Ein Algorithmus für Gleichheit"
 msgid "And finally §0."
 msgstr "Und schließlich §0."
 
-#. §0: `exact h`
+#. §0: `exact «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:68
 msgid ""
 "And now we've deduced what we wanted to prove: the goal is one of our "
@@ -1940,7 +1940,7 @@ msgstr "Kannst du das Ziel jetzt in §0 umwandeln?"
 msgid "Can you take it from here?"
 msgstr "Kommst du ab hier alleine weiter?"
 
-#. §0: `contrapose h`
+#. §0: `contrapose «{h}»`
 #: Game/Levels/Algorithm/L07succ_ne_succ.lean:65
 msgid ""
 "Can you take it from here? (note: if you try §0 again, it will\n"
@@ -1956,7 +1956,7 @@ msgstr ""
 "Kommst du ab hier alleine weiter? Klicke auf „Nächster Hinweis“, wenn du "
 "einen Tipp brauchst."
 
-#. §0: `rw [← succ_eq_add_one] at h`
+#. §0: `rw [← succ_eq_add_one] at «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:62
 msgid "Concretely: §0."
 msgstr "Konkret: §0."
@@ -1983,7 +1983,7 @@ msgstr ""
 "\n"
 "Klicke nun auf „Weiter“, um die Taktik §3 kennenzulernen."
 
-#: Game/Levels/Power/L10FLT.lean:54
+#: Game/Levels/Power/L10FLT.lean:53
 msgid ""
 "Congratulations! You have proved Fermat's Last Theorem!\n"
 "\n"
@@ -2125,15 +2125,15 @@ msgid "Fermat's Last Theorem"
 msgstr "Fermats letzter Satz"
 
 #. §0: `add_comm`
-#. §1: `b`
-#. §2: `d`
+#. §1: `«{b}»`
+#. §2: `«{d}»`
 #: Game/Levels/Algorithm/L02add_algo1.lean:33
 msgid "Finally use a targeted §0 to switch §1 and §2."
 msgstr "Verwende schließlich ein gezieltes §0, um §1 und §2 zu vertauschen."
 
-#. §0: `rw [h]`
-#. §1: `y`
-#. §2: `x + 7`
+#. §0: `rw [«{h}»]`
+#. §1: `«{y}»`
+#. §2: `«{x}» + 7`
 #: Game/Levels/Tutorial/L02rw.lean:161
 msgid "First execute §0 to replace the §1 with §2."
 msgstr "Führe zuerst §0 aus, um §1 durch §2 zu ersetzen."
@@ -2172,7 +2172,7 @@ msgstr "Für alle natürlichen Zahlen §0 gilt §1."
 #. §2: $c$
 #. §3: $n$
 #. §4: $$(a+1)^{n+3}+(b+1)^{n+3}\\not=(c+1)^{n+3}.$$
-#: Game/Levels/Power/L10FLT.lean:44
+#: Game/Levels/Power/L10FLT.lean:43
 msgid ""
 "For all naturals §0 §1 §2 and §3, we have\n"
 "§4"
@@ -2393,9 +2393,9 @@ msgstr ""
 "§21 folgt, ist §22 und dann §23. Dieses Level ist ein Beweis der einen\n"
 "verbleibenden Aufgabe: wenn §24, dann §25."
 
-#. §0: `b = 0`
-#. §1: `b ≠ 0`
-#. §2: `cases b with d`
+#. §0: `«{b}» = 0`
+#. §1: `«{b}» ≠ 0`
+#. §2: `cases «{b}» with d`
 #: Game/Levels/AdvAddition/L05add_right_eq_zero.lean:78
 msgid ""
 "Here we want to deal with the cases §0 and §1 separately,\n"
@@ -3111,7 +3111,7 @@ msgstr ""
 "und danach §6 und §7 vertauschen. Aber das ist einfacher, als du\n"
 "denkst, mit §8."
 
-#. §0: `ha : 0 ≠ 0`
+#. §0: `«{ha}» : 0 ≠ 0`
 #. §1: `tauto`
 #: Game/Levels/AdvMultiplication/L03eq_succ_of_ne_zero.lean:76
 msgid ""
@@ -3403,9 +3403,9 @@ msgstr ""
 "genau eine der Annahmen ist. Sie nimmt den Namen der Annahme als Argument: "
 "§4."
 
-#. §0: `a`
-#. §1: `b`
-#. §2: `c`
+#. §0: `«{a}»`
+#. §1: `«{b}»`
+#. §2: `«{c}»`
 #: Game/Levels/Multiplication/L07mul_add.lean:50
 msgid ""
 "Induction on §0 is the most troublesome, then §1,\n"
@@ -3414,15 +3414,15 @@ msgstr ""
 "Induktion über §0 ist am mühsamsten, dann kommt §1,\n"
 "und §2 ist am einfachsten."
 
-#. §0: `a`
-#. §1: `b`
+#. §0: `«{a}»`
+#. §1: `«{b}»`
 #: Game/Levels/Addition/L03add_comm.lean:25
 msgid "Induction on §0 or §1 -- it's all the same in this one."
 msgstr ""
 "Induktion über §0 oder §1 – in diesem Fall macht es keinen Unterschied."
 
 #. §0: `a`
-#. §1: `+ b`
+#. §1: `+ «{b}»`
 #: Game/Levels/Addition/L02succ_add.lean:33
 msgid ""
 "Induction on §0 will not work here. You are still stuck with an §1.\n"
@@ -3481,10 +3481,10 @@ msgstr ""
 "Dieses Level willst du nicht von Hand lösen.\n"
 "Lass es dir von dem Vereinfacher lösen."
 
-#. §0: `h`
-#. §1: `succ x = succ 3`
+#. §0: `«{h}»`
+#. §1: `succ «{x}» = succ 3`
 #. §2: `succ_inj`
-#. §3: `rw [four_eq_succ_three] at h`
+#. §3: `rw [four_eq_succ_three] at «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:54
 msgid ""
 "Let's first get §0 into the form §1 so we can\n"
@@ -3745,10 +3745,10 @@ msgstr ""
 "Beachte, dass du §0\n"
 "und dann §1 ausführen kannst, um dieses Level in zwei Zeilen zu lösen."
 
-#. §0: `succ a + «{d}»`
-#. §1: `(succ a) + «{d}»`
+#. §0: `succ «{a}» + «{d}»`
+#. §1: `(succ «{a}») + «{d}»`
 #. §2: `succ`
-#: Game/Levels/Addition/L02succ_add.lean:40
+#: Game/Levels/Addition/L02succ_add.lean:39
 msgid ""
 "Note that §0 means §1. Put your cursor\n"
 "on any §2 in the goal or assumptions to see what exactly it's eating."
@@ -3763,7 +3763,7 @@ msgstr "Hinweis: Dieses Lemma wird für den Endgegner nützlich sein!"
 
 #. §0: `1`
 #. §1: `succ 0`
-#. §2: `h`
+#. §2: `«{h}»`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:36
 msgid "Now change §0 to §1 in §2."
 msgstr "Ändere nun §0 zu §1 in §2."
@@ -3793,9 +3793,9 @@ msgstr ""
 "§0 und musst beweisen, dass §1 gilt."
 
 #. §0: `apply`
-#. §1: `apply succ_inj at h`
-#. §2: `h`
-#. §3: `x = 3`
+#. §1: `apply succ_inj at «{h}»`
+#. §2: `«{h}»`
+#. §3: `«{x}» = 3`
 #: Game/Levels/Implication/L04succ_inj.lean:64
 msgid ""
 "Now let's §0 our new theorem. Execute §1\n"
@@ -3805,7 +3805,7 @@ msgstr ""
 "um §2 in einen Beweis von §3 umzuwandeln."
 
 #. §0: `succ_eq_add_one`
-#. §1: `h`
+#. §1: `«{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:58
 msgid ""
 "Now rewrite §0 backwards at §1\n"
@@ -3823,12 +3823,12 @@ msgstr ""
 "Schreibe nun mit §0 rückwärts um, damit das Ziel\n"
 "sich der Annahme angleicht."
 
-#. §0: `cases ha with n hn`
+#. §0: `cases «{ha}» with n hn`
 #: Game/Levels/AdvMultiplication/L04one_le_of_ne_zero.lean:21
 msgid "Now take apart the existence statement with §0."
 msgstr "Zerlege nun die Existenzaussage mit §0."
 
-#. §0: `h2`
+#. §0: `«{h2}»`
 #. §1: `tauto`
 #: Game/Levels/AdvMultiplication/L08mul_eq_zero.lean:23
 msgid ""
@@ -3838,9 +3838,9 @@ msgstr ""
 "Jetzt lässt sich das Ziel allein mit Logik aus §0 herleiten, benutze also "
 "die Taktik §1."
 
-#. §0: `rw [add_left_comm b c]`
-#. §1: `b`
-#. §2: `c`
+#. §0: `rw [add_left_comm «{b}» «{c}»]`
+#. §1: `«{b}»`
+#. §2: `«{c}»`
 #: Game/Levels/Algorithm/L02add_algo1.lean:30
 msgid ""
 "Now use §0 to switch §1 and §2 on the left\n"
@@ -3866,7 +3866,7 @@ msgstr ""
 msgid "Now you can §0"
 msgstr "Jetzt kannst du §0 anwenden"
 
-#. §0: `apply zero_ne_succ at h`
+#. §0: `apply zero_ne_succ at «{h}»`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:38
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:75
 msgid "Now you can §0."
@@ -3913,7 +3913,7 @@ msgstr ""
 "Jetzt musst du herausfinden, welche Zahl du mit §0 angeben sollst. Schau, ob "
 "du von hier aus selbst weiterkommst."
 
-#. §0: `cases h2 with h0 h1`
+#. §0: `cases «{h2}» with h0 h1`
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:80
 msgid ""
 "Now §0 and deal with the two\n"
@@ -3922,12 +3922,12 @@ msgstr ""
 "Nun §0 und behandle die beiden\n"
 "Fälle getrennt."
 
-#. §0: `apply h`
+#. §0: `apply «{h}»`
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:24
 msgid "Now §0 and you can probably take it from here."
 msgstr "Wende jetzt §0 an, und den Rest schaffst du wahrscheinlich allein."
 
-#. §0: `exact h`
+#. §0: `exact «{h}»`
 #: Game/Levels/Implication/L06intro.lean:38
 msgid "Now §0 finishes the job."
 msgstr "Jetzt bringt §0 die Sache zu Ende."
@@ -3946,9 +3946,9 @@ msgstr ""
 "Genauso kannst du auch\n"
 "§3 mit §4 in seine Teile zerlegen."
 
-#. §0: `repeat rw [← succ_eq_add_one] at h`
-#. §1: `h`
-#. §2: `succ x = succ y`
+#. §0: `repeat rw [← succ_eq_add_one] at «{h}»`
+#. §1: `«{h}»`
+#. §2: `succ «{x}» = succ «{y}»`
 #: Game/Levels/Implication/L07intro2.lean:18
 msgid ""
 "Now §0 is the quickest way to\n"
@@ -3963,14 +3963,14 @@ msgstr ""
 msgid "Now §0 so you can §1."
 msgstr "Jetzt §0, sodass du §1 anwenden kannst."
 
-#. §0: `rw [h]`
+#. §0: `rw [«{h}»]`
 #. §1: `rfl`
-#. §2: `exact h`
+#. §2: `exact «{h}»`
 #: Game/Levels/Implication/L07intro2.lean:23
 msgid "Now §0 then §1 works, but §2 is quicker."
 msgstr "§0 und dann §1 funktioniert zwar, aber §2 ist schneller."
 
-#. §0: `apply succ_inj at h`
+#. §0: `apply succ_inj at «{h}»`
 #. §1: `succ`
 #: Game/Levels/Implication/L07intro2.lean:21
 msgid "Now §0 to cancel the §1s."
@@ -4157,13 +4157,13 @@ msgstr ""
 msgid "Ready for the boss level of this world?"
 msgstr "Bereit für den Hauptgegner dieser Welt?"
 
-#. §0: `nth_rewrite 2 [← mul_one a] at h`
+#. §0: `nth_rewrite 2 [← mul_one «{a}»] at «{h}»`
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:20
 msgid "Reduce to the previous lemma with §0"
 msgstr "Führe es mit §0 auf das vorige Lemma zurück"
 
-#. §0: `a + b + c`
-#. §1: `(a + b) + c`
+#. §0: `«{a}» + «{b}» + «{c}»`
+#. §1: `(«{a}» + «{b}») + «{c}»`
 #. §2: `+`
 #: Game/Levels/Addition/L04add_assoc.lean:34
 msgid ""
@@ -4181,11 +4181,11 @@ msgstr ""
 "den Cursor über beide §2-Symbole auf der linken Seite des Ziels, und\n"
 "du wirst sehen, wo die unsichtbaren Klammern sind."
 
-#. §0: `h2`
-#. §1: `x = y → False`
+#. §0: `«{h2}»`
+#. §1: `«{x}» = «{y}» → False`
 #. §2: `apply`
-#. §3: `h2`
-#. §4: `at h1`
+#. §3: `«{h2}»`
+#. §4: `at «{h1}»`
 #: Game/Levels/Implication/L08ne.lean:29
 msgid ""
 "Remember that §0 is a proof of §1. Try\n"
@@ -4278,7 +4278,7 @@ msgstr "Teile mit §2 in die Fälle §0 und §1 auf."
 msgid "Start by unravelling the §0."
 msgstr "Beginne damit, §0 zu entpacken."
 
-#. §0: `n`
+#. §0: `«{n}»`
 #: Game/Levels/AdvAddition/L01add_right_cancel.lean:23
 msgid "Start with induction on §0."
 msgstr "Beginne mit Induktion über §0."
@@ -4294,13 +4294,13 @@ msgstr ""
 "Beginne mit §0 (denk daran, dass §1 nur eine Notation\n"
 "für §2 ist)."
 
-#. §0: `rw [← pred_succ a]`
+#. §0: `rw [← pred_succ «{a}»]`
 #: Game/Levels/Algorithm/L05pred.lean:40
 msgid "Start with §0 and take it from there."
 msgstr "Beginne mit §0 und mach von dort aus weiter."
 
-#. §0: `apply eq_succ_of_ne_zero at ha`
-#. §1: `... at hb`
+#. §0: `apply eq_succ_of_ne_zero at «{ha}»`
+#. §1: `... at «{hb}»`
 #: Game/Levels/AdvMultiplication/L07mul_ne_zero.lean:22
 msgid "Start with §0 and §1"
 msgstr "Beginne mit §0 und §1"
@@ -4329,9 +4329,9 @@ msgstr "Beginne mit §0, um die Annahme anzunehmen."
 msgid "Start with §0 to begin to break §1 down into its definition."
 msgstr "Beginne mit §0, um §1 in seine Definition zu zerlegen."
 
-#. §0: `cases a with d`
-#. §1: `a = 0`
-#. §2: `a = succ d`
+#. §0: `cases «{a}» with d`
+#. §1: `«{a}» = 0`
+#. §2: `«{a}» = succ d`
 #: Game/Levels/AdvMultiplication/L03eq_succ_of_ne_zero.lean:74
 msgid "Start with §0 to do a case split on §1 and §2."
 msgstr "Beginne mit §0, um eine Fallunterscheidung nach §1 und §2 zu machen."
@@ -4341,9 +4341,9 @@ msgstr "Beginne mit §0, um eine Fallunterscheidung nach §1 und §2 zu machen."
 msgid "Start with §0 to push all the brackets to the right."
 msgstr "Beginne mit §0, um alle Klammern nach rechts zu schieben."
 
-#. §0: `contrapose h`
-#. §1: `succ m = succ n`
-#. §2: `m = n`
+#. §0: `contrapose «{h}»`
+#. §1: `succ «{m}» = succ «{n}»`
+#. §2: `«{m}» = «{n}»`
 #: Game/Levels/Algorithm/L07succ_ne_succ.lean:62
 msgid ""
 "Start with §0, to change the goal into its\n"
@@ -4361,9 +4361,9 @@ msgstr ""
 msgid "Start with §0."
 msgstr "Beginne mit §0."
 
-#. §0: `apply h2 at h1`
-#. §1: `h1`
-#. §2: `y = 42`
+#. §0: `apply «{h2}» at «{h1}»`
+#. §1: `«{h1}»`
+#. §2: `«{y}» = 42`
 #: Game/Levels/Implication/L03apply.lean:51
 msgid "Start with §0. This will change §1 to §2."
 msgstr "Beginne mit §0. Dies wird §1 zu §2 ändern."
@@ -4391,7 +4391,7 @@ msgstr ""
 "Aber wir behalten diese Beweise trotzdem, denn es ist praktisch,\n"
 "genau das richtige Werkzeug für eine Aufgabe zu haben."
 
-#. §0: `exact h1`
+#. §0: `exact «{h1}»`
 #: Game/Levels/Implication/L01exact.lean:52
 msgid ""
 "The goal in this level is one of our hypotheses. Solve the goal by executing "
@@ -4693,8 +4693,8 @@ msgstr ""
 "\n"
 "Wir beweisen es mit einer neuen und sehr nützlichen Taktik namens §5."
 
-#. §0: `rw [add_left_eq_self] at h`
-#. §1: `apply [add_left_eq_self] at h`
+#. §0: `rw [add_left_eq_self] at «{h}»`
+#. §1: `apply [add_left_eq_self] at «{h}»`
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:27
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:32
 msgid ""
@@ -4823,7 +4823,7 @@ msgstr ""
 msgid "Try §0 to change §1 into §2."
 msgstr "Versuche, §1 in §2 umzuwandeln mit §0."
 
-#. §0: `rw [add_zero c]`
+#. §0: `rw [add_zero «{c}»]`
 #: Game/Levels/Tutorial/L06add_zero2.lean:24
 #: Game/Levels/LessOrEqual/L08le_total.lean:28
 msgid "Try §0."
@@ -4833,7 +4833,7 @@ msgstr "Probiers mal mit §0."
 msgid "Tutorial World"
 msgstr "Tutorial-Welt"
 
-#. §0: `apply eq_succ_of_ne_zero at ha`
+#. §0: `apply eq_succ_of_ne_zero at «{ha}»`
 #: Game/Levels/AdvMultiplication/L04one_le_of_ne_zero.lean:19
 msgid "Use the previous lemma with §0."
 msgstr "Benutze das vorherige Lemma mit §0."
@@ -5164,8 +5164,8 @@ msgstr ""
 "Annahmen\n"
 "widersprüchlich sind, was sie in diesem Level auch sind."
 
-#. §0: `b = 0`
-#. §1: `a * b = 0`
+#. §0: `«{b}» = 0`
+#. §1: `«{a}» * «{b}» = 0`
 #. §2: `X ≠ 0`
 #. §3: `X = 0 → False`
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:19
@@ -5181,8 +5181,8 @@ msgstr ""
 "brauchst."
 
 #. §0: `le_mul_right`
-#. §1: `x * y ≠ 0`
-#. §2: `have h2 : x * y ≠ 0`
+#. §1: `«{x}» * «{y}» ≠ 0`
+#. §2: `have h2 : «{x}» * «{y}» ≠ 0`
 #. §3: `≠`
 #. §4: `\\ne`
 #. §5: `le_mul_right`
@@ -5292,8 +5292,8 @@ msgstr ""
 
 #. §0: `False`
 #. §1: `True`
-#. §2: `is_zero (succ a)`
-#. §3: `rw [← is_zero_succ a]`
+#. §2: `is_zero (succ «{a}»)`
+#. §3: `rw [← is_zero_succ «{a}»]`
 #: Game/Levels/Algorithm/L06is_zero.lean:56
 msgid ""
 "We're going to change that §0 into §1. Start by changing it into\n"
@@ -5469,7 +5469,7 @@ msgstr ""
 msgid "Well done!"
 msgstr "Gut gemacht!"
 
-#: Game/Levels/Addition/L02succ_add.lean:47
+#: Game/Levels/Addition/L02succ_add.lean:46
 msgid ""
 "Well done! You now have enough tools to tackle the main boss of this world."
 msgstr ""
@@ -5551,12 +5551,12 @@ msgstr ""
 "§2 ausführt.\n"
 "Versuche, §3 auszuführen, um dieses Level zu lösen!"
 
-#. §0: `exact h`
+#. §0: `exact «{h}»`
 #: Game/Levels/Implication/L05succ_inj2.lean:31
 msgid "You can now finish with §0."
 msgstr "Jetzt kannst du den Beweis mit §0 abschließen."
 
-#. §0: `apply mul_left_cancel at h`
+#. §0: `apply mul_left_cancel at «{h}»`
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:22
 msgid "You can now §0"
 msgstr "Du kannst nun §0 ausführen"
@@ -5602,8 +5602,8 @@ msgstr ""
 "Mehr über die Taktik §0 erfährst du, indem du\n"
 "oben rechts darauf klickst."
 
-#. §0: `n`
-#. §1: `induction n with d hd`
+#. §0: `«{n}»`
+#. §1: `induction «{n}» with d hd`
 #: Game/Levels/Addition/L01zero_add.lean:46
 msgid ""
 "You can start a proof by induction on §0 by typing:\n"
@@ -5623,8 +5623,8 @@ msgstr ""
 "Du kannst §0 verwenden, um in §1 anstatt\n"
 "im Ziel umzuschreiben."
 
-#. §0: `a`
-#. §1: `b`
+#. §0: `«{a}»`
+#. §1: `«{b}»`
 #: Game/Levels/Addition/L02succ_add.lean:29
 msgid ""
 "You might want to think about whether induction\n"
@@ -6100,12 +6100,12 @@ msgstr ""
 msgid "§0 is a proof of the implication §1."
 msgstr "§0 ist ein Beweis der Implikation §1."
 
-#. §0: `add_zero c`
-#. §1: `c + 0 = c`
-#. §2: `b + 0`
-#. §3: `b`
+#. §0: `add_zero «{c}»`
+#. §1: `«{c}» + 0 = «{c}»`
+#. §2: `«{b}» + 0`
+#. §3: `«{b}»`
 #. §4: `rw [add_zero]`
-#. §5: `rw [add_zero b]`
+#. §5: `rw [add_zero «{b}»]`
 #. §6: `rw [add_zero]`
 #: Game/Levels/Tutorial/L06add_zero2.lean:26
 msgid ""
@@ -6683,8 +6683,8 @@ msgstr ""
 "dass dies gleich §5 ist, musst du irgendwo Induktion verwenden."
 
 #. §0: `rw [add_zero]`
-#. §1: `b + 0`
-#. §2: `b`
+#. §1: `«{b}» + 0`
+#. §2: `«{b}»`
 #: Game/Levels/Tutorial/L05add_zero.lean:97
 msgid "§0 will change §1 into §2."
 msgstr "§0 wird §1 zu §2 ändern."

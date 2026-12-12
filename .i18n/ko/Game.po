@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Game v4.23.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-11\n"
+"POT-Creation-Date: 2026-12-12\n"
 "PO-Revision-Date: \n"
 "Last-Translator: Won Seong <https://github.com/wonseong-s1>\n"
 "Language-Team: Korean\n"
@@ -1762,7 +1762,7 @@ msgstr "동등성 판정 알고리즘"
 msgid "And finally §0."
 msgstr "그리고 마지막으로 §0."
 
-#. §0: `exact h`
+#. §0: `exact «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:68
 #, fuzzy
 msgid ""
@@ -1843,7 +1843,7 @@ msgstr "이제 목표를 §0로 바꿀 수 있나요?"
 msgid "Can you take it from here?"
 msgstr "이제부터는 스스로 할 수 있겠나요?"
 
-#. §0: `contrapose h`
+#. §0: `contrapose «{h}»`
 #: Game/Levels/Algorithm/L07succ_ne_succ.lean:65
 #, fuzzy
 msgid ""
@@ -1859,7 +1859,7 @@ msgstr ""
 "이제부터는 스스로 할 수 있겠나요? 힌트가 필요하면 \"도움말 더 보기!\"를 누르"
 "세요."
 
-#. §0: `rw [← succ_eq_add_one] at h`
+#. §0: `rw [← succ_eq_add_one] at «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:62
 msgid "Concretely: §0."
 msgstr ""
@@ -1886,7 +1886,7 @@ msgstr ""
 "\n"
 "이제 \"Next\"를 눌러 §3 택틱을 배워 봅시다."
 
-#: Game/Levels/Power/L10FLT.lean:54
+#: Game/Levels/Power/L10FLT.lean:53
 msgid ""
 "Congratulations! You have proved Fermat's Last Theorem!\n"
 "\n"
@@ -2017,16 +2017,16 @@ msgid "Fermat's Last Theorem"
 msgstr "페르마의 마지막 정리"
 
 #. §0: `add_comm`
-#. §1: `b`
-#. §2: `d`
+#. §1: `«{b}»`
+#. §2: `«{d}»`
 #: Game/Levels/Algorithm/L02add_algo1.lean:33
 #, fuzzy
 msgid "Finally use a targeted §0 to switch §1 and §2."
 msgstr "마지막으로 §0를 정확히 지정해서 사용해 §1과 §2를 바꾸세요."
 
-#. §0: `rw [h]`
-#. §1: `y`
-#. §2: `x + 7`
+#. §0: `rw [«{h}»]`
+#. §1: `«{y}»`
+#. §2: `«{x}» + 7`
 #: Game/Levels/Tutorial/L02rw.lean:161
 #, fuzzy
 msgid "First execute §0 to replace the §1 with §2."
@@ -2065,7 +2065,7 @@ msgstr "모든 자연수 $n$에 대해 $0 + n = n$입니다."
 #. §2: $c$
 #. §3: $n$
 #. §4: $$(a+1)^{n+3}+(b+1)^{n+3}\\not=(c+1)^{n+3}.$$
-#: Game/Levels/Power/L10FLT.lean:44
+#: Game/Levels/Power/L10FLT.lean:43
 msgid ""
 "For all naturals §0 §1 §2 and §3, we have\n"
 "§4"
@@ -2271,9 +2271,9 @@ msgstr ""
 "이 레벨에서는 이제 남은 마지막 경우, 즉 §24이면\n"
 "§25라는 것을 증명합니다."
 
-#. §0: `b = 0`
-#. §1: `b ≠ 0`
-#. §2: `cases b with d`
+#. §0: `«{b}» = 0`
+#. §1: `«{b}» ≠ 0`
+#. §2: `cases «{b}» with d`
 #: Game/Levels/AdvAddition/L05add_right_eq_zero.lean:78
 #, fuzzy
 msgid ""
@@ -2936,7 +2936,7 @@ msgstr ""
 "바꾸려면 §4와 §5를 바꾸고, 이어서 §6와 §7을 바꿔야 합니다. 하지만 §8을 쓰면 "
 "생각보다 쉽습니다."
 
-#. §0: `ha : 0 ≠ 0`
+#. §0: `«{ha}» : 0 ≠ 0`
 #. §1: `tauto`
 #: Game/Levels/AdvMultiplication/L03eq_succ_of_ne_zero.lean:76
 #, fuzzy
@@ -3205,9 +3205,9 @@ msgstr ""
 "§3 택틱은 목표가 가정 중 하나와 정확히 같을 때 목표를 닫을 수 있습니다. 인자"
 "로 가정의 이름을 받습니다: §4."
 
-#. §0: `a`
-#. §1: `b`
-#. §2: `c`
+#. §0: `«{a}»`
+#. §1: `«{b}»`
+#. §2: `«{c}»`
 #: Game/Levels/Multiplication/L07mul_add.lean:50
 #, fuzzy
 msgid ""
@@ -3215,15 +3215,15 @@ msgid ""
 "and §2 is the easiest."
 msgstr "§0에 대한 귀납이 가장 까다롭고, 그다음이 §1, §2가 가장 쉽습니다."
 
-#. §0: `a`
-#. §1: `b`
+#. §0: `«{a}»`
+#. §1: `«{b}»`
 #: Game/Levels/Addition/L03add_comm.lean:25
 #, fuzzy
 msgid "Induction on §0 or §1 -- it's all the same in this one."
 msgstr "이번에는 §0에 귀납하든 §1에 귀납하든 똑같습니다."
 
 #. §0: `a`
-#. §1: `+ b`
+#. §1: `+ «{b}»`
 #: Game/Levels/Addition/L02succ_add.lean:33
 #, fuzzy
 msgid ""
@@ -3280,10 +3280,10 @@ msgstr ""
 "\n"
 "이 레벨은 손으로 풀고 싶을 만한 문제가 아닙니다. simplifier에게 맡기세요."
 
-#. §0: `h`
-#. §1: `succ x = succ 3`
+#. §0: `«{h}»`
+#. §1: `succ «{x}» = succ 3`
 #. §2: `succ_inj`
-#. §3: `rw [four_eq_succ_three] at h`
+#. §3: `rw [four_eq_succ_three] at «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:54
 #, fuzzy
 msgid ""
@@ -3530,10 +3530,10 @@ msgid ""
 "and then §1 to solve this level in two lines."
 msgstr "§0 다음 §1을 하면 이 레벨을 두 줄로 해결할 수 있다는 점에 주의하세요."
 
-#. §0: `succ a + «{d}»`
-#. §1: `(succ a) + «{d}»`
+#. §0: `succ «{a}» + «{d}»`
+#. §1: `(succ «{a}») + «{d}»`
 #. §2: `succ`
-#: Game/Levels/Addition/L02succ_add.lean:40
+#: Game/Levels/Addition/L02succ_add.lean:39
 #, fuzzy
 msgid ""
 "Note that §0 means §1. Put your cursor\n"
@@ -3548,7 +3548,7 @@ msgstr "참고: 이 정리는 최종 보스에서 유용합니다!"
 
 #. §0: `1`
 #. §1: `succ 0`
-#. §2: `h`
+#. §2: `«{h}»`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:36
 #, fuzzy
 msgid "Now change §0 to §1 in §2."
@@ -3580,9 +3580,9 @@ msgstr ""
 "이제 두 번째 목표입니다. 여기에는 귀납가정 §0가 있고 §1을 증명해야 합니다."
 
 #. §0: `apply`
-#. §1: `apply succ_inj at h`
-#. §2: `h`
-#. §3: `x = 3`
+#. §1: `apply succ_inj at «{h}»`
+#. §2: `«{h}»`
+#. §3: `«{x}» = 3`
 #: Game/Levels/Implication/L04succ_inj.lean:64
 #, fuzzy
 msgid ""
@@ -3591,7 +3591,7 @@ msgid ""
 msgstr "이제 새 정리를 §0해 봅시다. §1을 실행해 §2를 §3의 증명으로 바꾸세요."
 
 #. §0: `succ_eq_add_one`
-#. §1: `h`
+#. §1: `«{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:58
 #, fuzzy
 msgid ""
@@ -3607,13 +3607,13 @@ msgid ""
 "equal to the hypothesis."
 msgstr "이제 §0를 거꾸로 rewrite해서 목표를 가정과 같게 만드세요."
 
-#. §0: `cases ha with n hn`
+#. §0: `cases «{ha}» with n hn`
 #: Game/Levels/AdvMultiplication/L04one_le_of_ne_zero.lean:21
 #, fuzzy
 msgid "Now take apart the existence statement with §0."
 msgstr "이제 §0를 사용해 존재 명제를 분해하세요."
 
-#. §0: `h2`
+#. §0: `«{h2}»`
 #. §1: `tauto`
 #: Game/Levels/AdvMultiplication/L08mul_eq_zero.lean:23
 #, fuzzy
@@ -3622,9 +3622,9 @@ msgid ""
 "tactic."
 msgstr "이제 순수한 논리만으로 §0에서 목표가 따라오므로 §1 택틱을 사용하세요."
 
-#. §0: `rw [add_left_comm b c]`
-#. §1: `b`
-#. §2: `c`
+#. §0: `rw [add_left_comm «{b}» «{c}»]`
+#. §1: `«{b}»`
+#. §2: `«{c}»`
 #: Game/Levels/Algorithm/L02add_algo1.lean:30
 #, fuzzy
 msgid ""
@@ -3649,7 +3649,7 @@ msgstr ""
 msgid "Now you can §0"
 msgstr ""
 
-#. §0: `apply zero_ne_succ at h`
+#. §0: `apply zero_ne_succ at «{h}»`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:38
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:75
 msgid "Now you can §0."
@@ -3693,7 +3693,7 @@ msgid ""
 msgstr ""
 "이제 어떤 수를 §0해야 하는지 알아내야 합니다. 여기서부터는 스스로 해 보세요."
 
-#. §0: `cases h2 with h0 h1`
+#. §0: `cases «{h2}» with h0 h1`
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:80
 #, fuzzy
 msgid ""
@@ -3701,13 +3701,13 @@ msgid ""
 "cases separately."
 msgstr "이제 §0하고 두 경우를 따로 처리하세요."
 
-#. §0: `apply h`
+#. §0: `apply «{h}»`
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:24
 #, fuzzy
 msgid "Now §0 and you can probably take it from here."
 msgstr "이제 §0를 하고 나면 아마 나머지는 스스로 할 수 있을 겁니다."
 
-#. §0: `exact h`
+#. §0: `exact «{h}»`
 #: Game/Levels/Implication/L06intro.lean:38
 #, fuzzy
 msgid "Now §0 finishes the job."
@@ -3727,9 +3727,9 @@ msgstr ""
 "이제 §0는 §1의 증명이고 §2는 사라졌습니다. 마찬가지로 §3도 §4를 사용해 구성 "
 "요소로 분해할 수 있습니다."
 
-#. §0: `repeat rw [← succ_eq_add_one] at h`
-#. §1: `h`
-#. §2: `succ x = succ y`
+#. §0: `repeat rw [← succ_eq_add_one] at «{h}»`
+#. §1: `«{h}»`
+#. §2: `succ «{x}» = succ «{y}»`
 #: Game/Levels/Implication/L07intro2.lean:18
 msgid ""
 "Now §0 is the quickest way to\n"
@@ -3742,15 +3742,15 @@ msgstr ""
 msgid "Now §0 so you can §1."
 msgstr ""
 
-#. §0: `rw [h]`
+#. §0: `rw [«{h}»]`
 #. §1: `rfl`
-#. §2: `exact h`
+#. §2: `exact «{h}»`
 #: Game/Levels/Implication/L07intro2.lean:23
 #, fuzzy
 msgid "Now §0 then §1 works, but §2 is quicker."
 msgstr "이제 §0 다음 §1도 작동하지만 §2가 더 빠릅니다."
 
-#. §0: `apply succ_inj at h`
+#. §0: `apply succ_inj at «{h}»`
 #. §1: `succ`
 #: Game/Levels/Implication/L07intro2.lean:21
 msgid "Now §0 to cancel the §1s."
@@ -3925,14 +3925,14 @@ msgstr ""
 msgid "Ready for the boss level of this world?"
 msgstr "이 월드의 보스 레벨을 맞을 준비가 되었나요?"
 
-#. §0: `nth_rewrite 2 [← mul_one a] at h`
+#. §0: `nth_rewrite 2 [← mul_one «{a}»] at «{h}»`
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:20
 #, fuzzy
 msgid "Reduce to the previous lemma with §0"
 msgstr "§0를 사용해 이전 정리로 환원하세요."
 
-#. §0: `a + b + c`
-#. §1: `(a + b) + c`
+#. §0: `«{a}» + «{b}» + «{c}»`
+#. §1: `(«{a}» + «{b}») + «{c}»`
 #. §2: `+`
 #: Game/Levels/Addition/L04add_assoc.lean:34
 #, fuzzy
@@ -3948,11 +3948,11 @@ msgstr ""
 "예를 들어 목표의 왼쪽에 있는 두 §2 기호 위에 각각 커서를 올려 보면 보이지 않"
 "는 괄호의 위치를 알 수 있습니다."
 
-#. §0: `h2`
-#. §1: `x = y → False`
+#. §0: `«{h2}»`
+#. §1: `«{x}» = «{y}» → False`
 #. §2: `apply`
-#. §3: `h2`
-#. §4: `at h1`
+#. §3: `«{h2}»`
+#. §4: `at «{h1}»`
 #: Game/Levels/Implication/L08ne.lean:29
 #, fuzzy
 msgid ""
@@ -4042,7 +4042,7 @@ msgstr ""
 msgid "Start by unravelling the §0."
 msgstr "먼저 §0을 풀어 써 보세요."
 
-#. §0: `n`
+#. §0: `«{n}»`
 #: Game/Levels/AdvAddition/L01add_right_cancel.lean:23
 #, fuzzy
 msgid "Start with induction on §0."
@@ -4058,14 +4058,14 @@ msgid ""
 "for §2)."
 msgstr "§0로 시작하세요(§1이 §2의 표기법일 뿐이라는 점을 기억하세요)."
 
-#. §0: `rw [← pred_succ a]`
+#. §0: `rw [← pred_succ «{a}»]`
 #: Game/Levels/Algorithm/L05pred.lean:40
 #, fuzzy
 msgid "Start with §0 and take it from there."
 msgstr "§0로 시작하고 나머지는 스스로 해 보세요."
 
-#. §0: `apply eq_succ_of_ne_zero at ha`
-#. §1: `... at hb`
+#. §0: `apply eq_succ_of_ne_zero at «{ha}»`
+#. §1: `... at «{hb}»`
 #: Game/Levels/AdvMultiplication/L07mul_ne_zero.lean:22
 #, fuzzy
 msgid "Start with §0 and §1"
@@ -4098,9 +4098,9 @@ msgstr "가정을 도입하려면 §0부터 해보세요."
 msgid "Start with §0 to begin to break §1 down into its definition."
 msgstr "§0로 시작해 §1을 정의에 따라 분해하기 시작하세요."
 
-#. §0: `cases a with d`
-#. §1: `a = 0`
-#. §2: `a = succ d`
+#. §0: `cases «{a}» with d`
+#. §1: `«{a}» = 0`
+#. §2: `«{a}» = succ d`
 #: Game/Levels/AdvMultiplication/L03eq_succ_of_ne_zero.lean:74
 #, fuzzy
 msgid "Start with §0 to do a case split on §1 and §2."
@@ -4112,9 +4112,9 @@ msgstr "§0로 시작해 §1과 §2에 대해 경우를 나누세요."
 msgid "Start with §0 to push all the brackets to the right."
 msgstr "§0로 시작해 모든 괄호를 오른쪽으로 밀어 보세요."
 
-#. §0: `contrapose h`
-#. §1: `succ m = succ n`
-#. §2: `m = n`
+#. §0: `contrapose «{h}»`
+#. §1: `succ «{m}» = succ «{n}»`
+#. §2: `«{m}» = «{n}»`
 #: Game/Levels/Algorithm/L07succ_ne_succ.lean:62
 #, fuzzy
 msgid ""
@@ -4133,9 +4133,9 @@ msgstr ""
 msgid "Start with §0."
 msgstr "§0로 시작하세요."
 
-#. §0: `apply h2 at h1`
-#. §1: `h1`
-#. §2: `y = 42`
+#. §0: `apply «{h2}» at «{h1}»`
+#. §1: `«{h1}»`
+#. §2: `«{y}» = 42`
 #: Game/Levels/Implication/L03apply.lean:51
 #, fuzzy
 msgid "Start with §0. This will change §1 to §2."
@@ -4164,7 +4164,7 @@ msgstr ""
 "래도 정확히 필요한 도구를 바로 꺼내 쓸 수 있으면 편리하므로 이런 증명들도 그"
 "대로 가지고 있겠습니다."
 
-#. §0: `exact h1`
+#. §0: `exact «{h1}»`
 #: Game/Levels/Implication/L01exact.lean:52
 #, fuzzy
 msgid ""
@@ -4447,8 +4447,8 @@ msgstr ""
 "\n"
 "새롭고 매우 유용한 택틱 §5를 사용해 증명하겠습니다."
 
-#. §0: `rw [add_left_eq_self] at h`
-#. §1: `apply [add_left_eq_self] at h`
+#. §0: `rw [add_left_eq_self] at «{h}»`
+#. §1: `apply [add_left_eq_self] at «{h}»`
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:27
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:32
 #, fuzzy
@@ -4574,7 +4574,7 @@ msgstr ""
 msgid "Try §0 to change §1 into §2."
 msgstr ""
 
-#. §0: `rw [add_zero c]`
+#. §0: `rw [add_zero «{c}»]`
 #: Game/Levels/Tutorial/L06add_zero2.lean:24
 #: Game/Levels/LessOrEqual/L08le_total.lean:28
 msgid "Try §0."
@@ -4584,7 +4584,7 @@ msgstr ""
 msgid "Tutorial World"
 msgstr "튜토리얼 월드"
 
-#. §0: `apply eq_succ_of_ne_zero at ha`
+#. §0: `apply eq_succ_of_ne_zero at «{ha}»`
 #: Game/Levels/AdvMultiplication/L04one_le_of_ne_zero.lean:19
 #, fuzzy
 msgid "Use the previous lemma with §0."
@@ -4890,8 +4890,8 @@ msgstr ""
 "표가 §12라면 가정들이 모순이기를 바라야 하는데, 이 레벨에서는 실제로 그렇습니"
 "다."
 
-#. §0: `b = 0`
-#. §1: `a * b = 0`
+#. §0: `«{b}» = 0`
+#. §1: `«{a}» * «{b}» = 0`
 #. §2: `X ≠ 0`
 #. §3: `X = 0 → False`
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:19
@@ -4906,8 +4906,8 @@ msgstr ""
 "더 보기!`를 클릭하세요."
 
 #. §0: `le_mul_right`
-#. §1: `x * y ≠ 0`
-#. §2: `have h2 : x * y ≠ 0`
+#. §1: `«{x}» * «{y}» ≠ 0`
+#. §2: `have h2 : «{x}» * «{y}» ≠ 0`
 #. §3: `≠`
 #. §4: `\\ne`
 #. §5: `le_mul_right`
@@ -5012,8 +5012,8 @@ msgstr ""
 
 #. §0: `False`
 #. §1: `True`
-#. §2: `is_zero (succ a)`
-#. §3: `rw [← is_zero_succ a]`
+#. §2: `is_zero (succ «{a}»)`
+#. §3: `rw [← is_zero_succ «{a}»]`
 #: Game/Levels/Algorithm/L06is_zero.lean:56
 #, fuzzy
 msgid ""
@@ -5180,7 +5180,7 @@ msgstr ""
 msgid "Well done!"
 msgstr "잘했습니다!"
 
-#: Game/Levels/Addition/L02succ_add.lean:47
+#: Game/Levels/Addition/L02succ_add.lean:46
 #, fuzzy
 msgid ""
 "Well done! You now have enough tools to tackle the main boss of this world."
@@ -5255,13 +5255,13 @@ msgstr ""
 "로 새로운 택틱 §1을 만들었고, 이 택틱은 §2를 실행합니다. §3을 실행해서 이 레"
 "벨을 해결해 보세요!"
 
-#. §0: `exact h`
+#. §0: `exact «{h}»`
 #: Game/Levels/Implication/L05succ_inj2.lean:31
 #, fuzzy
 msgid "You can now finish with §0."
 msgstr "이제 §0로 마무리할 수 있습니다."
 
-#. §0: `apply mul_left_cancel at h`
+#. §0: `apply mul_left_cancel at «{h}»`
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:22
 msgid "You can now §0"
 msgstr ""
@@ -5305,8 +5305,8 @@ msgid ""
 "on it in the top right."
 msgstr "오른쪽 위에서 §0 택틱을 클릭하면 자세한 설명을 읽을 수 있습니다."
 
-#. §0: `n`
-#. §1: `induction n with d hd`
+#. §0: `«{n}»`
+#. §1: `induction «{n}» with d hd`
 #: Game/Levels/Addition/L01zero_add.lean:46
 #, fuzzy
 msgid ""
@@ -5325,8 +5325,8 @@ msgid ""
 "of at the goal."
 msgstr "§0를 사용하면 목표가 아니라 §1에서 rewrite할 수 있습니다."
 
-#. §0: `a`
-#. §1: `b`
+#. §0: `«{a}»`
+#. §1: `«{b}»`
 #: Game/Levels/Addition/L02succ_add.lean:29
 #, fuzzy
 msgid ""
@@ -5787,12 +5787,12 @@ msgstr ""
 msgid "§0 is a proof of the implication §1."
 msgstr "§0는 §1의 증명입니다."
 
-#. §0: `add_zero c`
-#. §1: `c + 0 = c`
-#. §2: `b + 0`
-#. §3: `b`
+#. §0: `add_zero «{c}»`
+#. §1: `«{c}» + 0 = «{c}»`
+#. §2: `«{b}» + 0`
+#. §3: `«{b}»`
 #. §4: `rw [add_zero]`
-#. §5: `rw [add_zero b]`
+#. §5: `rw [add_zero «{b}»]`
 #. §6: `rw [add_zero]`
 #: Game/Levels/Tutorial/L06add_zero2.lean:26
 #, fuzzy
@@ -6369,8 +6369,8 @@ msgstr ""
 "보이려면 어딘가에서 귀납법을 사용해야 합니다."
 
 #. §0: `rw [add_zero]`
-#. §1: `b + 0`
-#. §2: `b`
+#. §1: `«{b}» + 0`
+#. §2: `«{b}»`
 #: Game/Levels/Tutorial/L05add_zero.lean:97
 msgid "§0 will change §1 into §2."
 msgstr ""
@@ -6606,8 +6606,8 @@ msgstr "≤ 월드"
 #~ "니다."
 
 #~ msgid ""
-#~ "If $a \\neq b$ then $\\operatorname{succ}(a) \\neq\\operatorname{succ}"
-#~ "(b)$."
+#~ "If $a \\neq b$ then $\\operatorname{succ}(a) \\neq\\operatorname{succ}(b)"
+#~ "$."
 #~ msgstr ""
 #~ "$a \\neq b$이면 $\\operatorname{succ}(a) \\neq\\operatorname{succ}(b)$입니"
 #~ "다."
@@ -7443,12 +7443,12 @@ msgstr "≤ 월드"
 #~ "\n"
 #~ "## 문제가 있나요?\n"
 #~ "\n"
-#~ "이 게임에 관한 질문은 [Lean Zulip chat](https://leanprover.zulipchat."
-#~ "com/) 포럼, 예를 들어 \"New Members\" stream에 올려 주세요. 커뮤니티가 기"
-#~ "꺼이 도와줄 것입니다. Lean Zulip chat은 전문 연구 포럼이라는 점에 유의하세"
-#~ "요. 실명을 사용하고, 주제에 맞게 대화하며, 서로 예의를 지켜 주세요. 좀 더 "
-#~ "가벼운 공간을 찾는다면(예: natural number game 밈을 올리고 싶다면) [Lean "
-#~ "Discord](https://discord.gg/WZ9bs9UCvx)로 가세요.\n"
+#~ "이 게임에 관한 질문은 [Lean Zulip chat](https://"
+#~ "leanprover.zulipchat.com/) 포럼, 예를 들어 \"New Members\" stream에 올려 "
+#~ "주세요. 커뮤니티가 기꺼이 도와줄 것입니다. Lean Zulip chat은 전문 연구 포"
+#~ "럼이라는 점에 유의하세요. 실명을 사용하고, 주제에 맞게 대화하며, 서로 예의"
+#~ "를 지켜 주세요. 좀 더 가벼운 공간을 찾는다면(예: natural number game 밈을 "
+#~ "올리고 싶다면) [Lean Discord](https://discord.gg/WZ9bs9UCvx)로 가세요.\n"
 #~ "\n"
 #~ "문제나 버그가 있다면 GitHub 이슈를 열 수도 있습니다.\n"
 #~ "\n"
@@ -7498,8 +7498,8 @@ msgstr "≤ 월드"
 #~ "For all naturals $a$ $b$ $c$ and $n$, we have\n"
 #~ "$$(a+1)^{n+3}+(b+1)^{n+3}\\not=(c+1)^{n+3}.$$"
 #~ msgstr ""
-#~ "모든 자연수 $a$, $b$, $c$, $n$에 대해 $"
-#~ "$(a+1)^{n+3}+(b+1)^{n+3}\\not=(c+1)^{n+3}.$$입니다."
+#~ "모든 자연수 $a$, $b$, $c$, $n$에 대해 $$(a+1)^{n+3}+"
+#~ "(b+1)^{n+3}\\not=(c+1)^{n+3}.$$입니다."
 
 #~ msgid "For all numbers $m$, $0 ^{\\operatorname{succ} (m)} = 0$."
 #~ msgstr "모든 수 $m$에 대해 $0 ^{\\operatorname{succ} (m)} = 0$입니다."

@@ -51,22 +51,22 @@ NewTheorem MyNat.succ_inj
 
 /-- If $x+1=4$ then $x=3$. -/
 Statement (x : ℕ) (h : x + 1 = 4) : x = 3 := by
-  Hint "Let's first get `h` into the form `succ x = succ 3` so we can
-  apply `succ_inj`. First execute `rw [four_eq_succ_three] at h`
+  Hint "Let's first get `{h}` into the form `succ {x} = succ 3` so we can
+  apply `succ_inj`. First execute `rw [four_eq_succ_three] at {h}`
   to change the 4 on the right hand side."
   rw [four_eq_succ_three] at h
-  Hint "Now rewrite `succ_eq_add_one` backwards at `h`
+  Hint "Now rewrite `succ_eq_add_one` backwards at `{h}`
   to get the right hand side."
   Hint "You can put a `←` in front of any theorem provided to `rw` to rewrite
   the other way around. Look at the docs for `rw` for an explanation. Type `←` with `\\l`."
-  Hint (hidden := true) "Concretely: `rw [← succ_eq_add_one] at h`."
+  Hint (hidden := true) "Concretely: `rw [← succ_eq_add_one] at {h}`."
   rw [←succ_eq_add_one] at h
-  Hint "Now let's `apply` our new theorem. Execute `apply succ_inj at h`
-  to change `h` to a proof of `x = 3`."
+  Hint "Now let's `apply` our new theorem. Execute `apply succ_inj at {h}`
+  to change `{h}` to a proof of `{x} = 3`."
   apply succ_inj at h
   Hint "Now finish in one line."
   Hint (hidden := true) "And now we've deduced what we wanted to prove: the goal is one of our assumptions.
-  Finish the level with `exact h`."
+  Finish the level with `exact {h}`."
   exact h
 
 Conclusion "In the next level, we'll do the same proof but backwards."

@@ -43,8 +43,8 @@ TheoremDoc MyNat.zero_add as "zero_add" in "+"
 
 /-- For all natural numbers $n$, we have $0 + n = n$. -/
 Statement zero_add (n : ℕ) : 0 + n = n := by
-  Hint "You can start a proof by induction on `n` by typing:
-  `induction n with d hd`."
+  Hint "You can start a proof by induction on `{n}` by typing:
+  `induction {n} with d hd`."
   induction n with d hd
   · Hint "Now you have two goals. Once you proved the first, you will jump to the second one.
     This first goal is the base case $n = 0$.
