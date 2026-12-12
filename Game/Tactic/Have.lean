@@ -1,4 +1,12 @@
-/- copied from mathlib. -/
+/-
+Copyright (c) 2022 Arthur Paulino. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Arthur Paulino, Edward Ayers, Mario Carneiro
+
+Copied and modified from mathlib (`Mathlib/Tactic/Have.lean`).
+
+Modifications by: Jon Eugster
+-/
 
 module
 

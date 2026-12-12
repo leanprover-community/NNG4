@@ -95,7 +95,7 @@
    "type": "git",
    "subDir": null,
    "scope": "hhu-adam",
-   "rev": "b932dae1f0872da19f53594ddb922fead0d7b793",
+   "rev": "e8f2b862e7929ebc155f54ea0b54f370f772a6f0",
    "name": "i18n",
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.36.0",
