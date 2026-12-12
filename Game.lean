@@ -37,12 +37,6 @@ those who read the help texts like this one.
 
 To start, click on \"Tutorial World\".
 
-Note: this is a new Lean 4 version of the game containing several
-worlds which were not present in the old Lean 3 version. More new worlds
-such as Strong Induction World, Even/Odd World and Prime Number World
-are in development; if you want to see their state or even help out, checkout
-out the [issues in the github repo](https://github.com/leanprover-community/NNG4/issues).
-
 ## More
 
 Click on the three lines in the top right and select \"Game Info\" for resources,
@@ -50,17 +44,7 @@ links, and ways to interact with the Lean community.
 "
 
 Info "
-*Game version: 4.3*
-
-*Recent additions: bug fixes*
-
-## Progress saving
-
-The game stores your progress in your local browser storage.
-If you delete it, your progress will be lost!
-
-Warning: In most browsers, deleting cookies will also clear the local storage
-(or \"local site data\"). Make sure to download your game progress first!
+*Game version: 4.4*
 
 ## Credits
 
@@ -87,13 +71,8 @@ Please use your full real name there, stay on topic, and be nice. If you're
 looking for somewhere less formal (e.g. you want to post natural number
 game memes) then head on over to the [Lean Discord](https://discord.gg/WZ9bs9UCvx).
 
-Alternatively, if you experience issues / bugs you can also open github issues:
-
-* For issues with the game engine, please open an
-[issue at the lean4game](https://github.com/leanprover-community/lean4game/issues) repo.
-* For issues about the game's content, please open an
-[issue at the NNG](https://github.com/hhu-adam/NNG4/issues) repo.
-
+Alternatively, if you experience issues / bugs you can also open github issues using
+the \"Feedback\" option from the menu.
 "
 
 Dependency Implication → Power -- `Power` uses `≠` which is introduced in `Implication`
@@ -110,6 +89,8 @@ CoverImage "images/cover.png"
 Settings
   -- do not display bundled `A B : Prop`.
   (unbundleHyps := true)
+
+-- set_option lean4game.showDependencyReasons true
 
 /-! Build the game. Show's warnings if it found a problem with your game. -/
 MakeGame

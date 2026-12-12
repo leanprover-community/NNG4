@@ -27,3 +27,9 @@ syntax (name := rewriteSeq) (priority := high) "rw" (config)? rwRuleSeq (locatio
       (rewriteLocalDecl term symm · cfg)
       (rewriteTarget term symm cfg)
       (throwTacticEx `rewrite · "did not find instance of the pattern in the current goal")
+
+/--
+Modified `nth_rw` tactic which works like `nth_rewrite`
+-/
+macro "nth_rw" c:optConfig ppSpace nums:(num)+ s:rwRuleSeq loc:(location)? : tactic => do
+  `(tactic| rewrite $[$(getConfigItems c)]* (occs := .pos [$[$nums],*]) $s:rwRuleSeq $(loc)?)

@@ -5,12 +5,12 @@ open MyNat
 
 opaque pow : ℕ → ℕ → ℕ
 
--- notation `a ^ b` for `pow a b`
-instance : Pow ℕ ℕ where
-  pow := pow
+/--
+Power on `ℕ` is defined through the axioms `pow_zero` and `pow_succ`.
+-/
+infixr:80 (name := myNatPow) (priority := high) " ^ " => MyNat.pow
 
--- Note: since v4.2.0-rc2
-macro_rules | `($x ^ $y)   => `(HPow.hPow ($x : MyNat) ($y : MyNat))
+macro_rules (kind := myNatPow) | `($x ^ $y) => `(rightact% MyNat.pow $x $y)
 
 @[MyNat_decide]
 axiom pow_zero (m : ℕ) : m ^ 0 = 1

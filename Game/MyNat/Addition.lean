@@ -4,8 +4,12 @@ namespace MyNat
 
 opaque add : MyNat → MyNat → MyNat
 
-instance instAdd : Add MyNat where
-  add := MyNat.add
+/--
+Addition on `ℕ` is defined through the axioms `add_zero` and `add_succ`.
+-/
+infixl:65 (name := myNatAdd) (priority := high) " + " => MyNat.add
+
+macro_rules (kind := myNatAdd) | `($x + $y) => `(binop% MyNat.add $x $y)
 
 /--
 `add_zero a` is a proof of `a + 0 = a`.

@@ -1,6 +1,7 @@
 module
 
 public import Game.Tactic.LabelAttr -- MyNat_decide attribute
+public import Game.MyNat.Equality
 
 @[expose] public section
 

@@ -35,4 +35,4 @@ Conclusion "Many people find `apply t at h` easy, but some find `apply t` confus
 If you find it confusing, then just argue forwards.
 
 You can read more about the `apply` tactic in its documentation, which you can view by
-clicking on the tactic in the list on the right."
+clicking on the tactic in inventory on the right."

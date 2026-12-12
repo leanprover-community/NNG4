@@ -8,7 +8,7 @@ namespace MyNat
 
 Introduction
 "
-To solve this level, you need to `use` something such that `x = 0 + _`.
+To solve this level, you need to `use` something such that `x = 0 + ?`.
 "
 
 /-- `zero_le x` is a proof that `0 ≤ x`. -/
