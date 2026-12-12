@@ -32,6 +32,14 @@ but Lean is smart enough to figure out the inputs to `succ_inj`.
 
 If the goal is `a * b = 7`, then `apply succ_inj` will turn the
 goal into `succ (a * b) = succ 7`.
+
+## Variants
+
+* `apply succ_inj`: backwards reasoning
+* `apply succ_inj at h`: forward reasoning
+* `repeat apply succ_inj`: reapeated backward reasoning
+* `repeat apply succ_inj at h`: reapeated forward reasoning
+
 -/
 TacticDoc apply
 
