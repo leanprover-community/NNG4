@@ -2482,7 +2482,7 @@ msgstr ""
 #. repeat rw [mul_comm c]
 #. rfl
 #. ```
-#: Game/Levels/Multiplication/L08add_mul.lean:31
+#: Game/Levels/Multiplication/L08add_mul.lean:33
 #: Game/Levels/LessOrEqual/L09le_of_succ_le_succ.lean:28
 msgid ""
 "Here's my proof:\n"
@@ -3587,6 +3587,19 @@ msgstr ""
 "\n"
 "§0 ist der Beweis dafür, dass §1 gilt."
 
+#. §0: `add_mul a b c`
+#. §1: $(a+b)c=ac+bc$
+#: Game/Levels/Multiplication/L08add_mul.lean:15
+#, fuzzy
+msgid ""
+"Multiplication distributes over addition on the right.\n"
+"\n"
+"§0 is a proof that §1."
+msgstr ""
+"Die Multiplikation ist von links distributiv über der Addition.\n"
+"\n"
+"§0 ist der Beweis dafür, dass §1 gilt."
+
 #. §0: $a$
 #. §1: $b$
 #. §2: $c$
@@ -3622,10 +3635,11 @@ msgstr ""
 #. §0: $a$
 #. §1: $b$
 #. §2: $c$
-#. §3: $(a + b) \\times c = ac + bc$
-#: Game/Levels/Multiplication/L08add_mul.lean:20
+#. §3: $(a + b)c = ac + bc$
+#: Game/Levels/Multiplication/L08add_mul.lean:22
+#, fuzzy
 msgid ""
-"Multiplication is distributive over addition.\n"
+"Multiplication is distributive over addition on the right.\n"
 "In other words, for all natural numbers §0, §1 and §2, we have\n"
 "§3."
 msgstr ""
@@ -6244,9 +6258,7 @@ msgstr "§0 ist ein Beweis dafür, dass §1 oder §2 gilt."
 
 #. §0: `succ_add a b`
 #. §1: `succ a + b = succ (a + b)`
-#: Game/Levels/Addition/L02succ_add.lean:19
-#: Game/Levels/Multiplication/L08add_mul.lean:15
-#: Game/Levels/Power/L04one_pow.lean:9
+#: Game/Levels/Addition/L02succ_add.lean:19 Game/Levels/Power/L04one_pow.lean:9
 #: Game/Levels/Implication/L10one_ne_zero.lean:40
 #: Game/Levels/Algorithm/L01add_left_comm.lean:11
 #: Game/Levels/LessOrEqual/L02zero_le.lean:14
@@ -6816,6 +6828,15 @@ msgstr "≠"
 #: Game/Levels/LessOrEqual.lean:15
 msgid "≤ World"
 msgstr "Ungleichungs-Welt"
+
+#~ msgid ""
+#~ "Multiplication is distributive over addition.\n"
+#~ "In other words, for all natural numbers §0, §1 and §2, we have\n"
+#~ "§3."
+#~ msgstr ""
+#~ "Die Multiplikation ist linksseitig distributiv über der Addition.\n"
+#~ "Mit anderen Worten, für alle natürlichen Zahlen §0, §1 und §2 gilt\n"
+#~ "§3."
 
 #, fuzzy
 #~ msgid ""
