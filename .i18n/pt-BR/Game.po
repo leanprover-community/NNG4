@@ -729,7 +729,7 @@ msgstr ""
 #. §7: `2 + succ 1 = 4`
 #. §8: `rw [two_eq_succ_one]`
 #. §9: `succ 1 + succ 1 = 4`
-#: Game/Levels/Tutorial/L02rw.lean:128
+#: Game/Levels/Tutorial/L02rw.lean:123
 msgid ""
 "## Summary\n"
 "\n"
@@ -943,6 +943,7 @@ msgstr ""
 #. §85: `Y`
 #. §86: `nth_rw 37 [h]`
 #: Game/Levels/Tutorial/L02rw.lean:13
+#, fuzzy
 msgid ""
 "## Summary\n"
 "\n"
@@ -952,17 +953,12 @@ msgid ""
 "## Variants\n"
 "\n"
 "* §5 (changes §6s to §7s; get the back arrow by typing §8 or §9.)\n"
-"\n"
 "* §10 (a sequence of rewrites)\n"
-"\n"
 "* §11 (changes §12s to §13s in hypothesis §14)\n"
-"\n"
 "* §15 (changes §16s to §17s in two hypotheses and the goal;\n"
-"get the §18 symbol with §19.)\n"
-"\n"
+"  get the §18 symbol with §19.)\n"
 "* §20 will keep changing §21 to §22\n"
-"until there are no more matches for §23.\n"
-"\n"
+"  until there are no more matches for §23.\n"
 "* §24 will change only the second §25 in the goal to §26.\n"
 "\n"
 "### Example:\n"
@@ -1154,7 +1150,12 @@ msgstr ""
 #. §25: `a * b = 7`
 #. §26: `apply succ_inj`
 #. §27: `succ (a * b) = succ 7`
+#. §28: `apply succ_inj`
+#. §29: `apply succ_inj at h`
+#. §30: `repeat apply succ_inj`
+#. §31: `repeat apply succ_inj at h`
 #: Game/Levels/Implication/L03apply.lean:11
+#, fuzzy
 msgid ""
 "## Summary\n"
 "\n"
@@ -1179,7 +1180,14 @@ msgid ""
 "### Example\n"
 "\n"
 "If the goal is §25, then §26 will turn the\n"
-"goal into §27."
+"goal into §27.\n"
+"\n"
+"## Variants\n"
+"\n"
+"* §28: backwards reasoning\n"
+"* §29: forward reasoning\n"
+"* §30: reapeated backward reasoning\n"
+"* §31: reapeated forward reasoning"
 msgstr ""
 "## Resumo\n"
 "\n"
@@ -1460,7 +1468,7 @@ msgstr ""
 #. §2: `repeat rw [add_zero]`
 #. §3: `a + 0 + (0 + (0 + 0)) = b + 0 + 0`
 #. §4: `a = b`
-#: Game/Levels/Tutorial/L02rw.lean:112 Game/Levels/Tutorial/L05add_zero.lean:51
+#: Game/Levels/Tutorial/L02rw.lean:107 Game/Levels/Tutorial/L05add_zero.lean:51
 msgid ""
 "## Summary\n"
 "\n"
@@ -1906,7 +1914,7 @@ msgstr ""
 "Consegue seguir daqui? (nota: se você tentar §0 de novo, ele vai\n"
 "te levar de volta para onde você começou!)"
 
-#: Game/Levels/Tutorial/L02rw.lean:163
+#: Game/Levels/Tutorial/L02rw.lean:158
 msgid "Can you take it from here? Click on \"Next hint\" if you need a hint."
 msgstr ""
 "Consegue seguir daqui? Clique em \"Mostrar mais ajuda!\" se precisar de uma "
@@ -2077,7 +2085,7 @@ msgstr "Por fim, use um §0 direcionado para trocar §1 e §2."
 #. §0: `rw [«{h}»]`
 #. §1: `«{y}»`
 #. §2: `«{x}» + 7`
-#: Game/Levels/Tutorial/L02rw.lean:161
+#: Game/Levels/Tutorial/L02rw.lean:156
 msgid "First execute §0 to replace the §1 with §2."
 msgstr "Primeiro execute §0 para substituir §1 por §2."
 
@@ -2729,7 +2737,7 @@ msgstr ""
 #. §0: $x=37$
 #. §1: $x=37\\implies y=42$
 #. §2: $y=42$
-#: Game/Levels/Implication/L03apply.lean:49
+#: Game/Levels/Implication/L03apply.lean:57
 msgid "If §0 and we know that §1 then we can deduce §2."
 msgstr "Se §0 e sabemos que §1 então podemos deduzir §2."
 
@@ -2755,7 +2763,7 @@ msgstr ""
 #. §1: $y$
 #. §2: $y = x + 7$
 #. §3: $2y = 2(x + 7)$
-#: Game/Levels/Tutorial/L02rw.lean:158
+#: Game/Levels/Tutorial/L02rw.lean:153
 msgid "If §0 and §1 are natural numbers, and §2, then §3."
 msgstr "Se §0 e §1 são números naturais, e §2, então §3."
 
@@ -3094,7 +3102,7 @@ msgstr ""
 #. §7: $y$
 #. §8: `h`
 #. §9: `rw`
-#: Game/Levels/Tutorial/L02rw.lean:146
+#: Game/Levels/Tutorial/L02rw.lean:141
 #, fuzzy
 msgid ""
 "In this level the *goal* is §0 but to help us we\n"
@@ -3221,7 +3229,7 @@ msgstr ""
 #. §2: `y = 42`
 #. §3: `apply`
 #. §4: `apply`
-#: Game/Levels/Implication/L03apply.lean:40
+#: Game/Levels/Implication/L03apply.lean:48
 msgid ""
 "In this level, the hypothesis §0 is an *implication*. It says\n"
 "that *if* §1 *then* §2. We can use this\n"
@@ -3679,7 +3687,7 @@ msgid "Now finish the job with §0."
 msgstr "Agora termine o serviço com §0."
 
 #. §0: `exact`
-#: Game/Levels/Implication/L03apply.lean:53
+#: Game/Levels/Implication/L03apply.lean:61
 msgid "Now finish using the §0 tactic."
 msgstr "Agora termine usando a tática §0."
 
@@ -3884,7 +3892,7 @@ msgid "Now §0 will change §1 into §2."
 msgstr "Agora §0 vai transformar §1 em §2."
 
 #. §0: `rfl`
-#: Game/Levels/Tutorial/L02rw.lean:164
+#: Game/Levels/Tutorial/L02rw.lean:159
 msgid "Now §0 will work."
 msgstr "Agora §0 vai funcionar."
 
@@ -4252,7 +4260,7 @@ msgstr "Comece com §0."
 #. §0: `apply «{h2}» at «{h1}»`
 #. §1: `«{h1}»`
 #. §2: `«{y}» = 42`
-#: Game/Levels/Implication/L03apply.lean:51
+#: Game/Levels/Implication/L03apply.lean:59
 msgid "Start with §0. This will change §1 to §2."
 msgstr "Comece com §0. Isso vai transformar §1 em §2."
 
@@ -5478,7 +5486,7 @@ msgstr ""
 "em §0 ou em §1 é a melhor ideia."
 
 #. §0: `2 + 2 = 4`
-#: Game/Levels/Tutorial/L02rw.lean:167
+#: Game/Levels/Tutorial/L02rw.lean:162
 msgid "You now know enough tactics to prove §0! Let's begin the journey."
 msgstr ""
 "Agora você já conhece táticas suficientes para provar §0! Vamos começar a "
