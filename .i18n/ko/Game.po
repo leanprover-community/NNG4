@@ -1794,11 +1794,13 @@ msgstr "거꾸로 추론하기"
 #. §1: `0 ≠ 1`
 #. §2: `zero_ne_succ n`
 #. §3: `0 ≠ succ n`
+#. §4: `ne`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:23
 #, fuzzy
 msgid ""
 "As warm-up for §0 let's prove §1. To do this we need to\n"
 "introduce Peano's last axiom §2, a proof that §3.\n"
+"The §4 in the name is short for \"not equal\".\n"
 "To learn about this result, click on it in the list of lemmas on the right."
 msgstr ""
 "§0를 위한 준비운동으로 §1을 증명해 봅시다. 이를 위해 페아노의 마지막 공리 "
@@ -2719,7 +2721,7 @@ msgstr "$x$가 수라면 $0 \\le x$입니다."
 
 #. §0: $x$
 #. §1: $x \\le x$
-#: Game/Levels/LessOrEqual/L01le_refl.lean:74
+#: Game/Levels/LessOrEqual/L01le_refl.lean:76
 #: Game/Levels/LessOrEqual/L02zero_le.lean:17
 #: Game/Levels/LessOrEqual/L03le_succ_self.lean:15
 #, fuzzy
@@ -2789,7 +2791,7 @@ msgstr ""
 #. §1: $x=3$
 #: Game/Levels/Implication/L04succ_inj.lean:52
 #: Game/Levels/Implication/L05succ_inj2.lean:21
-#: Game/Levels/Algorithm/L05pred.lean:38
+#: Game/Levels/Algorithm/L05pred.lean:39
 #: Game/Levels/Algorithm/L07succ_ne_succ.lean:58
 #: Game/Levels/AdvAddition/L05add_right_eq_zero.lean:76
 #: Game/Levels/AdvAddition/L06add_left_eq_zero.lean:19
@@ -3480,7 +3482,7 @@ msgstr "자연수 게임"
 msgid "Next turn §0 into §1 with §2."
 msgstr ""
 
-#: Game/Levels/Implication/L09zero_ne_succ.lean:42
+#: Game/Levels/Implication/L09zero_ne_succ.lean:43
 #: Game/Levels/AdvAddition/L01add_right_cancel.lean:34
 msgid "Nice!"
 msgstr "좋습니다!"
@@ -3504,7 +3506,7 @@ msgstr ""
 
 #. §0: `succ_inj`
 #. §1: $0$
-#: Game/Levels/Algorithm/L05pred.lean:48
+#: Game/Levels/Algorithm/L05pred.lean:49
 #, fuzzy
 msgid ""
 "Nice! You've proved §0!\n"
@@ -3541,7 +3543,7 @@ msgstr "참고: 이 정리는 최종 보스에서 유용합니다!"
 #. §0: `1`
 #. §1: `succ 0`
 #. §2: `«{h}»`
-#: Game/Levels/Implication/L09zero_ne_succ.lean:36
+#: Game/Levels/Implication/L09zero_ne_succ.lean:37
 #, fuzzy
 msgid "Now change §0 to §1 in §2."
 msgstr "이제 §2에서 §0를 §1로 바꾸세요."
@@ -3642,7 +3644,7 @@ msgid "Now you can §0"
 msgstr ""
 
 #. §0: `apply zero_ne_succ at «{h}»`
-#: Game/Levels/Implication/L09zero_ne_succ.lean:38
+#: Game/Levels/Implication/L09zero_ne_succ.lean:39
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:75
 msgid "Now you can §0."
 msgstr ""
@@ -4051,7 +4053,7 @@ msgid ""
 msgstr "§0로 시작하세요(§1이 §2의 표기법일 뿐이라는 점을 기억하세요)."
 
 #. §0: `rw [← pred_succ «{a}»]`
-#: Game/Levels/Algorithm/L05pred.lean:40
+#: Game/Levels/Algorithm/L05pred.lean:41
 #, fuzzy
 msgid "Start with §0 and take it from there."
 msgstr "§0로 시작하고 나머지는 스스로 해 보세요."
@@ -4116,7 +4118,7 @@ msgstr ""
 "§0로 시작해 목표를 그 대우로 바꾸세요. 즉 가정 §1과 목표 §2로 바꿉니다."
 
 #. §0: `intro h`
-#: Game/Levels/Implication/L09zero_ne_succ.lean:34
+#: Game/Levels/Implication/L09zero_ne_succ.lean:35
 #: Game/Levels/LessOrEqual/L04le_trans.lean:33
 #: Game/Levels/LessOrEqual/L08le_total.lean:23
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:22
@@ -4296,7 +4298,7 @@ msgstr "이전 정리를 사용해 이 정리를 증명할 수 있습니다."
 #. §0: `«{x}» ≤ «{x}»`
 #. §1: `«{x}» = «{x}» + 0`
 #. §2: `use 0`
-#: Game/Levels/LessOrEqual/L01le_refl.lean:76
+#: Game/Levels/LessOrEqual/L01le_refl.lean:78
 #, fuzzy
 msgid ""
 "The reason §0 is because §1.\n"
@@ -4383,6 +4385,11 @@ msgid ""
 "a useful role when battling a big boss later on."
 msgstr ""
 "이 레벨은 생각보다 중요합니다. 나중에 큰 보스와 싸울 때 유용한 역할을 합니다."
+
+#. §0: `induction b with d hd`
+#: Game/Levels/Multiplication/L03succ_mul.lean:34
+msgid "This level needs induction. Try §0."
+msgstr ""
 
 #. §0: `a ≠ 0`
 #. §1: `b ≠ 0`
@@ -4806,7 +4813,9 @@ msgid ""
 "way to define functions from types such as the naturals.\n"
 "\n"
 "Let's define a new function §1 from the naturals to the naturals, which\n"
-"attempts to subtract 1 from the input. The definition is this:\n"
+"attempts to subtract 1 from the input. The name is short for "
+"\"predecessor\".\n"
+"The definition is this:\n"
 "\n"
 "§2\n"
 "\n"
@@ -5254,7 +5263,7 @@ msgstr "이제 §0로 마무리할 수 있습니다."
 msgid "You can now §0"
 msgstr ""
 
-#: Game/Levels/LessOrEqual/L01le_refl.lean:79
+#: Game/Levels/LessOrEqual/L01le_refl.lean:81
 msgid "You can probably take it from here."
 msgstr "이제부터는 아마 스스로 할 수 있을 겁니다."
 
@@ -5735,7 +5744,9 @@ msgstr ""
 #. §2: `a ≤ b`
 #. §3: `c`
 #. §4: `b = a + c`
-#. §5: `use`
+#. §5: `≤`
+#. §6: `le`
+#. §7: `use`
 #: Game/Levels/LessOrEqual/L01le_refl.lean:56
 #, fuzzy
 msgid ""
@@ -5744,7 +5755,10 @@ msgid ""
 "a number §3 such that §4. This definition works\n"
 "because there are no negative numbers in this game.\n"
 "\n"
-"To *prove* an \"exists\" statement, use the §5 tactic.\n"
+"In the names of theorems, §5 is written §6, which is short for \"less than "
+"or equal\".\n"
+"\n"
+"To *prove* an \"exists\" statement, use the §7 tactic.\n"
 "Let's see an example."
 msgstr ""
 "§0는 §1의 *표기법* 입니다. 이 \"거꾸로 된 E\"는 \"존재한다\"는 뜻입니다. 따라"
@@ -5806,8 +5820,8 @@ msgstr ""
 #: Game/Levels/Tutorial/L03two_eq_ss0.lean:33
 #: Game/Levels/Tutorial/L03two_eq_ss0.lean:36
 #: Game/Levels/Addition/L03add_comm.lean:18
-#: Game/Levels/Implication/L09zero_ne_succ.lean:29
-#: Game/Levels/Algorithm/L05pred.lean:33
+#: Game/Levels/Implication/L09zero_ne_succ.lean:30
+#: Game/Levels/Algorithm/L05pred.lean:34
 #: Game/Levels/Algorithm/L06is_zero.lean:30
 #: Game/Levels/Algorithm/L06is_zero.lean:33
 #: Game/Levels/Algorithm/L06is_zero.lean:36
@@ -5819,7 +5833,7 @@ msgstr "§0는 §1의 증명입니다."
 #. §0: `le_refl x`
 #. §1: `x ≤ x`
 #. §2: $\\le$
-#: Game/Levels/LessOrEqual/L01le_refl.lean:67
+#: Game/Levels/LessOrEqual/L01le_refl.lean:69
 #, fuzzy
 msgid ""
 "§0 is a proof of §1.\n"
@@ -6402,6 +6416,13 @@ msgstr ""
 msgid "§0 will do this."
 msgstr ""
 
+#. §0: `add_right_comm`
+#: Game/Levels/Multiplication/L03succ_mul.lean:40
+msgid ""
+"§0, which you proved in the last level of\n"
+"Addition World, will be useful here."
+msgstr ""
+
 #. §0: `Add a b`
 #. §1: `a + b`
 #. §2: `add_zero a : a + 0 = a`
@@ -6491,7 +6512,7 @@ msgstr ""
 #: Game/Levels/Tutorial/L08twoaddtwo.lean:21
 #: Game/Levels/Implication/L06intro.lean:34
 #: Game/Levels/Implication/L07intro2.lean:14
-#: Game/Levels/Implication/L09zero_ne_succ.lean:32
+#: Game/Levels/Implication/L09zero_ne_succ.lean:33
 #: Game/Levels/Implication/L10one_ne_zero.lean:43
 #: Game/Levels/Implication/L11two_add_two_ne_five.lean:17
 #: Game/Levels/Algorithm/L02add_algo1.lean:34
