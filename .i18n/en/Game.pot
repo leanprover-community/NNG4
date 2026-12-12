@@ -3089,6 +3089,11 @@ msgid "This level is more important than you think; it plays\n"
 "a useful role when battling a big boss later on."
 msgstr ""
 
+#. §0: `induction b with d hd`
+#: Game/Levels/Multiplication/L03succ_mul.lean:34
+msgid "This level needs induction. Try §0."
+msgstr ""
+
 #. §0: `a ≠ 0`
 #. §1: `b ≠ 0`
 #. §2: `a * b ≠ 0`
@@ -4606,6 +4611,12 @@ msgstr ""
 #. §0: `rw [one_eq_succ_zero]`
 #: Game/Levels/Tutorial/L07add_succ.lean:44
 msgid "§0 will do this."
+msgstr ""
+
+#. §0: `add_right_comm`
+#: Game/Levels/Multiplication/L03succ_mul.lean:40
+msgid "§0, which you proved in the last level of\n"
+"Addition World, will be useful here."
 msgstr ""
 
 #. §0: `Add a b`
