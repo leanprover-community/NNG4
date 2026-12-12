@@ -1,8 +1,12 @@
-import Game.MyNat.Multiplication
+module
+
+public import Game.MyNat.Multiplication
+
+@[expose] public section
 
 namespace MyNat
 
-def le (a b : ℕ) :=  ∃ (c : ℕ), b = a + c
+def le (a b : ℕ) := ∃ (c : ℕ), b = a + c
 
 /-
 
@@ -25,10 +29,11 @@ that mathematicians found building the basic API a lot more confusing than
 with the existence definition.
 -/
 
--- notation
-instance : LE MyNat := ⟨MyNat.le⟩
+/--
+`a ≤ b` on `ℕ` is notation for `∃ (c : ℕ), b = a + c`
+-/
+infix:50 (name := myNatLE) (priority := high) unicode(" ≤ ", " <= ") => MyNat.le
 
--- We don't use this any more; I tell the users `≤` is *notation*
--- theorem le_iff_exists_add (a b : ℕ) : a ≤ b ↔ ∃ (c : ℕ), b = a + c := Iff.rfl
+macro_rules (kind := myNatLE) | `($x ≤ $y) => `(binrel% MyNat.le $x $y)
 
 end MyNat

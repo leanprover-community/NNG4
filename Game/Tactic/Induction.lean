@@ -1,10 +1,15 @@
-import Lean.Elab.Tactic.Basic
-import Lean.Elab.Tactic.Induction
-import Batteries.Tactic.OpenPrivate
-import Batteries.Data.List.Basic
-import Game.MyNat.Definition
-import Mathlib.Lean.Expr.Basic
-import Mathlib.Tactic.Cases
+module
+
+public import Lean.Elab.Tactic.Basic
+public import Lean.Elab.Tactic.Induction
+public import Batteries.Data.List.Basic
+public import Game.MyNat.Definition
+public import Mathlib.Lean.Expr.Basic
+public import Mathlib.Tactic.Cases
+
+import all Lean.Elab.Tactic.Induction
+
+@[expose] public section
 
 namespace MyNat
 
@@ -35,8 +40,6 @@ open Lean Parser Tactic
 open Meta Elab Elab.Tactic
 open Mathlib.Tactic
 
-open private getElimNameInfo generalizeTargets generalizeVars from Lean.Elab.Tactic.Induction
-
 /--
 Modified `induction` tactic for this game.
 
@@ -44,7 +47,7 @@ Usage: `induction n with d hd`.
 
 *(The actual `induction` tactic has a more complex `with`-argument that works differently)*
 -/
-elab (name := MyNat.induction) "induction " tgts:(Parser.Tactic.elimTarget,+)
+elab (name := MyNat.induction) (priority := high) "induction " tgts:(Parser.Tactic.elimTarget,+)
     usingArg:((" using " ident)?)
     withArg:((" with" (ppSpace colGt binderIdent)+)?)
     genArg:((" generalizing" (ppSpace colGt ident)+)?) : tactic => do

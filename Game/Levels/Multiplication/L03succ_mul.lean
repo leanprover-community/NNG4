@@ -31,12 +31,15 @@ TheoremDoc MyNat.succ_mul as "succ_mul" in "*"
 $(\operatorname{succ}\ a) \times b = a\times b + b$. -/
 Statement succ_mul
     (a b : ℕ) : succ a * b = a * b + b := by
+  Hint (hidden := true) "This level needs induction. Try `induction b with d hd`."
   induction b with d hd
   · rw [mul_zero]
     rw [mul_zero]
     rw [add_zero]
     rfl
-  · rw [mul_succ]
+  · Hint (hidden := true) "`add_right_comm`, which you proved in the last level of
+    Addition World, will be useful here."
+    rw [mul_succ]
     rw [mul_succ]
     rw [hd]
     rw [add_succ]

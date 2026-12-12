@@ -31,7 +31,7 @@ TheoremDoc MyNat.add_assoc as "add_assoc" in "+"
 In other words, if $a, b$ and $c$ are arbitrary natural numbers, we have
 $ (a + b) + c = a + (b + c). $ -/
 Statement add_assoc (a b c : ℕ) : a + b + c = a + (b + c) := by
-  Hint "Remember that when Lean writes `a + b + c`, it means `(a + b) + c`.
+  Hint "Remember that when Lean writes `{a} + {b} + {c}`, it means `({a} + {b}) + {c}`.
   If you are not sure where the brackets are in an expression, just hover
   your cursor over it and look at what gets highlighted. For example,
   hover over both `+` symbols on the left hand side of the goal and

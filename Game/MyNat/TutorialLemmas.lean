@@ -1,4 +1,9 @@
-import Game.MyNat.Addition
+module
+
+public import Game.MyNat.Addition
+
+@[expose] public section
+
 /-
 This file adds proofs of results which were used in Tutorial World but
 which we can't import (because tutorial world imports multiplication

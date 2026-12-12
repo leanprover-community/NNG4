@@ -42,7 +42,16 @@ make progress with the `use` tactic, and if you have a hypothesis
 -/
 DefinitionDoc LE as "≤"
 
-NewDefinition LE
+/--
+`∃ c, b = a + c` means "there exists a number `c` such that `b = a + c` is true."
+
+In the goal, you can use the tactic `use x` to provide which `c` satisfies the
+expression. In an assumption `h : ∃ c, b = a + c`, you can use `cases h with c hc`
+to get a `c` and a proof `hc : b = a + c`.
+ -/
+DefinitionDoc Exists as "∃"
+
+NewDefinition LE Exists
 
 Introduction
 "

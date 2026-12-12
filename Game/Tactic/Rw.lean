@@ -1,6 +1,10 @@
-import Mathlib.Lean.Expr.Basic
-import Lean.Elab.Tactic.Basic
-import Lean.Elab.Tactic.Rewrite
+module
+
+public meta import Mathlib.Lean.Expr.Basic
+public meta import Lean.Elab.Tactic.Basic
+public meta import Lean.Elab.Tactic.Rewrite
+
+@[expose] public section
 
 /-!
 # Modified `rw`
@@ -17,9 +21,9 @@ open Lean.Meta Lean.Elab.Tactic Lean.Parser.Tactic
 /--
 Modified `rw` tactic. For this game, `rw` works exactly like `rewrite`.
 -/
-syntax (name := rewriteSeq) "rw" (config)? rwRuleSeq (location)? : tactic
+syntax (name := rewriteSeq) (priority := high) "rw" (config)? rwRuleSeq (location)? : tactic
 
-@[tactic MyNat.rewriteSeq] def evalRewriteSeq : Tactic := fun stx => do
+@[tactic MyNat.rewriteSeq] meta def evalRewriteSeq : Tactic := fun stx => do
   let cfg ← elabRewriteConfig stx[1]
   let loc   := expandOptLocation stx[3]
   withRWRulesSeq stx[0] stx[2] fun symm term => do
@@ -27,3 +31,9 @@ syntax (name := rewriteSeq) "rw" (config)? rwRuleSeq (location)? : tactic
       (rewriteLocalDecl term symm · cfg)
       (rewriteTarget term symm cfg)
       (throwTacticEx `rewrite · "did not find instance of the pattern in the current goal")
+
+/--
+Modified `nth_rw` tactic which works like `nth_rewrite`
+-/
+macro "nth_rw" c:optConfig ppSpace nums:(num)+ s:rwRuleSeq loc:(location)? : tactic => do
+  `(tactic| rewrite $[$(getConfigItems c)]* (occs := .pos [$[$nums],*]) $s:rwRuleSeq $(loc)?)
