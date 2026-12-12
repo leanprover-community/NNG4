@@ -10,13 +10,12 @@ namespace MyNat
 TheoremDoc MyNat.le_total as "le_total" in "≤"
 
 Introduction "
-This is I think the toughest level yet. Tips: if `a` is a number
-then `cases a with b` will split into cases `a = 0` and `a = succ b`.
-And don't go left or right until your hypotheses guarantee that
+This is I think the toughest level yet.
+Don't go left or right until your hypotheses guarantee that
 you can prove the resulting goal!
 
 I've left hidden hints; if you need them, retry from the beginning
-and click on \"Show more help!\"
+and click on \"Next hint\"
 "
 
 /-- If $x$ and $y$ are numbers, then either $x \leq y$ or $y \leq x$. -/

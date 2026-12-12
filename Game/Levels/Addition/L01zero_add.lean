@@ -28,9 +28,6 @@ will ask us to show that if `0 + d = d` then `0 + succ d = succ d`. Because
 `0` and successor are the only way to make numbers, this will cover all the cases.
 
 See if you can do your first induction proof in Lean.
-
-(By the way, if you are still in the \"Raw code\" mode from the last world, you can swap
-back to \"Typewriter\" mode by clicking the `>_` button in the top right.)
 "
 
 /--
@@ -43,8 +40,8 @@ TheoremDoc MyNat.zero_add as "zero_add" in "+"
 
 /-- For all natural numbers $n$, we have $0 + n = n$. -/
 Statement zero_add (n : ℕ) : 0 + n = n := by
-  Hint "You can start a proof by induction on `n` by typing:
-  `induction n with d hd`."
+  Hint "You can start a proof by induction on `{n}` by typing:
+  `induction {n} with d hd`."
   induction n with d hd
   · Hint "Now you have two goals. Once you proved the first, you will jump to the second one.
     This first goal is the base case $n = 0$.
@@ -89,6 +86,13 @@ the second has an assumption `hd : 0 + d = d` and goal
 
 Note that you must prove the first
 goal before you can access the second one.
+
+### Generalizing
+
+`induction b with d hd generalizing c` generalises `c` in the
+induction hypothesis, so that you get `hd : ∀ (c : ℕ), a + c = succ d`
+instead of `hd : a + c = succ d`.
+
 -/
 TacticDoc induction insert "induction $_ with $+"
 

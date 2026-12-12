@@ -66,14 +66,14 @@ Introduction
 "Multiplication usually makes a number bigger, but multiplication by zero can make
 it smaller. Thus many lemmas about inequalities and multiplication need the
 hypothesis `a ≠ 0`. Here is a key lemma that enables us to use this hypothesis.
-To help us with the proof, we can use the `tauto` tactic. Click on the tactic's name
-on the right to see what it does.
+To help us with the proof, we can use the `tauto` tactic. The name is short for
+\"tautology\". Click on the tactic's name on the right to see what it does.
 "
 
 Statement eq_succ_of_ne_zero (a : ℕ) (ha : a ≠ 0) : ∃ n, a = succ n := by
-  Hint "Start with `cases a with d` to do a case split on `a = 0` and `a = succ d`."
+  Hint "Start with `cases {a} with d` to do a case split on `{a} = 0` and `{a} = succ d`."
   cases a with d
-  · Hint "In the \"base case\" we have a hypothesis `ha : 0 ≠ 0`, and you can deduce anything
+  · Hint "In the \"base case\" we have a hypothesis `{ha} : 0 ≠ 0`, and you can deduce anything
   from a false statement. The `tauto` tactic will close this goal."
     tauto
   · use d
