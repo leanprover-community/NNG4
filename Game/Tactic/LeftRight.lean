@@ -1,4 +1,12 @@
-/- Copied from mathlib. -/
+/-
+Copyright (c) 2022 Siddhartha Gadgil. All rights reserved.
+Released under Apache 2.0 license as described in the file `licenses/LICENSE_MATHLIB_APACHE`.
+Authors: Siddhartha Gadgil
+
+Copied and modified from mathlib (`Mathlib/Tactic/LeftRight.lean`).
+
+Modifications by: Jon Eugster
+-/
 
 module
 

@@ -1,3 +1,13 @@
+/-
+Copyright (c) 2020 Microsoft Corporation. All rights reserved.
+Released under Apache 2.0 license as described in the file `licenses/LICENSE_LEAN4_APACHE`.
+Authors: Leonardo de Moura
+
+Copied and modified from Lean core (`Lean/Elab/Tactic/Rewrite.lean`).
+
+Modifications by: Jon Eugster
+-/
+
 module
 
 public meta import Mathlib.Lean.Expr.Basic
