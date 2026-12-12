@@ -1,9 +1,14 @@
-/- Copied from mathlb. -/
-import Lean
+/- Copied from mathlib. -/
+
+module
+
+public import Lean
+
+@[expose] public section
 
 namespace Game.Tactic.LeftRight
 open Lean Meta Elab Tactic
-def leftRightMeta (name : Name) (idx max : Nat) (goal : MVarId) : MetaM (List MVarId) := do
+meta def leftRightMeta (name : Name) (idx max : Nat) (goal : MVarId) : MetaM (List MVarId) := do
   goal.withContext do
     goal.checkNotAssigned name
     let target ←  goal.getType'

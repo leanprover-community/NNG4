@@ -1,5 +1,9 @@
-import Game.Tactic.LabelAttr
-import Game.MyNat.Definition
+module
+
+public import Game.Tactic.LabelAttr
+public import Game.MyNat.Definition
+
+@[expose] public section
 
 -- to get numerals of type MyNat to reduce to MyNat.succ (MyNat.succ ...)
 @[MyNat_decide]

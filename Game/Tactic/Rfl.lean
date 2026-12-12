@@ -1,5 +1,8 @@
-import Lean.Meta.Tactic.Refl
-import Lean.Elab.Tactic.Basic
+module
+
+public meta import Lean.Meta.Tactic.Refl
+public meta import Lean.Elab.Tactic.Basic
+@[expose] public section
 
 /-! # `rfl` tactic
 
@@ -11,7 +14,7 @@ open Lean Meta Elab Tactic
 /--
 Close given goal using `Iff.refl`.
 -/
-def Lean.MVarId.iffRefl (mvarId : MVarId) : MetaM Unit := do
+meta def Lean.MVarId.iffRefl (mvarId : MVarId) : MetaM Unit := do
   mvarId.withContext do
     mvarId.checkNotAssigned `iffRefl
     let targetType ← mvarId.getType'
@@ -33,7 +36,7 @@ namespace MyNat
 Note that the version for this game is somewhat weaker than the real one. -/
 syntax (name := rfl) (priority := high) "rfl" : tactic
 
-@[tactic MyNat.rfl] def evalRfl : Tactic := fun _ =>
+@[tactic MyNat.rfl] meta def evalRfl : Tactic := fun _ =>
   liftMetaTactic fun mvarId => withReducible do
     let targetType ← mvarId.getType'
     match targetType.getAppFn with

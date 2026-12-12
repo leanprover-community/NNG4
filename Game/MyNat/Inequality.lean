@@ -1,7 +1,11 @@
-import Game.MyNat.Multiplication
+module
+
+public import Game.MyNat.Multiplication
 
 -- this is one of *three* routes to
 -- canonically_ordered_comm_semiring
+
+@[expose] public section
 
 namespace MyNat
 

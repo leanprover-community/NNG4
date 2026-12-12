@@ -1,4 +1,8 @@
-import Mathlib.Tactic.Use
+module
+
+public meta import Mathlib.Tactic.Use
+
+@[expose] public section
 
 /-!
 Defines the `use` tactic.

@@ -1,7 +1,11 @@
-import Game.MyNat.Definition
-import Mathlib.Tactic.ApplyAt
-import Mathlib.Tactic.Contrapose
-import Mathlib.Tactic.Have
+module
+
+public import Game.MyNat.Definition
+public import Mathlib.Tactic.ApplyAt
+public import Mathlib.Tactic.Contrapose
+public import Mathlib.Tactic.Have
+
+@[expose] public section
 
 namespace MyNat
 

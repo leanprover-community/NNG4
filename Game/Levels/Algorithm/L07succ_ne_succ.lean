@@ -17,11 +17,9 @@ to \"does `a = b`?\"
 Here is the algorithm. First note that `a` and `b` are numbers, and hence
 are either `0` or successors.
 
-*) If `a` and `b` are both `0`, return \"yes\".
-
-*) If one is `0` and the other is `succ n`, return \"no\".
-
-*) If `a = succ m` and `b = succ n`, then return the answer to \"does `m = n`?\"
+* If `a` and `b` are both `0`, return \"yes\".
+* If one is `0` and the other is `succ n`, return \"no\".
+* If `a = succ m` and `b = succ n`, then return the answer to \"does `m = n`?\"
 
 Our job now is to *prove* that this algorithm always gives the correct answer. The proof that
 `0 = 0` is `rfl`. The proof that `0 ≠ succ n` is `zero_ne_succ n`, and the proof

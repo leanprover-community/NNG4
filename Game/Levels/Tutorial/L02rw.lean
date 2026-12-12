@@ -19,18 +19,13 @@ all `X`s in the goal to `Y`s. It's the way to \"substitute in\".
 ## Variants
 
 * `rw [← h]` (changes `Y`s to `X`s; get the back arrow by typing `\left ` or `\l`.)
-
 * `rw [h1, h2]` (a sequence of rewrites)
-
 * `rw [h] at h2` (changes `X`s to `Y`s in hypothesis `h2`)
-
 * `rw [h] at h1 h2 ⊢` (changes `X`s to `Y`s in two hypotheses and the goal;
-get the `⊢` symbol with `\|-`.)
-
+  get the `⊢` symbol with `\|-`.)
 * `repeat rw [add_zero]` will keep changing `? + 0` to `?`
-until there are no more matches for `? + 0`.
-
-* `nth_rewrite 2 [h]` will change only the second `X` in the goal to `Y`.
+  until there are no more matches for `? + 0`.
+* `nth_rw 2 [h]` will change only the second `X` in the goal to `Y`.
 
 ### Example:
 
@@ -105,7 +100,7 @@ that `a + ? = ? + a`, and `add_comm a c` is a proof that `a + c = c + a`.
 
 If `h : X = Y` then `rw [h]` will turn all `X`s into `Y`s.
 If you only want to change the 37th occurrence of `X`
-to `Y` then do `nth_rewrite 37 [h]`.
+to `Y` then do `nth_rw 37 [h]`.
 -/
 TacticDoc rw insert "rw [$+]"
 
@@ -129,19 +124,19 @@ TacticDoc «repeat» insert "repeat $;"
 ## Summary
 
 If `h : X = Y` and there are several `X`s in the goal, then
-`nth_rewrite 3 [h]` will just change the third `X` to a `Y`.
+`nth_rw 3 [h]` will just change the third `X` to a `Y`.
 
 ## Example
 
-If the goal is `2 + 2 = 4` then `nth_rewrite 2 [two_eq_succ_one]`
+If the goal is `2 + 2 = 4` then `nth_rw 2 [two_eq_succ_one]`
 will change the goal to `2 + succ 1 = 4`. In contrast, `rw [two_eq_succ_one]`
 will change the goal to `succ 1 + succ 1 = 4`.
 -/
-TacticDoc nth_rewrite insert "nth_rewrite $_ [$+]"
+TacticDoc nth_rw insert "nth_rw $_ [$+]"
 
 NewTactic rw
 
-NewHiddenTactic «repeat» nth_rewrite
+NewHiddenTactic «repeat» nth_rw
 
 Introduction
 "

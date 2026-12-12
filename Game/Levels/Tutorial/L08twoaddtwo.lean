@@ -15,13 +15,13 @@ Introduction
 
   One last hint. If `h : X = Y` then `rw [h]` will change *all* `X`s into `Y`s.
   If you only want to change one of them, say the 3rd one, then use
-  `nth_rewrite 3 [h]`.
+  `nth_rw 3 [h]`.
 "
 
 /-- $2+2=4$. -/
 Statement : (2 : ℕ) + 2 = 4 := by
-  Hint (hidden := true) "`nth_rewrite 2 [two_eq_succ_one]` is I think quicker than `rw [two_eq_succ_one]`."
-  nth_rewrite 2 [two_eq_succ_one]
+  Hint (hidden := true) "`nth_rw 2 [two_eq_succ_one]` is I think quicker than `rw [two_eq_succ_one]`."
+  nth_rw 2 [two_eq_succ_one]
   Hint (hidden := true) "Now you can `rw [add_succ]`"
   rw [add_succ]
   rw [one_eq_succ_zero]
@@ -36,7 +36,7 @@ Conclusion
 Here is an example proof of 2+2=4 showing off various techniques.
 
 ```lean
-nth_rewrite 2 [two_eq_succ_one] -- only change the second `2` to `succ 1`.
+nth_rw 2 [two_eq_succ_one] -- only change the second `2` to `succ 1`.
 rw [add_succ]
 rw [one_eq_succ_zero]
 rw [add_succ, add_zero] -- two rewrites at once
@@ -45,13 +45,10 @@ rw [← four_eq_succ_three]
 rfl
 ```
 
-Optional extra: you can run this proof yourself. Switch the game into \"Raw code\" mode by clicking
-on the `>_` button in the top left. You can now see your proof
-written as several lines of code. Move your cursor between lines to see
-the goal state at any point. Now cut and paste your code elsewhere if you
-want to save it, and paste the above proof in instead. Move your cursor
-around to investigate. When you've finished, use the `>_` menu again to
-move back into \"Typewriter\" mode.
+Optional extra: you can run this proof yourself. Switch the game's mask to \"Raw code\"
+by clicking the `>_` button. Now cut and paste your proof somewhere else if you
+want to save if, and paste the above proof in instead. Then switch back to
+\"Typewriter\" and look at the stages of this proof.
 
 You have finished tutorial world!
 Click \"Home\" to go back to the
