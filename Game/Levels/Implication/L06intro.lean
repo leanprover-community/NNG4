@@ -35,5 +35,5 @@ In Lean, we do this with the `intro` tactic.
 Statement (x : ℕ) : x = 37 → x = 37 := by
   Hint "Start with `intro h` to assume the hypothesis and call its proof `h`."
   intro h
-  Hint (hidden := true) "Now `exact h` finishes the job."
+  Hint (hidden := true) "Now `exact {h}` finishes the job."
   exact h

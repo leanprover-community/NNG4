@@ -28,11 +28,11 @@ Statement (x : ℕ) (h : x + 1 = 4) : x = 3 := by
   Hint "Now rewrite `four_eq_succ_three` backwards to make the goal
   equal to the hypothesis."
   rw [← four_eq_succ_three]
-  Hint "You can now finish with `exact h`."
+  Hint "You can now finish with `exact {h}`."
   exact h
 
 Conclusion "Many people find `apply t at h` easy, but some find `apply t` confusing.
 If you find it confusing, then just argue forwards.
 
 You can read more about the `apply` tactic in its documentation, which you can view by
-clicking on the tactic in the list on the right."
+clicking on the tactic in inventory on the right."

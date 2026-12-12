@@ -46,7 +46,14 @@ as mathematicians are concerned, and who cares what the definition of addition i
 -/
 TacticDoc rfl
 
+/--
+Equality states that two things are the same. `X = X` is proven by `rfl` and other
+equalities need to be brought into that form first.
+-/
+DefinitionDoc Eq as "="
+
 NewTactic rfl
+NewDefinition Eq
 
 Introduction
 "
@@ -58,11 +65,12 @@ Those numbers have names like $37$. Other numbers will be secret. They're called
 like $x$ and $q$. We know $x$ is a number, we just don't know which one.
 
 In this first level we're going to prove the theorem that $37x + q = 37x + q$.
-You can see `x q : ℕ` in the *Objects* below, which means that `x` and `q`
+You can see `x : ℕ` and `q : ℕ` in the *Objects* below, which means that `x` and `q`
 are numbers.
 
 We solve goals in Lean using *Tactics*, and the first tactic we're
 going to learn is called `rfl`, which proves all theorems of the form $X = X$.
+The name is short for \"reflexivity\".
 
 Prove that $37x+q=37x+q$ by executing the `rfl` tactic.
 "
@@ -79,7 +87,7 @@ Conclusion
 Congratulations! You completed your first verified proof!
 
 Remember that `rfl` is a *tactic*. If you ever want information about the `rfl` tactic,
-you can click on `rfl` in the list of tactics on the right.
+you can click on `rfl` in the inventory on the right.
 
 Now click on \"Next\" to learn about the `rw` tactic.
 "

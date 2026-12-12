@@ -33,9 +33,9 @@ TheoremDoc MyNat.zero_ne_one as "zero_ne_one" in "012"
 Statement zero_ne_one : (0 : ℕ) ≠ 1 := by
   Hint "Start with `intro h`."
   intro h
-  Hint "Now change `1` to `succ 0` in `h`."
+  Hint "Now change `1` to `succ 0` in `{h}`."
   rw [one_eq_succ_zero] at h  -- **TODO** this line is not needed :-/
-  Hint "Now you can `apply zero_ne_succ at h`."
+  Hint "Now you can `apply zero_ne_succ at {h}`."
   apply zero_ne_succ at h -- **TODO** cripple `apply`.
   exact h
 

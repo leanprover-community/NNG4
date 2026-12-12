@@ -22,7 +22,7 @@ TheoremDoc MyNat.add_comm as "add_comm" in "+"
 In other words, if `a` and `b` are arbitrary natural numbers, then
 $a + b = b + a$. -/
 Statement add_comm (a b : ℕ) : a + b = b + a := by
-  Hint (hidden := true) "Induction on `a` or `b` -- it's all the same in this one."
+  Hint (hidden := true) "Induction on `{a}` or `{b}` -- it's all the same in this one."
   induction b with d hd
   · rw [add_zero, zero_add]
     rfl
