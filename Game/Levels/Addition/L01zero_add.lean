@@ -86,6 +86,13 @@ the second has an assumption `hd : 0 + d = d` and goal
 
 Note that you must prove the first
 goal before you can access the second one.
+
+### Generalizing
+
+`induction b with d hd generalizing c` generalises `c` in the
+induction hypothesis, so that you get `hd : ∀ (c : ℕ), a + c = succ d`
+instead of `hd : a + c = succ d`.
+
 -/
 TacticDoc induction insert "induction $_ with $+"
 

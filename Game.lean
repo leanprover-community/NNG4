@@ -75,8 +75,6 @@ Alternatively, if you experience issues / bugs you can also open github issues u
 the \"Feedback\" option from the menu.
 "
 
-Dependency Implication → Power -- `Power` uses `≠` which is introduced in `Implication`
-
 /-! Information to be displayed on the servers landing page. -/
 Languages "de" "en" "fr" "it" "ko" "pt-BR" "ru" "uk" "zh"
 CaptionShort "The classical introduction game for Lean."
@@ -89,6 +87,8 @@ CoverImage "images/cover.png"
 Settings
   -- do not display bundled `A B : Prop`.
   (unbundleHyps := true)
+
+Dependency Implication → Power -- `Power` uses `≠` which is introduced in `Implication`
 
 -- set_option lean4game.showDependencyReasons true
 

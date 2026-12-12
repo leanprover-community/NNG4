@@ -7,13 +7,13 @@ namespace MyNat
 /--
 Equality. `X = X` is proven by `rfl`.
 -/
-infixl:65 (name := myNatEq) (priority := high) " = " => Eq
+infix:50 (name := myNatEq) (priority := high) " = " => Eq
 
-macro_rules (kind := myNatEq) | `($x = $y) => `(binop% Eq $x $y)
+macro_rules (kind := myNatEq) | `($x = $y) => `(binrel% Eq $x $y)
 
 /--
-Equality. `X = X` is proven by `rfl`.
+Inequality. `X ≠ Y` means the implication `X = Y → False`.
 -/
-infixl:65 (name := myNatNe) (priority := high) " ≠ " => Ne
+infix:50 (name := myNatNe) (priority := high) " ≠ " => Ne
 
-macro_rules (kind := myNatNe) | `($x ≠ $y) => `(binop% Ne $x $y)
+macro_rules (kind := myNatNe) | `($x ≠ $y) => `(binrel% Ne $x $y)

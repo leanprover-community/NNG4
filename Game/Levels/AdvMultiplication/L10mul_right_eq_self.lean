@@ -12,8 +12,8 @@ namespace MyNat
 TheoremDoc MyNat.mul_right_eq_self as "mul_right_eq_self" in "*"
 
 Introduction
-"The lemma proved in the final level of this world will be helpful
-in Divisibility World.
+"The lemma proved in the final level of this world would be helpful
+in a future Divisibility World.
 "
 
 Statement mul_right_eq_self (a b : ℕ) (ha : a ≠ 0) (h : a * b = a) : b = 1 := by

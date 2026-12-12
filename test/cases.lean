@@ -1,5 +1,5 @@
 import Game.Tactic.Cases
-import Game.MyNat.Inequality
+import Game.MyNat.LE
 
 namespace MyNat
 

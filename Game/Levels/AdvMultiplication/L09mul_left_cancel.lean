@@ -11,6 +11,15 @@ namespace MyNat
 /-- `mul_left_cancel a b c` is a proof that if `a ≠ 0` and `a * b = a * c` then `b = c`. -/
 TheoremDoc MyNat.mul_left_cancel as "mul_left_cancel" in "*"
 
+/-- `∀ (c : ℕ), a * d = a * c → d = c` means "for all numbers `c`, we have …".
+
+You can treat this as `a * d = a * ? → d = ?` where `?` is a hole which will be filled in
+from context.
+-/
+DefinitionDoc Forall as "∀"
+
+NewDefinition Forall
+
 Introduction
 "
 In this level we prove that if `a * b = a * c` and `a ≠ 0` then `b = c`. It is tricky, for
