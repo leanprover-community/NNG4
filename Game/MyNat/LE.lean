@@ -1,4 +1,8 @@
-import Game.MyNat.Multiplication
+module
+
+public import Game.MyNat.Multiplication
+
+@[expose] public section
 
 namespace MyNat
 

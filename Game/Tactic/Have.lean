@@ -1,6 +1,11 @@
 /- copied from mathlib. -/
-import Lean
+
+module
+
+public import Lean
 -- import Mathlib.Data.Array.Defs
+
+@[expose] public section
 
 /--
 Uses `checkColGt` to prevent
@@ -16,7 +21,7 @@ have h
   exact Nat
 ```
 -/
-def Lean.Parser.Term.haveIdLhs' : Parser :=
+meta def Lean.Parser.Term.haveIdLhs' : Parser :=
   optional (ppSpace >> ident >> many (ppSpace >>
     checkColGt "expected to be indented" >>
     letIdBinder)) >> optType
@@ -30,7 +35,7 @@ syntax (priority := high) "let " Parser.Term.haveIdLhs' : tactic
 syntax (priority := high) "suffices" Parser.Term.haveIdLhs' : tactic
 
 open Elab Term in
-def haveLetCore (goal : MVarId) (name : Option Syntax) (bis : Array Syntax)
+meta def haveLetCore (goal : MVarId) (name : Option Syntax) (bis : Array Syntax)
   (t : Option Syntax) (keepTerm : Bool) : TermElabM (MVarId × MVarId) :=
   let declFn := if keepTerm then MVarId.define else MVarId.assert
   goal.withContext do

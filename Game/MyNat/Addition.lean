@@ -1,4 +1,8 @@
-import Game.MyNat.Definition
+module
+
+public import Game.MyNat.Definition
+
+@[expose] public section
 
 namespace MyNat
 
