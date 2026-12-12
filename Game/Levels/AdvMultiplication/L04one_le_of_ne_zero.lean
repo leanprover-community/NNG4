@@ -16,9 +16,9 @@ Introduction
 "
 
 Statement one_le_of_ne_zero (a : ℕ) (ha : a ≠ 0) : 1 ≤ a := by
-  Hint (hidden := true) "Use the previous lemma with `apply eq_succ_of_ne_zero at ha`."
+  Hint (hidden := true) "Use the previous lemma with `apply eq_succ_of_ne_zero at {ha}`."
   apply eq_succ_of_ne_zero at ha
-  Hint (hidden := true) "Now take apart the existence statement with `cases ha with n hn`."
+  Hint (hidden := true) "Now take apart the existence statement with `cases {ha} with n hn`."
   cases ha with n hn
   use n
   Branch

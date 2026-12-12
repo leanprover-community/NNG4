@@ -47,8 +47,8 @@ Statement mul_add
   Hint "You can do induction on any of the three variables. Some choices
   are harder to push through than others. Can you do the inductive step in
   5 rewrites only?"
-  Hint (hidden := true) "Induction on `a` is the most troublesome, then `b`,
-  and `c` is the easiest."
+  Hint (hidden := true) "Induction on `{a}` is the most troublesome, then `{b}`,
+  and `{c}` is the easiest."
   induction c with d hd
   rw [add_zero, mul_zero, add_zero]
   rfl

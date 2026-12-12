@@ -94,9 +94,9 @@ We write `add_zero x : x + 0 = x`, so `proof : statement`.
 
 /-- $a+(b+0)+(c+0)=a+b+c.$ -/
 Statement (a b c : ℕ) : a + (b + 0) + (c + 0) = a + b + c := by
-  Hint "`rw [add_zero]` will change `b + 0` into `b`."
+  Hint "`rw [add_zero]` will change `{b} + 0` into `{b}`."
   rw [add_zero]
-  Hint "Now `rw [add_zero]` will change `c + 0` into `c`."
+  Hint "Now `rw [add_zero]` will change `{c} + 0` into `{c}`."
   rw [add_zero]
   rfl
 
