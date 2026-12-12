@@ -44,7 +44,7 @@ links, and ways to interact with the Lean community.
 "
 
 Info "
-*Game version: 4.4*
+*Game version: `4.4`*
 
 ## Credits
 

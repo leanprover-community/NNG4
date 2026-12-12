@@ -980,8 +980,9 @@ msgid "## The birth of number.\n"
 "Let's prove that §14 is the number after the number after zero."
 msgstr ""
 
+#. §0: `4.4`
 #: Game.lean:46
-msgid "*Game version: 4.4*\n"
+msgid "*Game version: §0*\n"
 "\n"
 "## Credits\n"
 "\n"

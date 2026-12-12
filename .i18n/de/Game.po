@@ -1589,10 +1589,11 @@ msgstr ""
 "Lass uns beweisen, dass §14 die Zahl nach der Zahl nach Null ist."
 
 # Hier Übersetzernamen?
+#. §0: `4.4`
 #: Game.lean:46
 #, fuzzy
 msgid ""
-"*Game version: 4.4*\n"
+"*Game version: §0*\n"
 "\n"
 "## Credits\n"
 "\n"
@@ -1625,7 +1626,7 @@ msgid ""
 "issues using\n"
 "the \"Feedback\" option from the menu."
 msgstr ""
-"*Spielversion: 4.3*\n"
+"*Spielversion : §0*\n"
 "\n"
 "*Neueste Ergänzungen: Fehlerbehebungen*\n"
 "\n"
