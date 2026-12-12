@@ -1179,6 +1179,10 @@ msgstr ""
 #. §8: `0 + 0 = 0`
 #. §9: `hd : 0 + d = d`
 #. §10: `0 + succ d = succ d`
+#. §11: `induction b with d hd generalizing c`
+#. §12: `c`
+#. §13: `hd : ∀ (c : ℕ), a + c = succ d`
+#. §14: `hd : a + c = succ d`
 #: Game/Levels/Addition/L01zero_add.lean:66
 #, fuzzy
 msgid ""
@@ -1202,7 +1206,13 @@ msgid ""
 "§10.\n"
 "\n"
 "Note that you must prove the first\n"
-"goal before you can access the second one."
+"goal before you can access the second one.\n"
+"\n"
+"### Generalizing\n"
+"\n"
+"§11 generalises §12 in the\n"
+"induction hypothesis, so that you get §13\n"
+"instead of §14."
 msgstr ""
 "## 요약\n"
 "\n"
@@ -1695,8 +1705,7 @@ msgid ""
 "\n"
 "In Advanced Multiplication World we prove analogous\n"
 "facts about multiplication, such as §2, and\n"
-"§3 (assuming §4 in the latter result). This will prepare\n"
-"us for Divisibility World.\n"
+"§3 (assuming §4 in the latter result).\n"
 "\n"
 "Multiplication World is more complex than Addition World. In the same\n"
 "way, Advanced Multiplication world is more complex than Advanced Addition\n"
@@ -2644,7 +2653,7 @@ msgstr "§0와 §1이 자연수이고 §2라면 §3입니다."
 #. §1: $y$
 #. §2: $x \\leq y$
 #. §3: $y \\leq x$
-#: Game/Levels/LessOrEqual/L08le_total.lean:22
+#: Game/Levels/LessOrEqual/L08le_total.lean:21
 #, fuzzy
 msgid "If §0 and §1 are numbers, then either §2 or §3."
 msgstr "§0와 §1이 수라면 §2 또는 §3입니다."
@@ -2710,7 +2719,7 @@ msgstr "$x$가 수라면 $0 \\le x$입니다."
 
 #. §0: $x$
 #. §1: $x \\le x$
-#: Game/Levels/LessOrEqual/L01le_refl.lean:65
+#: Game/Levels/LessOrEqual/L01le_refl.lean:74
 #: Game/Levels/LessOrEqual/L02zero_le.lean:17
 #: Game/Levels/LessOrEqual/L03le_succ_self.lean:15
 #, fuzzy
@@ -2945,7 +2954,7 @@ msgid "In the next level, we'll do the same proof but backwards."
 msgstr "다음 레벨에서는 같은 증명을 거꾸로 해 보겠습니다."
 
 #. §0: $\\mathbb{N}$
-#: Game.lean:83
+#: Game.lean:81
 #, fuzzy
 msgid ""
 "In this game you recreate the natural numbers §0 from the Peano axioms,\n"
@@ -2999,7 +3008,7 @@ msgstr ""
 #. §9: `a * b = a * c`
 #. §10: `b = c`
 #. §11: `c`
-#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:14
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:23
 #, fuzzy
 msgid ""
 "In this level we prove that if §0 and §1 then §2. It is tricky, for\n"
@@ -3741,7 +3750,7 @@ msgid "Now §0 will work."
 msgstr "이제 §0가 작동합니다."
 
 #. §0: `cases «{h2}» with e he`
-#: Game/Levels/LessOrEqual/L08le_total.lean:36
+#: Game/Levels/LessOrEqual/L08le_total.lean:35
 msgid "Now §0."
 msgstr ""
 
@@ -3807,7 +3816,7 @@ msgstr ""
 #: Game/Levels/AdvMultiplication/L05le_mul_right.lean:19
 #, fuzzy
 msgid ""
-"One day this game will have a Prime Number World, with a final boss\n"
+"One day this game might have a Prime Number World, with a final boss\n"
 "of proving that §0 is prime.\n"
 "To do this, we will have to rule out things like §1.\n"
 "We will do this by proving that any factor of §2 is at most §3,\n"
@@ -4002,7 +4011,7 @@ msgstr "§0를 사용해 이 레벨을 한 줄로 해결하세요."
 #. §0: `«{c}» = 0`
 #. §1: `«{c}» = succ e`
 #. §2: `cases «{c}» with e`
-#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:47
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:56
 msgid "Split into cases §0 and §1 with §2."
 msgstr ""
 
@@ -4096,7 +4105,7 @@ msgstr ""
 #. §0: `intro h`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:34
 #: Game/Levels/LessOrEqual/L04le_trans.lean:33
-#: Game/Levels/LessOrEqual/L08le_total.lean:24
+#: Game/Levels/LessOrEqual/L08le_total.lean:23
 #: Game/Levels/AdvMultiplication/L02mul_left_ne_zero.lean:22
 #: Game/Levels/AdvMultiplication/L08mul_eq_zero.lean:21
 #, fuzzy
@@ -4111,7 +4120,7 @@ msgstr "§0로 시작하세요."
 msgid "Start with §0. This will change §1 to §2."
 msgstr "§0부터 시작하세요. 그러면 §1이 §2로 바뀝니다."
 
-#: Game.lean:82
+#: Game.lean:80
 msgid "The classical introduction game for Lean."
 msgstr "Lean을 배우는 고전적인 입문 게임."
 
@@ -4148,7 +4157,7 @@ msgstr "이 레벨의 목표는 가정 중 하나입니다. §0를 실행해서 
 #. §3: `apply`
 #. §4: `at`
 #. §5: `«{a}» * «{d}» = «{a}» * ?`
-#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:42
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:51
 #, fuzzy
 msgid ""
 "The inductive hypothesis §0 is\n"
@@ -4161,9 +4170,10 @@ msgstr ""
 "* d = a * ?` 꼴의 어떤 가정에도 §3를 §4할 수 있습니다."
 
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:14
+#, fuzzy
 msgid ""
-"The lemma proved in the final level of this world will be helpful\n"
-"in Divisibility World."
+"The lemma proved in the final level of this world would be helpful\n"
+"in a future Divisibility World."
 msgstr ""
 "이 월드의 마지막 레벨에서 증명하는 정리는 나누어 떨어짐 월드에서 유용합니다."
 
@@ -4273,7 +4283,7 @@ msgstr "이전 정리를 사용해 이 정리를 증명할 수 있습니다."
 #. §0: `«{x}» ≤ «{x}»`
 #. §1: `«{x}» = «{x}» + 0`
 #. §2: `use 0`
-#: Game/Levels/LessOrEqual/L01le_refl.lean:67
+#: Game/Levels/LessOrEqual/L01le_refl.lean:76
 #, fuzzy
 msgid ""
 "The reason §0 is because §1.\n"
@@ -4285,7 +4295,7 @@ msgid "The rfl tactic"
 msgstr "rfl 택틱"
 
 #. §0: `induction «{b}» with d hd generalizing «{c}»`
-#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:31
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:40
 #, fuzzy
 msgid "The way to start this proof is §0."
 msgstr "이 증명은 `induction b with d hd generalizing c`로 시작해야 합니다."
@@ -4303,16 +4313,11 @@ msgstr "rfl 택틱"
 msgid "The §0 tactic."
 msgstr "rfl 택틱"
 
-#. §0: `a`
-#. §1: `cases a with b`
-#. §2: `a = 0`
-#. §3: `a = succ b`
 #: Game/Levels/LessOrEqual/L08le_total.lean:12
 #, fuzzy
 msgid ""
-"This is I think the toughest level yet. Tips: if §0 is a number\n"
-"then §1 will split into cases §2 and §3.\n"
-"And don't go left or right until your hypotheses guarantee that\n"
+"This is I think the toughest level yet.\n"
+"Don't go left or right until your hypotheses guarantee that\n"
 "you can prove the resulting goal!\n"
 "\n"
 "I've left hidden hints; if you need them, retry from the beginning\n"
@@ -4331,7 +4336,7 @@ msgstr ""
 #. §3: `zero_add`
 #. §4: `add_comm`
 #. §5: `x + y = y + x`
-#: Game/Levels/Addition/L01zero_add.lean:96
+#: Game/Levels/Addition/L01zero_add.lean:103
 #, fuzzy
 msgid ""
 "This lemma would have been easy if we had known that §0. That theorem\n"
@@ -4546,7 +4551,7 @@ msgstr ""
 
 #. §0: `rw [add_zero «{c}»]`
 #: Game/Levels/Tutorial/L06add_zero2.lean:24
-#: Game/Levels/LessOrEqual/L08le_total.lean:28
+#: Game/Levels/LessOrEqual/L08le_total.lean:27
 msgid "Try §0."
 msgstr ""
 
@@ -4564,7 +4569,7 @@ msgstr "이전 정리를 §0와 함께 사용하세요."
 #. §1: `tauto`
 #. §2: `«{a}» = 0`
 #. §3: `«{a}» ≠ 0`
-#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:33
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:42
 #, fuzzy
 msgid ""
 "Use §0 and remember that §1 will solve a goal\n"
@@ -4579,7 +4584,7 @@ msgid "Use §0."
 msgstr ""
 
 #. §0: `ℕ`
-#: Game/Levels/LessOrEqual/L08le_total.lean:53
+#: Game/Levels/LessOrEqual/L08le_total.lean:52
 #, fuzzy
 msgid ""
 "Very well done.\n"
@@ -5236,7 +5241,7 @@ msgstr "이제 §0로 마무리할 수 있습니다."
 msgid "You can now §0"
 msgstr ""
 
-#: Game/Levels/LessOrEqual/L01le_refl.lean:70
+#: Game/Levels/LessOrEqual/L01le_refl.lean:79
 msgid "You can probably take it from here."
 msgstr "이제부터는 아마 스스로 할 수 있을 겁니다."
 
@@ -5316,7 +5321,7 @@ msgid "You should start with §0."
 msgstr ""
 
 #. §0: `cases «{e}» with a`
-#: Game/Levels/LessOrEqual/L08le_total.lean:38
+#: Game/Levels/LessOrEqual/L08le_total.lean:37
 #, fuzzy
 msgid "You still don't know which way to go, so do §0."
 msgstr "아직 어느 쪽으로 가야 할지 모르므로 §0를 하세요."
@@ -5718,7 +5723,7 @@ msgstr ""
 #. §3: `c`
 #. §4: `b = a + c`
 #. §5: `use`
-#: Game/Levels/LessOrEqual/L01le_refl.lean:47
+#: Game/Levels/LessOrEqual/L01le_refl.lean:56
 #, fuzzy
 msgid ""
 "§0 is *notation* for §1. This \"backwards E\"\n"
@@ -5801,7 +5806,7 @@ msgstr "§0는 §1의 증명입니다."
 #. §0: `le_refl x`
 #. §1: `x ≤ x`
 #. §2: $\\le$
-#: Game/Levels/LessOrEqual/L01le_refl.lean:58
+#: Game/Levels/LessOrEqual/L01le_refl.lean:67
 #, fuzzy
 msgid ""
 "§0 is a proof of §1.\n"
@@ -6311,6 +6316,36 @@ msgid ""
 msgstr ""
 "§0는 §1이라는 정리입니다. §2에 대해 귀납해도 되고 §3에서 이끌어내도 됩니다."
 
+#. §0: `∀ (c : ℕ), a * d = a * c → d = c`
+#. §1: `c`
+#. §2: `a * d = a * ? → d = ?`
+#. §3: `?`
+#: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:14
+msgid ""
+"§0 means \"for all numbers §1, we have …\".\n"
+"\n"
+"You can treat this as §2 where §3 is a hole which will be filled in\n"
+"from context."
+msgstr ""
+
+#. §0: `∃ c, b = a + c`
+#. §1: `c`
+#. §2: `b = a + c`
+#. §3: `use x`
+#. §4: `c`
+#. §5: `h : ∃ c, b = a + c`
+#. §6: `cases h with c hc`
+#. §7: `c`
+#. §8: `hc : b = a + c`
+#: Game/Levels/LessOrEqual/L01le_refl.lean:45
+msgid ""
+"§0 means \"there exists a number §1 such that §2 is true.\"\n"
+"\n"
+"In the goal, you can use the tactic §3 to provide which §4 satisfies the\n"
+"expression. In an assumption §5, you can use §6\n"
+"to get a §7 and a proof §8."
+msgstr ""
+
 #. §0: `exact`
 #: Game/Levels/Implication/L02exact2.lean:5
 #, fuzzy
@@ -6601,8 +6636,8 @@ msgstr "≤ 월드"
 #~ "니다."
 
 #~ msgid ""
-#~ "If $a \\neq b$ then $\\operatorname{succ}(a) \\neq\\operatorname{succ}"
-#~ "(b)$."
+#~ "If $a \\neq b$ then $\\operatorname{succ}(a) \\neq\\operatorname{succ}(b)"
+#~ "$."
 #~ msgstr ""
 #~ "$a \\neq b$이면 $\\operatorname{succ}(a) \\neq\\operatorname{succ}(b)$입니"
 #~ "다."
@@ -7437,12 +7472,12 @@ msgstr "≤ 월드"
 #~ "\n"
 #~ "## 문제가 있나요?\n"
 #~ "\n"
-#~ "이 게임에 관한 질문은 [Lean Zulip chat](https://leanprover.zulipchat."
-#~ "com/) 포럼, 예를 들어 \"New Members\" stream에 올려 주세요. 커뮤니티가 기"
-#~ "꺼이 도와줄 것입니다. Lean Zulip chat은 전문 연구 포럼이라는 점에 유의하세"
-#~ "요. 실명을 사용하고, 주제에 맞게 대화하며, 서로 예의를 지켜 주세요. 좀 더 "
-#~ "가벼운 공간을 찾는다면(예: natural number game 밈을 올리고 싶다면) [Lean "
-#~ "Discord](https://discord.gg/WZ9bs9UCvx)로 가세요.\n"
+#~ "이 게임에 관한 질문은 [Lean Zulip chat](https://"
+#~ "leanprover.zulipchat.com/) 포럼, 예를 들어 \"New Members\" stream에 올려 "
+#~ "주세요. 커뮤니티가 기꺼이 도와줄 것입니다. Lean Zulip chat은 전문 연구 포"
+#~ "럼이라는 점에 유의하세요. 실명을 사용하고, 주제에 맞게 대화하며, 서로 예의"
+#~ "를 지켜 주세요. 좀 더 가벼운 공간을 찾는다면(예: natural number game 밈을 "
+#~ "올리고 싶다면) [Lean Discord](https://discord.gg/WZ9bs9UCvx)로 가세요.\n"
 #~ "\n"
 #~ "문제나 버그가 있다면 GitHub 이슈를 열 수도 있습니다.\n"
 #~ "\n"
@@ -7492,8 +7527,8 @@ msgstr "≤ 월드"
 #~ "For all naturals $a$ $b$ $c$ and $n$, we have\n"
 #~ "$$(a+1)^{n+3}+(b+1)^{n+3}\\not=(c+1)^{n+3}.$$"
 #~ msgstr ""
-#~ "모든 자연수 $a$, $b$, $c$, $n$에 대해 $"
-#~ "$(a+1)^{n+3}+(b+1)^{n+3}\\not=(c+1)^{n+3}.$$입니다."
+#~ "모든 자연수 $a$, $b$, $c$, $n$에 대해 $$(a+1)^{n+3}+"
+#~ "(b+1)^{n+3}\\not=(c+1)^{n+3}.$$입니다."
 
 #~ msgid "For all numbers $m$, $0 ^{\\operatorname{succ} (m)} = 0$."
 #~ msgstr "모든 수 $m$에 대해 $0 ^{\\operatorname{succ} (m)} = 0$입니다."
