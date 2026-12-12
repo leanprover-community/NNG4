@@ -2451,7 +2451,7 @@ msgstr ""
 #. repeat rw [mul_comm c]
 #. rfl
 #. ```
-#: Game/Levels/Multiplication/L08add_mul.lean:31
+#: Game/Levels/Multiplication/L08add_mul.lean:33
 #: Game/Levels/LessOrEqual/L09le_of_succ_le_succ.lean:28
 msgid ""
 "Here's my proof:\n"
@@ -3530,6 +3530,20 @@ msgstr ""
 "\n"
 "§0 é a prova de que §1."
 
+#. §0: `add_mul a b c`
+#. §1: $(a+b)c=ac+bc$
+#: Game/Levels/Multiplication/L08add_mul.lean:15
+#, fuzzy
+msgid ""
+"Multiplication distributes over addition on the right.\n"
+"\n"
+"§0 is a proof that §1."
+msgstr ""
+"A multiplicação é distributiva\n"
+"sobre a adição à esquerda.\n"
+"\n"
+"§0 é a prova de que §1."
+
 #. §0: $a$
 #. §1: $b$
 #. §2: $c$
@@ -3565,14 +3579,15 @@ msgstr ""
 #. §0: $a$
 #. §1: $b$
 #. §2: $c$
-#. §3: $(a + b) \\times c = ac + bc$
-#: Game/Levels/Multiplication/L08add_mul.lean:20
+#. §3: $(a + b)c = ac + bc$
+#: Game/Levels/Multiplication/L08add_mul.lean:22
+#, fuzzy
 msgid ""
-"Multiplication is distributive over addition.\n"
+"Multiplication is distributive over addition on the right.\n"
 "In other words, for all natural numbers §0, §1 and §2, we have\n"
 "§3."
 msgstr ""
-"A multiplicação é distributiva em relação à adição.\n"
+"A multiplicação é distributiva em relação à adição à esquerda.\n"
 "Em outras palavras, para quaisquer números naturais §0, §1 e §2, temos\n"
 "§3."
 
@@ -6123,9 +6138,7 @@ msgstr "§0 é uma prova de que §1 ou §2."
 
 #. §0: `succ_add a b`
 #. §1: `succ a + b = succ (a + b)`
-#: Game/Levels/Addition/L02succ_add.lean:19
-#: Game/Levels/Multiplication/L08add_mul.lean:15
-#: Game/Levels/Power/L04one_pow.lean:9
+#: Game/Levels/Addition/L02succ_add.lean:19 Game/Levels/Power/L04one_pow.lean:9
 #: Game/Levels/Implication/L10one_ne_zero.lean:40
 #: Game/Levels/Algorithm/L01add_left_comm.lean:11
 #: Game/Levels/LessOrEqual/L02zero_le.lean:14
@@ -6691,6 +6704,15 @@ msgstr "≠"
 #: Game/Levels/LessOrEqual.lean:15
 msgid "≤ World"
 msgstr "Mundo do ≤"
+
+#~ msgid ""
+#~ "Multiplication is distributive over addition.\n"
+#~ "In other words, for all natural numbers §0, §1 and §2, we have\n"
+#~ "§3."
+#~ msgstr ""
+#~ "A multiplicação é distributiva em relação à adição.\n"
+#~ "Em outras palavras, para quaisquer números naturais §0, §1 e §2, temos\n"
+#~ "§3."
 
 #, fuzzy
 #~ msgid ""

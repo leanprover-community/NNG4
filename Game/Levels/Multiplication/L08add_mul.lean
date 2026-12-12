@@ -13,6 +13,8 @@ which avoids it. Can you spot it?
 "
 
 /--
+Multiplication distributes over addition on the right.
+
 `add_mul a b c` is a proof that $(a+b)c=ac+bc$.
 -/
 TheoremDoc MyNat.add_mul as "add_mul" in "*"
