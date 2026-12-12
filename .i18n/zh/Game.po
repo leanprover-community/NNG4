@@ -1490,10 +1490,11 @@ msgstr ""
 "\n"
 "现在，让我们来证明 §14 是从零开始后的第二个数字。"
 
+#. §0: `4.4`
 #: Game.lean:46
 #, fuzzy
 msgid ""
-"*Game version: 4.4*\n"
+"*Game version: §0*\n"
 "\n"
 "## Credits\n"
 "\n"

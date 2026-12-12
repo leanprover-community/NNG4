@@ -1569,10 +1569,11 @@ msgstr ""
 "\n"
 "Vamos provar que §14 é o número depois do número depois do zero."
 
+#. §0: `4.4`
 #: Game.lean:46
 #, fuzzy
 msgid ""
-"*Game version: 4.4*\n"
+"*Game version: §0*\n"
 "\n"
 "## Credits\n"
 "\n"
@@ -1605,7 +1606,7 @@ msgid ""
 "issues using\n"
 "the \"Feedback\" option from the menu."
 msgstr ""
-"*Versão do jogo: 4.3*\n"
+"*Versão do jogo : §0*\n"
 "\n"
 "*Adições recentes: correções de bugs*\n"
 "\n"

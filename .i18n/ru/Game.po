@@ -1573,10 +1573,11 @@ msgstr ""
 "\n"
 "Давай докажем, что §14 — число, следующее за числом, следующим за нулем."
 
+#. §0: `4.4`
 #: Game.lean:46
 #, fuzzy
 msgid ""
-"*Game version: 4.4*\n"
+"*Game version: §0*\n"
 "\n"
 "## Credits\n"
 "\n"
@@ -1609,7 +1610,7 @@ msgid ""
 "issues using\n"
 "the \"Feedback\" option from the menu."
 msgstr ""
-"*Версия игры: 4.3*\n"
+"*Версия игры : §0*\n"
 "\n"
 "*Недавние добавления: исправления багов*\n"
 "\n"

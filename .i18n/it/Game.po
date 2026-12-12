@@ -1608,10 +1608,11 @@ msgstr ""
 "Ora dimostriamo che §14 è il numero che viene dopo il numero che viene dopo "
 "zero."
 
+#. §0: `4.4`
 #: Game.lean:46
 #, fuzzy
 msgid ""
-"*Game version: 4.4*\n"
+"*Game version: §0*\n"
 "\n"
 "## Credits\n"
 "\n"
