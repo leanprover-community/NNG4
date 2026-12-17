@@ -15,7 +15,7 @@
    "type": "git",
    "subDir": null,
    "scope": "hhu-adam",
-   "rev": "d1c04fba053382edeaeebbf21b893b81a8cb5c23",
+   "rev": "c4a1ed4ba79c4a5272f9292af18ba36c3f5566f0",
    "name": "GameServer",
    "manifestFile": "lake-manifest.json",
    "inputRev": "v4.37.0",
