@@ -1,5 +1,5 @@
 import Game.Levels.Implication
-import Game.Levels.Algorithm
+import Game.Levels.Algorithm -- enable additional things from this bonus world
 
 World "AdvAddition"
 Level 1
