@@ -47,7 +47,7 @@ rfl
 
 Optional extra: you can run this proof yourself. Switch the game's mask to \"Raw code\"
 by clicking the `>_` button. Now cut and paste your proof somewhere else if you
-want to save if, and paste the above proof in instead. Then switch back to
+want to save it, and paste the above proof in instead. Then switch back to
 \"Typewriter\" and look at the stages of this proof.
 
 You have finished tutorial world!
