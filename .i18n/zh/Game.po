@@ -87,18 +87,16 @@ msgid ""
 msgstr ""
 "# 游戏指南\n"
 "\n"
-"在这个游戏的每个关卡中，你都将挑战证明一个数学定理，这里称之为“目标”。这些目"
-"标主要与*自然数*相关。游戏中，一些数具有明确的值，例如 §0 这类具体的数。然"
-"而，还有一些数是未知数，它们被称为 §1、§2 等。虽然我们不知道 §3 的具体值，但"
-"我们知道它代表一个自然数。\n"
+"在这个游戏的每一关中，你都要证明一个数学定理，我们称之为“目标”。目标是一个关于*自然数*的命题。\n"
+"游戏中有些数的值是已知的，例如 §0。还有些数是未知的，我们用 §1 和 §2 这样的名字来表示它们。\n"
+"我们知道 §3 是一个自然数，只是不知道它具体是哪一个。\n"
 "\n"
-"在游戏的第一关，我们的任务是证明定理 §4。你将在下方的*对象*中看到 §5，这表示 "
-"§6 和 §7 都是自然数。\n"
+"在第一关中，我们要证明 §4。你可以在下方的*对象*列表中看到 §5 和 §6，表示 §7 和 §8 都是自然数。\n"
 "\n"
-"为了在 Lean 中证明这些目标，我们将学习和使用各种*策略*。首先介绍的策略是 §8，"
-"它用于证明所有形式为 §9 的定理。\n"
+"在Lean中，我们使用*策略*来证明目标。要学习的第一个策略叫作 §9，它能证明所有形如 §10 的定理。\n"
+"这个名字是英文单词“reflexivity”（自反性）的缩写。\n"
 "\n"
-"要证明 §10，请使用 §11 策略。"
+"请执行 §12 策略来证明 §11。"
 
 #. §0: $a$
 #. §1: $b$
@@ -143,26 +141,17 @@ msgid ""
 msgstr ""
 "# 陈述\n"
 "\n"
-"如果 \\( a \\) 和 \\( b \\) 是数字，那么\n"
-"§2 是\n"
-"$ (\\operatorname{succ}(a) = \\operatorname{succ}(b))\\implies a=b $ 的证"
-"明。\n"
+"如果 §0 和 §1 是自然数，那么 §2 就是 §3 的证明。\n"
 "\n"
 "## 更多技术细节\n"
 "\n"
-"你可以用其他方式思考 §4。\n"
+"还有其他方式可以理解 §4。\n"
 "\n"
-"你可以把 §5 本身想象成一个函数，它接受两个数字 §6 和 §7 作为输入，并输出\n"
-"$ (\\operatorname{succ}(a) = \\operatorname{succ}(b))\\implies a=b $ 的证"
-"明。\n"
+"你可以把 §5 本身看作一个函数，它接受两个自然数 §6 和 §7 作为输入，输出 §8 的证明。\n"
 "\n"
-"你可以把 §9 本身看作是一个证明；它是 §10 是一个单射函数的证明。换句话说，\n"
-"§11 是\n"
-"$ \\forall a, b \\in \\mathbb{N}, (\\operatorname{succ}(a) = "
-"\\operatorname{succ}(b))\\implies a=b $ 的证明。\n"
+"你也可以把 §9 本身看作一个证明，它证明了 §10 是单射。换句话说，§11 是 §12 的证明。\n"
 "\n"
-"§13 被皮亚诺假设为一个公理，但在 Lean 中可以使用 §14 来证明，这是一个在数学上"
-"有病态的函数。"
+"皮亚诺把 §13 作为公理。在Lean中，我们可以借助一个在数学上有些反常的函数 §14 来证明它。"
 
 #. §0: `h : a ≠ b`
 #. §1: `c ≠ d`
@@ -382,48 +371,42 @@ msgid ""
 "If you switch the goal and hypothesis in this example, §34 would solve it "
 "too."
 msgstr ""
-"## 概述\n"
+"# 概述\n"
 "\n"
-"§0 策略将解决任何只靠命题逻辑就可以解决的目标（即，通过真值表）。\n"
+"凡是仅靠命题逻辑（也就是用真值表）就能证明的目标，§0 策略都能解决。\n"
 "\n"
-"### 示例\n"
+"## 详细说明\n"
 "\n"
-"如果你有一个假设为 §13，那么 §1 将解决目标。这是因为一个假的假设意味着任何假"
-"设。\n"
+"§1 *不会变魔术*！它对加法和乘法一无所知，甚至连 §2 都不知道。\n"
+"关于数，§3 只知道 §4，以及 §5、§6、§7 等事实。\n"
+"§8 擅长的是*逻辑推理*。假如你有两个假设 §9 和 §10，目标是 §11，那么 §12 就能完成证明。\n"
+"因为这里用到的只有逻辑规则，无须知道任何关于不等式或加法的知识。\n"
 "\n"
-"### 示例\n"
+"## 示例\n"
 "\n"
-"如果你的目标是 §15，那么 §3 将解决目标。\n"
+"如果你有假设 §13，那么 §14 就能完成证明，因为从假命题可以推出任何命题。\n"
 "\n"
-"### 示例\n"
+"## 示例\n"
 "\n"
-"如果你有两个假设 §17 和 §18，那么 §8 将解决目标，因为它可以从你的假设中证明 "
-"§20，从而证明目标（因为 §21 意味着任何事情）。\n"
+"如果目标是 §15，那么 §16 就能完成证明。\n"
 "\n"
-"### 示例\n"
+"## 示例\n"
 "\n"
-"如果你有一个假设 §22，那么 §12 将解决目标，因为 §14 足够聪明以知道 §4 是真"
-"的，这提供了我们寻求的矛盾。\n"
+"如果你有两个假设 §17 和 §18，那么 §19 就能完成证明。\n"
+"它可以从这两个假设推出 §20，而 §21 蕴含任何命题。\n"
 "\n"
-"### 示例\n"
+"## 示例\n"
 "\n"
-"如果你有一个形式为 §31 的假设，而你的目标是 §32，那么 §16 将解决目标，因为目"
-"标在逻辑上等同于假设。\n"
-"如果你在这个示例中交换目标和假设，§19 也会解决它。\n"
-"如果你有两个假设 §17 和 §18 那么 §23 将解决目标\n"
-"就能解决这个目标，因为它能从你的假设中证明 §30，从而\n"
-"证明目标（因为 §13 意味着任何事情）。\n"
+"即使只有一个假设 §22，§23 也能完成证明，因为 §24 知道 §25 成立，这就得到了矛盾。\n"
 "\n"
-"### 示例\n"
+"## 示例\n"
 "\n"
-"如果你有一个假设 §22 那么 §24 就能证明这个目标，因为\n"
-"§27 足够聪明，知道 §25 为真，这就给出了我们所寻求的矛盾。\n"
+"如果你有假设 §26，那么 §27 就能完成证明，因为 §28 知道 §29，由此可以推出 §30，进而推出任何目标。\n"
 "\n"
-"### 示例\n"
+"## 示例\n"
 "\n"
-"如果你有一个形式为 §31 的假设，而你的目标是 §32，那么\n"
-"§28 将证明目标，因为目标在逻辑上等同于假设。\n"
-"如果把这个例子中的目标和假设换一下，§33 也会解决它。"
+"如果假设的形式为 §31，目标是 §32，那么 §33 就能完成证明，因为目标和假设在逻辑上等价。\n"
+"即使将这个例子中的目标和假设互换，§34 也能完成证明。"
 
 #. §0: `decide`
 #. §1: `DecidableEq ℕ`
@@ -490,13 +473,12 @@ msgid ""
 "Note that this tactic can turn a solvable goal into an unsolvable\n"
 "one."
 msgstr ""
-"## 概述\n"
-"§0 策略将目标 §1 转换为目标 §2。当您的假设保证 §3 为真的原因是由于 §4 为真"
-"时，请使用它。\n"
+"# 概述\n"
+"§0 策略会将目标 §1 改为 §2。如果根据已有假设，你能确定 §3 成立是因为 §4 成立，就可以使用这个策略。\n"
 "\n"
-"在内部，这个策略只是应用了一个定理，该定理是 $P\\implies P\\lor Q$ 。\n"
+"这个策略在内部通过 §5 使用了定理 §6\n"
 "\n"
-"请注意，此策略可能会将一个可解决的目标转换为不可解决的目标。"
+"请注意，这个策略有可能将一个可以证明的目标变成无法证明的目标。"
 
 #. §0: `{0,1,2,3,4,...}`
 #. §1: `2 + 2 = 4`
@@ -638,13 +620,13 @@ msgstr ""
 "### 示例\n"
 "如果目标是 §7，那么 §8 将证明目标。\n"
 "\n"
-"### `exact`必须完全匹配\n"
-"请注意，§9 在上例中*不起作用*；\n"
+"### 证明必须与目标完全匹配\n"
+"请注意，§9 在上例中*不起作用*。\n"
 "要让 §10 起作用，§11 必须和目标的证明*完全*匹配。\n"
 "§12 是 §13 的证明，或者，如果你想要的话也可以是\n"
 "§14 的证明，其中 §15 需要由你提供。\n"
 "这与 §16 和 §17 不同，它们会在必要时“猜测输入”。如果目标是 §18，那么 §19\n"
-"和 §20 都会将目标改为 §21、\n"
+"和 §20 都会将目标改为 §21，\n"
 "因为 §22 猜到了函数 §23 的输入。"
 
 #. §0: `P → Q`
@@ -677,15 +659,13 @@ msgid ""
 msgstr ""
 "## 概述\n"
 "\n"
-"如果目标是 §0，那么 §1 将引入 §2 作为假设，\n"
-"并将目标更改为 §3。从数学上讲，要证明 $P\\implies Q$，\n"
-"我们可以假设 §5 ，然后证明 §6 。\n"
+"如果目标是 §0，那么 §1 会引入假设 §2，并将目标改为 §3。\n"
+"从数学上讲，要证明 §4，我们可以先假设 §5，再证明 §6。\n"
 "\n"
-"### 例子：\n"
+"### 示例\n"
 "\n"
-"如果您的目标是 §7 （在Lean中这表示 $x+1=y+1\\implies x=y$ ）\n"
-"那么 §9 会给你一个名为 §11 的假设 §10 ，目标\n"
-"也同时更改为 §12。"
+"如果目标是 §7（即 §8 在Lean中的写法），那么 §9 会引入假设 §10，\n"
+"将其命名为 §11，并将目标改为 §12。"
 
 #. §0: `h : X = Y`
 #. §1: `X`
@@ -1135,23 +1115,26 @@ msgid ""
 msgstr ""
 "## 概述\n"
 "\n"
-"如果 §0 是一个 $P\\implies Q$ 的证明，而 §2 是一个 §3 的证明，那么 §4 会将 "
-"§5 转换为证明 §6。其原理是，如果您知道 §7 为真，那么您可以从 §8 推断出 §9 为"
-"真。\n"
+"如果 §0 是 §1 的证明，而 §2 是一个 §3 的证明，那么 §4 会将 §5 变成 §6 的证明。其原理是，如果你知道 §7 为真，那么你可以从 §8 推断出 §9 为真。\n"
 "\n"
-"如果*目标*是 §10，那么 §11 会“逆向推理”并将目标转换为 §12。在这里，如果您想证"
-"明 §13，那么根据 §14，只需证明 §15 即可，因此您可以将目标简化为证明 §16。\n"
+"如果*目标*是 §10，那么 §11 会“逆向推理”并将目标转换为 §12。在这里，如果你想证明 §13，那么根据 §14，只需证明 §15 即可，因此你可以将目标简化为证明 §16。\n"
 "\n"
 "### 示例：\n"
 "\n"
 "§17 是一个 §18 的证明。\n"
 "\n"
-"因此，如果您有一个假设 §19，那么 §20 会将 §21 转换为 §22。您可以写 §23，但 "
-"Lean 足够聪明，可以自行推断出 §24 的输入。\n"
+"因此，如果你有一个假设 §19，那么 §20 会将 §21 转换为 §22。你可以写 §23，但Lean可以自行推断出 §24 的输入。\n"
 "\n"
 "### 示例：\n"
 "\n"
-"如果目标是 §25，那么 §26 会将目标转换为 §27。"
+"如果目标是 §25，那么 §26 会将目标转换为 §27。\n"
+"\n"
+"## 变体\n"
+"\n"
+"* §28 用于反向推理\n"
+"* §29 用于正向推理\n"
+"* §30 用于反复进行反向推理\n"
+"* §31 用于反复进行正向推理"
 
 #. §0: `n : ℕ`
 #. §1: `n`
@@ -1203,23 +1186,22 @@ msgid ""
 msgstr ""
 "## 概述\n"
 "\n"
-"如果 §0 是一个对象，并且目标提到了 §1，那么 §2\n"
-"尝试通过对 §3 进行归纳来证明目标，其中后继数情况下的归纳变量是 §4，归纳假设"
-"是 §5。\n"
+"如果有对象 §0，并且目标中出现了 §1，那么 §2 会尝试对 §3 使用归纳法来证明目标。\n"
+"在后继数的情形中，归纳变量是 §4，归纳假设是 §5。\n"
 "\n"
-"### 例子:\n"
-"如果目标是\n"
+"### 示例\n"
+"\n"
+"假设目标为\n"
+"\n"
 "§6\n"
 "\n"
-"那么\n"
+"执行 §7 后，你会得到两个目标。第一个目标是 §8。第二个目标带有假设 §9，要证明的是 §10。\n"
 "\n"
-"§7\n"
+"注意，你必须先证明第一个目标，才能处理第二个目标。\n"
 "\n"
-"将把它变成两个目标。第一个是 §8；\n"
-"第二个有一个假设 §9 和目标\n"
-"§10 。\n"
+"### 推广归纳假设\n"
 "\n"
-"注意你必须先证明第一个然后才能证第二个。"
+"§11 会对归纳假设中的 §12 做全称量化。这样得到的归纳假设是 §13，原本的归纳假设则是 §14。"
 
 #. §0: `use`
 #. §1: `x`
@@ -1258,12 +1240,17 @@ msgid ""
 msgstr ""
 "## 概述\n"
 "\n"
-"§0 策略能用在声称某些东西 *存在* 的目标上。\n"
-"如果目标声称某些 §1 存在并具有某些属性，并且您知道\n"
-"§2 将起作用，那么使用 §3 来改写目标。\n"
+"§0 策略可以用来证明某个对象*存在*。如果目标是证明存在满足某个条件的 §1，\n"
+"而你知道取 §2 就能满足条件，那么可以执行 §3。\n"
 "\n"
-"因为 §4 是用 “存在 §5 使得 §6” 定义的，\n"
-"所以可以通过`use (b - a)` 在 §7 形式的目标上取得进展。"
+"因为 §4 表示“存在 §5 使得 §6”，所以对于形如 §7 的目标，\n"
+"你可以用 §8 给出直观上等于 §9 的那个数（即执行 §10）。\n"
+"\n"
+"只要传给 §11 的参数类型正确，下面的写法都可以使用。\n"
+"\n"
+"* §12\n"
+"* §13\n"
+"* §14"
 
 #. §0: `symm`
 #. §1: `X = Y`
@@ -1373,7 +1360,7 @@ msgstr ""
 "\n"
 "换句话说，如果 §4 和 §5 *完全相同*，§2 策略将证明形如 §3 的目标。\n"
 "\n"
-"§6 是 “reflexivity（等价关系的反身性）”的缩写。\n"
+"§6 是 “reflexivity（等式的自反性）”的缩写。\n"
 "\n"
 "## 示例：\n"
 "\n"
@@ -1381,22 +1368,16 @@ msgstr ""
 "\n"
 "§7\n"
 "\n"
-"那么 §8 将证明它。但如果它看起来像 §9，那么 §10 将无法工作，因为即使 §11 和 "
-"§12 作为*数字*总是相等，但它们作为*项*并不相等。唯一与 §13 相同的项是 §14。\n"
+"那么 §8 将证明它。但如果它看起来像 §9，那么 §10 将无法工作，因为即使 §11 和 §12 作为*数字*总是相等，但它们作为*项*并不相等。唯一与 §13 相同的项是 §14。\n"
 "\n"
 "\n"
 "## 详细信息\n"
 "\n"
-"§15 是 “reflexivity of equality（等价关系的反身性）”的缩写。\n"
+"§15 是 “reflexivity of equality（等式的自反性）”的缩写。\n"
 "\n"
 "## 游戏实现\n"
 "\n"
-"*请注意，出于教学目的，我们的 §16 比核心 Lean 和 §17 中使用的版本弱一些；数学"
-"家不区分命题等价和定义等价，因为他们以不同于类型理论家的方式思考定义（就数学"
-"家而言，§18 和 §19 都是 “事实”，谁会在乎加法的定义是什么呢）。*\n"
-"（译注：因为 §19 是加法定义的一部分，而定义等价是可以直接用 §0 证明的。也就是"
-"说 `x + 0 = x` 可以用 §0 证明。所以作者多了一嘴，但实际上因为很少有人知道类型"
-"理论家怎么思考，所以这个注解看起来会有些奇怪。）"
+"*请注意，出于教学目的，我们的 §16 比核心Lean和 §17 中使用的版本弱一些。数学家不区分命题相等和定义相等，因为他们以不同于类型理论家的方式思考定义（就数学家而言，§18 和 §19 都是 “事实”，谁会在乎加法的定义是什么呢）。*"
 
 #. §0: `repeat t`
 #. §1: `t`
@@ -1475,13 +1456,11 @@ msgstr ""
 "* §0 被认为是一个自然数。\n"
 "* 如果 §1 是一个自然数，那么 §3 的*后继数* §2 也是一个自然数。\n"
 "\n"
-"这里，§4的后继数指的是紧跟在 §5 之后的自然数。让我们通过这种方式来计数，并为"
-"一些小数字命名。\n"
+"这里，§4的后继数指的是紧跟在 §5 之后的自然数。让我们通过这种方式来计数，并为一些小数字命名。\n"
 "\n"
 "## 计数至四\n"
 "\n"
-"由于 §6 是自然数，因此 §7（§0的后继数）也是自然数。我们将这个新的自然数命名"
-"为 §8。\n"
+"由于 §6 是自然数，因此 §7也是自然数。我们将这个新的自然数命名为 §8。\n"
 "同样的逻辑，我们定义 §9、§10 和 §11。\n"
 "这样，我们就拥有了足够的数字去应对接下来的挑战。\n"
 "\n"
@@ -1527,7 +1506,7 @@ msgid ""
 "issues using\n"
 "the \"Feedback\" option from the menu."
 msgstr ""
-"*游戏版本：4.2*\n"
+"*游戏版本：§0*\n"
 "\n"
 "*最近新增：不等式世界，算法世界*\n"
 "\n"
@@ -1541,6 +1520,7 @@ msgstr ""
 "\n"
 "## 致谢\n"
 "\n"
+"* **中文翻译** Jiecheng Zhao（airsplay修订）\n"
 "* **创建者：** Kevin Buzzard, Jon Eugster\n"
 "* **原始 Lean3 版本：** Kevin Buzzard, Mohammad Pedramfar\n"
 "* **游戏引擎：** Alexander Bentkamp, Jon Eugster, Patrick Massot\n"
@@ -1641,7 +1621,7 @@ msgstr ""
 #: Game/Levels/AdvAddition/L05add_right_eq_zero.lean:70
 #: Game/Levels/AdvAddition/L06add_left_eq_zero.lean:16
 msgid "A proof that §0."
-msgstr ""
+msgstr "§0 的证明。"
 
 #. §0: ```
 #. nth_rw 2 [← mul_one a] at h
@@ -1750,7 +1730,7 @@ msgstr ""
 #. §0: `rw [add_zero]`
 #: Game/Levels/Tutorial/L07add_succ.lean:48
 msgid "And now §0"
-msgstr ""
+msgstr "接着执行 §0。"
 
 #. §0: $P\\implies Q$
 #. §1: $Q$
@@ -1782,16 +1762,15 @@ msgid ""
 "The §4 in the name is short for \"not equal\".\n"
 "To learn about this result, click on it in the list of lemmas on the right."
 msgstr ""
-"作为 §0 的热身，我们来证明 §1。为此，我们需要\n"
-"介绍一下Peano的最后一个公理§2，证明§3。\n"
-"要了解此结论，请在右侧的引理列表中单击它。"
+"在证明 §0 之前，我们先用 §1 来热身。为此，需要引入皮亚诺的最后一条公理 §2，它是 §3 的证明。\n"
+"名字中的 §4 是“not equal”（不相等）的缩写。点击右侧引理列表中的这条公理，就能了解详情。"
 
 #. §0: $x+y=37$
 #. §1: $3x+z=42$
 #. §2: $x+y=37$
 #: Game/Levels/Implication/L01exact.lean:50
 msgid "Assuming §0 and §1, we have §2."
-msgstr ""
+msgstr "假设 §0 且 §1，那么 §2。"
 
 #. §0: $0+x=(0+y)+2$
 #. §1: $x=y+2$
@@ -1813,7 +1792,7 @@ msgstr "在这一点上，你看到了项 §0，所以你可以通过 §1 来使
 #: Game/Levels/Tutorial/L04rw_backwards.lean:29
 #, fuzzy
 msgid "Can you now change the goal into §0?"
-msgstr "你现在能将目标改为 \"2 = 2 \"吗？"
+msgstr "你现在能将目标改为 §0 吗？"
 
 #: Game/Levels/Tutorial/L03two_eq_ss0.lean:72
 msgid "Can you take it from here?"
@@ -1836,7 +1815,7 @@ msgstr "你能从这里开始吗？如果您需要提示，请点击 \"显示更
 #. §0: `rw [← succ_eq_add_one] at «{h}»`
 #: Game/Levels/Implication/L04succ_inj.lean:62
 msgid "Concretely: §0."
-msgstr ""
+msgstr "具体来说，执行 §0。"
 
 #. §0: `rfl`
 #. §1: `rfl`
@@ -1894,12 +1873,16 @@ msgstr "处理 §0"
 #. exact add_right_cancel x 0 y
 #. ```
 #: Game/Levels/AdvAddition/L03add_left_eq_self.lean:26
+#, fuzzy
 msgid ""
 "Did you use induction on §0?\n"
 "Here's a two-line proof of §1 which uses §2.\n"
 "\n"
 "§3"
 msgstr ""
+"你对 §0 使用了归纳法吗？借助 §2，只需两行就能证明 §1。\n"
+"\n"
+"§3"
 
 #. §0: `rw [zero_add] at «{h}»`
 #. §1: `zero_add`
@@ -1923,10 +1906,11 @@ msgstr ""
 #. §0: `X = X`
 #. §1: `rfl`
 #: Game/Levels/Tutorial/L01rfl.lean:49
+#, fuzzy
 msgid ""
 "Equality states that two things are the same. §0 is proven by §1 and other\n"
 "equalities need to be brought into that form first."
-msgstr ""
+msgstr "等式表示两个对象相等。用 §1 可以证明 §0，其他等式需要先化成这种形式。"
 
 #. §0: $0$
 #. §1: $0$
@@ -1967,35 +1951,18 @@ msgid ""
 "§18 (numerals) tabs under \"Theorems\" on the right to\n"
 "see which proofs you can rewrite."
 msgstr ""
-"Lean 中的每个数字要么是 §0 要么是后继数。我们已经知道如何加 §1，\n"
-"我们还需要弄清楚如何添加后继数。假设我们已经知道\n"
-"§2。 §3 的答案应该是什么？\n"
-"§4 比 §5 大1，因此 §6 应该是 §7，\n"
-"也就是比 §8 大1。更一般地说，§9 应该\n"
-"为 §10。让我们将其添加为定理。\n"
+"在Lean中，每个自然数要么是 §0，要么是某个数的后继数。\n"
+"我们已经知道如何加上 §1，接下来要弄清楚如何加上一个后继数。\n"
+"假设我们已经知道 §2。那么 §3 应该等于多少呢？\n"
+"由于 §4 比 §5 大一，所以 §6 应该等于 §7，也就是比 §8 大一的数。\n"
+"更一般地说，§9 应该等于 §10。我们把这条规则加为一个引理。\n"
 "\n"
 "* §11\n"
 "\n"
-"如果您在证明目标中看到 §12，那么用 §13 改写\n"
-"通常是个好主意。\n"
+"如果你在目标中看到 §12，通常可以试试 §13。\n"
 "\n"
-"现在让我们证明 §14。弄清楚如何引入 §15 \n"
-"，然后再 §16。在右侧“定理”下的 §17（加法）和\n"
-" §18（数字）选项卡里\n"
-"看看你可以用哪些证明重写目标。\n"
-"\n"
-"在 Lean 中，每个数字要么是 §0，要么是某个数字的后继数。我们已经掌握了如何加"
-"上 §0，下一步需要明白如何加上后继数。设想我们已经知道 §2。那么 §3 应该是什么"
-"呢？由于 §4 比 §5 多 $1$，所以 §3 应该等于 §7，也就是 §8 加 $1$。更一般地，"
-"§9 应等于 §10。我们把这个规则加为一个引理：\n"
-"\n"
-"- §11\n"
-"\n"
-"当你在证明目标中遇到 §12 形式时，使用 §13 来重写通常是一个好策略。\n"
-"\n"
-"现在，让我们来证明 §14。思考如何先引入 §15 形式，然后再应用 §13 策略。请在右"
-"侧“定理”部分的 §17（代表加法）和 §18（代表数字）标签页中查找可以用来重写目标"
-"的定理。"
+"现在来证明 §14。想想怎样才能让 §15 出现在目标中，然后执行 §16。\n"
+"在右侧“定理”下的 §17（加法）和 §18（数字）选项卡之间切换，看看有哪些定理可用于重写。"
 
 #: Game/Levels/Power/L10FLT.lean:5
 msgid "Fermat's Last Theorem"
@@ -2007,7 +1974,7 @@ msgstr "费马大定理"
 #: Game/Levels/Algorithm/L02add_algo1.lean:33
 #, fuzzy
 msgid "Finally use a targeted §0 to switch §1 and §2."
-msgstr "最后，使用有针对性的 §0 来交换 §1 和 `d"
+msgstr "最后，指定 §0 的参数来交换 §1 和 §2。"
 
 #. §0: `rw [«{h}»]`
 #. §1: `«{y}»`
@@ -2025,7 +1992,7 @@ msgstr "首先执行 §0 将 §1 替换为 §2。"
 msgid ""
 "For all natural numbers §0 and §1, we have\n"
 "§2."
-msgstr "对于所有自然数 $n$，我们有 $0 + n = n$。"
+msgstr "对于所有自然数 §0 和 §1，我们有 §2。"
 
 #. §0: $a, b$
 #. §1: $ \\operatorname{succ}(a) + b = \\operatorname{succ}(a + b)$
@@ -2034,7 +2001,7 @@ msgstr "对于所有自然数 $n$，我们有 $0 + n = n$。"
 msgid ""
 "For all natural numbers §0, we have\n"
 "§1."
-msgstr "对于所有自然数 $n$，我们有 $0 + n = n$。"
+msgstr "对于所有自然数 §0，我们有 §1。"
 
 #. §0: $a$
 #. §1: $\\operatorname{succ}(a) = a+1$
@@ -2043,7 +2010,7 @@ msgstr "对于所有自然数 $n$，我们有 $0 + n = n$。"
 #: Game/Levels/Multiplication/L02zero_mul.lean:25
 #, fuzzy
 msgid "For all natural numbers §0, we have §1."
-msgstr "对于所有自然数 $n$，我们有 $0 + n = n$。"
+msgstr "对于所有自然数 §0，我们有 §1。"
 
 #. §0: $a$
 #. §1: $b$
@@ -2055,6 +2022,8 @@ msgid ""
 "For all naturals §0 §1 §2 and §3, we have\n"
 "§4"
 msgstr ""
+"对于所有自然数 §0、§1、§2 和 §3，我们有\n"
+"§4"
 
 #. §0: $a$
 #. §1: $m$
@@ -2064,7 +2033,7 @@ msgstr ""
 #: Game/Levels/Power/L08pow_pow.lean:19
 #, fuzzy
 msgid "For all naturals §0, §1, §2, we have §3."
-msgstr "对于所有自然数 §1、$1 ^ m = 1$。"
+msgstr "对于所有自然数 §0、§1 和 §2，我们有 §3。"
 
 #. §0: $a$
 #. §1: $a ^ 1 = a$
@@ -2072,7 +2041,7 @@ msgstr "对于所有自然数 §1、$1 ^ m = 1$。"
 #: Game/Levels/Power/L05pow_two.lean:14
 #, fuzzy
 msgid "For all naturals §0, §1."
-msgstr "对于所有自然数 §0、§1。"
+msgstr "对于所有自然数 §0，我们有 §1。"
 
 #. §0: $a$
 #. §1: $b$
@@ -2090,7 +2059,7 @@ msgstr ""
 #. §1: $0 ^{\\operatorname{succ} (m)} = 0$
 #: Game/Levels/Power/L02zero_pow_succ.lean:25
 msgid "For all numbers §0, §1."
-msgstr ""
+msgstr "对于所有自然数 §0，我们有 §1。"
 
 #. §0: $m$
 #. §1: $ m \\times 1 = m$
@@ -2163,7 +2132,7 @@ msgid ""
 "\"Raw code\"\n"
 "by clicking the §1 button. Now cut and paste your proof somewhere else if "
 "you\n"
-"want to save if, and paste the above proof in instead. Then switch back to\n"
+"want to save it, and paste the above proof in instead. Then switch back to\n"
 "\"Typewriter\" and look at the stages of this proof.\n"
 "\n"
 "You have finished tutorial world!\n"
@@ -2171,30 +2140,15 @@ msgid ""
 "overworld, and select Addition World, where you will learn\n"
 "about the §2 tactic."
 msgstr ""
-"下面是一个证明 2+2=4 的例子，展示了各种技巧。\n"
+"下面这个证明展示了如何运用多种技巧来证明 2+2=4。\n"
 "\n"
-"```lean\n"
-"nth_rw 2 [two_eq_succ_one] -- 只将第二个 `2 ` 改为 `succ 1` 。\n"
-"rw [add_succ］\n"
-"rw [one_eq_succ_zero]\n"
-"rw [add_succ, add_zero] -- 一次改写两个内容\n"
-"rw [← three_eq_succ_two] -- 将 `succ 2` 改为 `3`\n"
-"rw [← four_eq_succ_three] 。\n"
-"rfl\n"
-"```\n"
+"§0\n"
 "\n"
-"可选附加功能：你可以自己运行这个证明。点击右上角的\n"
-"右上角的 `</>` 按钮，将游戏切换到 \"编辑器模式\"。现在你可以看到你的证明\n"
-"被写成了几行代码。在各行代码之间移动光标，即可查看\n"
-"目标状态。现在，如果想保存代码，你就要将代码剪切并粘贴到其他地方\n"
-"，请将上述证明粘贴进去。移动光标\n"
-"进行研究。完成后，点击右上角的 §1 按钮，回到 \"打字机模式\"。\n"
-"回到 \"打字机模式\"。\n"
+"你也可以亲自运行这个证明。点击 §1 按钮切换到“Raw code”（源代码）模式。\n"
+"如果想保留自己的证明，请先把它剪切并保存到别处，再粘贴上面的证明。\n"
+"然后切换回“Typewriter”（打字机）模式，查看证明的各个步骤。\n"
 "\n"
-"您已经完成了 \"教程世界\"！\n"
-"点击 \"离开世界 \"回到世界选择界面\n"
-"选择 \"加法世界\"，在这里您将学习\n"
-"`induction ` 策略。"
+"你已经完成了教程世界！点击“首页”返回世界地图，选择加法世界，学习 §2 策略。"
 
 #. §0: `a`
 #. §1: `b`
@@ -2279,6 +2233,8 @@ msgid ""
 "Here's a completely backwards proof:\n"
 "§0"
 msgstr ""
+"下面的证明完全采用反向推理。\n"
+"§0"
 
 #. §0: `add_left_eq_self`
 #. §1: ```
@@ -2304,6 +2260,7 @@ msgstr ""
 #. exact h
 #. ```
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:37
+#, fuzzy
 msgid ""
 "Here's a proof using §0:\n"
 "§1\n"
@@ -2315,6 +2272,15 @@ msgid ""
 "\n"
 "§4"
 msgstr ""
+"下面的证明用到了 §0。\n"
+"§1\n"
+"\n"
+"同样的思路还可以写得更短。\n"
+"§2\n"
+"\n"
+"你也可以直接对 §3 使用归纳法。\n"
+"\n"
+"§4"
 
 #. §0: ```
 #. repeat rw [zero_add] at h
@@ -2325,6 +2291,8 @@ msgid ""
 "Here's a two-line proof:\n"
 "§0"
 msgstr ""
+"这个证明只需两行。\n"
+"§0"
 
 #. §0: ```
 #. use 1
@@ -2333,12 +2301,17 @@ msgstr ""
 #. §1: `succ_eq_add_one x`
 #. §2: `succ x = x + 1`
 #: Game/Levels/LessOrEqual/L03le_succ_self.lean:23
+#, fuzzy
 msgid ""
 "Here's a two-liner:\n"
 "§0\n"
 "\n"
 "This works because §1 is a proof of §2."
 msgstr ""
+"这个证明只需两行。\n"
+"§0\n"
+"\n"
+"这样做之所以可行，是因为 §1 是 §2 的证明。"
 
 #. §0: ```
 #. rw [mul_comm, mul_add]
@@ -2351,6 +2324,8 @@ msgid ""
 "Here's my proof:\n"
 "§0"
 msgstr ""
+"这是我的证明。\n"
+"§0"
 
 #. §0: ```
 #. cases hxy with a ha
@@ -2413,15 +2388,10 @@ msgid ""
 "and\n"
 "decide your route."
 msgstr ""
-"这是一个证明：\n"
+"这是我的证明。\n"
 "§0\n"
 "\n"
-"\n"
-"尽管 Lean 是一个定理证明器，但很明显我们还没有开发足够的材料使其成为一个合适"
-"的计算器。在算法世界，一个更具计算机科学色彩的世界中，我们将开发使这类问题变"
-"得更容易的机制（比如快速证明 $20 + 20 \\neq 41$ ）。或者，你也可以在高级加法"
-"世界中进行更多数学学习，我们在那里证明了建立不等式理论所需的引理。点击“离开世"
-"界”并决定你的路线。"
+"尽管Lean是一个定理证明器，但很明显我们还没有开发足够的材料使其成为一个合适的计算器。在算法世界，一个更具计算机科学色彩的世界中，我们将开发使这类问题变得更容易的机制（比如快速证明 §1）。或者，你也可以在高级加法世界中进行更多数学学习，我们在那里证明了建立不等式理论所需的引理。点击“首页”并决定你的路线。"
 
 #. §0: ```
 #. cases x with y
@@ -2440,6 +2410,7 @@ msgstr ""
 #. §4: `⊢`
 #. §5: `\\|-`
 #: Game/Levels/LessOrEqual/L10le_one.lean:30
+#, fuzzy
 msgid ""
 "Here's my proof:\n"
 "§0\n"
@@ -2449,6 +2420,12 @@ msgid ""
 "\n"
 "If you solved this level then you should be fine with the next level!"
 msgstr ""
+"这是我的证明。\n"
+"§0\n"
+"\n"
+"§2 中的 §1 代表目标，因此这一行同时重写了 §3 和目标。要输入 §4，请键入 §5。\n"
+"\n"
+"如果你能通过这一关，下一关应该也没问题！"
 
 #. §0: ```
 #. rw [mul_comm, mul_one]
@@ -2460,6 +2437,8 @@ msgid ""
 "Here's my solution:\n"
 "§0"
 msgstr ""
+"这是我的解法。\n"
+"§0"
 
 #. §0: ```
 #. induction c with d hd
@@ -2471,12 +2450,17 @@ msgstr ""
 #. §1: `a`
 #. §2: `b`
 #: Game/Levels/Multiplication/L07mul_add.lean:60
+#, fuzzy
 msgid ""
 "Here's my solution:\n"
 "§0\n"
 "\n"
 "Inducting on §1 or §2 also works, but might take longer."
 msgstr ""
+"这是我的解法。\n"
+"§0\n"
+"\n"
+"对 §1 或 §2 使用归纳法也行，不过可能要多花些时间。"
 
 #. §0: ```
 #. have h2 := mul_ne_zero a b
@@ -2484,12 +2468,16 @@ msgstr ""
 #. ```
 #. §1: `mul_ne_zero a b`
 #: Game/Levels/AdvMultiplication/L08mul_eq_zero.lean:27
+#, fuzzy
 msgid ""
 "Here's the short proof:\n"
 "§0\n"
 "This works because, given §1,\n"
 "the argument is reduced to pure logic."
 msgstr ""
+"下面是简短的证明。\n"
+"§0\n"
+"有了 §1，剩下的就只需要逻辑推理了。"
 
 #. §0: ```
 #. apply mul_left_ne_zero at h
@@ -2503,6 +2491,8 @@ msgid ""
 "Here's what I was thinking of:\n"
 "§0"
 msgstr ""
+"我想到的证明是这样的。\n"
+"§0"
 
 #. §0: ```
 #. rw [add_comm]
@@ -2535,6 +2525,8 @@ msgid ""
 "How about this for a proof:\n"
 "§0"
 msgstr ""
+"看看这个证明怎么样？\n"
+"§0"
 
 #. §0: `37 * x`
 #. §1: $x=0$
@@ -2570,18 +2562,16 @@ msgid ""
 "like §13.\n"
 "Let's get started."
 msgstr ""
-"我们应该如何定义 §0？就像加法一样，我们需要在 §1 和 §2 是后继数时给出定义。\n"
+"我们应该如何定义 §0？就像加法一样，我们需要分别考虑 §1 和 §2 是后继数这两种情况。\n"
 "\n"
-"0的情况很简单：我们定义 §3 为 §4。现在假设我们知道 §5。§6 应该是什么呢？嗯，"
-"那是 $d+1$ 个 §8，它应该是 §9。\n"
+"0的情况很简单：我们定义 §3 为 §4。现在假设我们知道 §5。§6 应该是什么呢？这是 §7 个 §8 相加，结果应该是 §9。\n"
 "\n"
-"以下是 Lean 中的定义。\n"
+"以下是Lean中的定义。\n"
 "\n"
 "  * §10\n"
 "  * §11\n"
 "\n"
-"在这个世界中，我们不仅要证明关于乘法的事实，如 §12，我们还必须证明乘法与加法"
-"相互作用的事实，如 §13。\n"
+"在这个世界中，我们不仅要证明关于乘法的事实，如 §12，我们还必须证明乘法与加法相互作用的事实，如 §13。\n"
 "让我们开始吧。"
 
 #: Game/Levels/Implication/L02exact2.lean:9
@@ -2607,9 +2597,7 @@ msgstr ""
 msgid ""
 "If you §0 the wrong number, you get stuck with a goal you can't prove.\n"
 "What number will you §1 here?"
-msgstr ""
-"如果你使用错误的数字，你将卡在一个无法证明的目标中。\n"
-"你将在这里使用哪个数字？"
+msgstr "如果用 §0 给出的数不合适，你就会遇到无法证明的目标。这里应该用 §1 给出哪个数呢？"
 
 #. §0: $x=37$
 #. §1: $x=37\\implies y=42$
@@ -2617,7 +2605,7 @@ msgstr ""
 #: Game/Levels/Implication/L03apply.lean:57
 #, fuzzy
 msgid "If §0 and we know that §1 then we can deduce §2."
-msgstr "如果 §0 并且我们知道 $x=37 \\implies y=42$，那么我们可以推导出 §2。"
+msgstr "如果 §0，并且我们知道 §1，那么就能推出 §2。"
 
 #. §0: $x$
 #. §1: $q$
@@ -2625,7 +2613,7 @@ msgstr "如果 §0 并且我们知道 $x=37 \\implies y=42$，那么我们可以
 #: Game/Levels/Tutorial/L01rfl.lean:78
 #, fuzzy
 msgid "If §0 and §1 are arbitrary natural numbers, then §2"
-msgstr "如果 §0 和 §1 是任意自然数，那么 $37x+q=37x+q$ 。"
+msgstr "如果 §0 和 §1 是任意自然数，那么 §2"
 
 #. §0: $a, b$
 #. §1: $c$
@@ -2635,7 +2623,7 @@ msgstr "如果 §0 和 §1 是任意自然数，那么 $37x+q=37x+q$ 。"
 msgid ""
 "If §0 and §1 are arbitrary natural numbers, we have\n"
 "§2."
-msgstr "如果 $x$ 和 $q$ 是任意自然数，那么 $37x+q=37x+q$ 。"
+msgstr "对于任意自然数 §0 和 §1，我们有 §2。"
 
 #. §0: $x$
 #. §1: $y$
@@ -2695,7 +2683,7 @@ msgstr "如果 §0 且 §1 那么我们可以推出矛盾。"
 #: Game/Levels/LessOrEqual/L04le_trans.lean:31
 #: Game/Levels/LessOrEqual/L06le_antisymm.lean:18
 msgid "If §0 and §1, then §2."
-msgstr ""
+msgstr "如果 §0 且 §1，那么 §2。"
 
 #. §0: $a, b,\\ldots h$
 #. §1: $(d + f) + (h + (a + c)) + (g + e + b) = a + b + c + d + e + f + g + h$
@@ -2705,14 +2693,14 @@ msgstr ""
 msgid ""
 "If §0 are arbitrary natural numbers, we have\n"
 "§1."
-msgstr "如果 $x$ 和 $q$ 是任意自然数，那么 $37x+q=37x+q$ 。"
+msgstr "对于任意自然数 §0，我们有 §1。"
 
 #. §0: $a, b, c$
 #. §1: $a+(b+c)=b+(a+c)$
 #: Game/Levels/Algorithm/L01add_left_comm.lean:24
 #, fuzzy
 msgid "If §0 are numbers, then §1."
-msgstr "如果 $x$ 是数字，那么 $x \\le x$。"
+msgstr "如果 §0 是自然数，那么 §1。"
 
 #. §0: $x$
 #. §1: $x \\le x$
@@ -2750,14 +2738,10 @@ msgid ""
 "after §11 again, this time by changing §12\n"
 "into §13."
 msgstr ""
-"如果 §0 是 §1 的证明，那么 §2 将\n"
-" §3 转换为 §4s。但如果我们想要\n"
-"将 §5s 转换为 §6s怎么办？我们使用左箭头 §8 来告诉§7策略\n"
-"我们想要这个。输入\n"
-"§9 然后按空格键来输入这个箭头。\n"
+"如果 §0 是 §1 的证明，那么 §2 会将 §3 改写为 §4。要把 §5 改写为 §6，该怎么办呢？\n"
+"可以用左箭头 §8 告诉 §7 策略要反向重写。输入 §9 后按空格键就能打出这个箭头。\n"
 "\n"
-"我们来证明一下 §10 就是 §11 之后再之后的数字。请将§12\n"
-"重写为 §13。"
+"我们再来证明一次 §10 是 §11 的后继数的后继数。这次请将 §12 改写为 §13。"
 
 #. §0: $x=37$
 #. §1: $y=42$
@@ -2765,14 +2749,14 @@ msgstr ""
 #. §3: $x=37$
 #: Game/Levels/LessOrEqual/L07or_symm.lean:59
 msgid "If §0 or §1, then §2 or §3."
-msgstr ""
+msgstr "如果 §0 或 §1，那么 §2 或 §3。"
 
 #. §0: $x \\leq 1$
 #. §1: $x = 0$
 #. §2: $x = 1$
 #: Game/Levels/LessOrEqual/L10le_one.lean:18
 msgid "If §0 then either §1 or §2."
-msgstr ""
+msgstr "如果 §0，那么 §1 或 §2。"
 
 #. §0: $x \\leq 2$
 #. §1: $x = 0$
@@ -2780,7 +2764,7 @@ msgstr ""
 #. §3: $2$
 #: Game/Levels/LessOrEqual/L11le_two.lean:21
 msgid "If §0 then §1 or §2 or §3."
-msgstr ""
+msgstr "如果 §0，那么 §1、§2 或 §3。"
 
 #. §0: $x+1=4$
 #. §1: $x=3$
@@ -2792,13 +2776,13 @@ msgstr ""
 #: Game/Levels/AdvAddition/L06add_left_eq_zero.lean:19
 #: Game/Levels/LessOrEqual/L09le_of_succ_le_succ.lean:20
 msgid "If §0 then §1."
-msgstr ""
+msgstr "如果 §0，那么 §1。"
 
 #. §0: $x \\leq 0$
 #. §1: $x=0$
 #: Game/Levels/LessOrEqual/L05le_zero.lean:23
 msgid "If §0, then §1."
-msgstr ""
+msgstr "如果 §0，那么 §1。"
 
 #. §0: $a, b$
 #. §1: $c$
@@ -2808,7 +2792,7 @@ msgstr ""
 msgid ""
 "If §0, §1 and §2 are numbers, we have\n"
 "§3"
-msgstr ""
+msgstr "对于任意自然数 §0、§1 和 §2，我们有 §3"
 
 #. §0: ```
 #. instance instDecidableEq : DecidableEq ℕ
@@ -2882,8 +2866,7 @@ msgstr ""
 msgid ""
 "In order to use the tactic §0 you can enter it in the text box\n"
 "under the goal and hit \"Execute\"."
-msgstr ""
-"要使用策略 \"rfl\"，您可以在目标下的文本框中输入它，然后点击 \"执行\"。"
+msgstr "要使用 §0 策略，可以在目标下方的文本框中输入它，然后点击“执行”。"
 
 #. §0: `(a + a + 1) + (b + b + 1) = (a + b + 1) + (a + b + 1)`
 #. §1: `(a + b) + (c + d) = ((a + c) + d) + b`
@@ -3070,20 +3053,13 @@ msgid ""
 msgstr ""
 "在这个关卡中，我们将证明 §0，其中 §1 是一个未知的自然数。\n"
 "\n"
-"等等，我们不是已经知道这个了吗？不！我们知道的是 §2，但那是 §3。这里的 §4 是"
-"不同的。\n"
+"等等，我们不是已经知道这个了吗？不！我们知道的是 §2，但那是 §3。这里的 §4 是不同的。\n"
 "\n"
-"证明 §5 的难点在于我们没有一个一般的*公式*来表示 §6，我们只能在知道 §9 是 "
-"§10 还是后继数后，使用 §7 和 §8。§11 （归纳）策略会把目标分解成这两种情况。\n"
+"证明 §5 的难点在于我们没有一个一般的*公式*来表示 §6，我们只能在知道 §9 是 §10 还是后继数后，使用 §7 和 §8。§11 （归纳）策略会把目标分解成这两种情况。\n"
 "\n"
-"基础情况将要求我们证明 §12，归纳步骤将要求我们证明如果 §13 那么 §14。因为 "
-"§15 和后继数是构造数字的唯一方式，这将涵盖所有情况。\n"
+"基础情况将要求我们证明 §12，归纳步骤将要求我们证明如果 §13 那么 §14。因为 §15 和后继数是构造数字的唯一方式，这将涵盖所有情况。\n"
 "\n"
-"看看你是否能在 Lean 中完成你的第一个归纳证明。\n"
-"\n"
-"(顺便说一句，如果你还在上一个世界的 \"编辑器模式 \"下，你可以通过点击 \"编辑"
-"器模式 \"下的\n"
-"点击右上角的 §16 按钮换回 \"模式\"）。"
+"看看你是否能在Lean中完成你的第一个归纳证明。"
 
 #. §0: `h2`
 #. §1: `x = 37`
@@ -3091,6 +3067,7 @@ msgstr ""
 #. §3: `apply`
 #. §4: `apply`
 #: Game/Levels/Implication/L03apply.lean:48
+#, fuzzy
 msgid ""
 "In this level, the hypothesis §0 is an *implication*. It says\n"
 "that *if* §1 *then* §2. We can use this\n"
@@ -3098,6 +3075,8 @@ msgid ""
 "§4 or any other tactic on the right to see a detailed explanation\n"
 "of what it does, with examples."
 msgstr ""
+"在这一关中，假设 §0 是一个*蕴含命题*。它表示，*如果* §1，*那么* §2。\n"
+"我们可以通过 §3 策略使用这个假设。别忘了，点击右侧的 §4 或其他任意策略，就能查看该策略的详细说明和使用示例。"
 
 #. §0: `cases`
 #. §1: `hxy`
@@ -3168,11 +3147,11 @@ msgid ""
 "The §3 tactic can be used to close a goal which is exactly one of\n"
 "the hypotheses. It takes the name of the hypothesis as argument: §4."
 msgstr ""
-"在这个世界中，我们将学习如何证明形式为 §0 的定理。\n"
+"在这个世界中，我们将学习如何证明形如 §0 的定理。\n"
 "换句话说，就是如何证明“如果 §1 为真，则 §2 也为真”的形式的定理。\n"
-"为此，我们需要学习一些更多的策略。\n"
+"为此，我们需要学习更多策略。\n"
 "\n"
-"§3 策略可以用来解决一个存在于假设中的目标。"
+"如果某个假设恰好就是目标，可以用 §3 策略完成证明。这个策略以假设的名称为参数，例如 §4。"
 
 #. §0: `«{a}»`
 #. §1: `«{b}»`
@@ -3335,9 +3314,7 @@ msgid ""
 "a good convention. But it is not a good convention in this\n"
 "game; all the later levels come out beautifully with the\n"
 "convention that §1."
-msgstr ""
-"数学家有时会争论说 0 ^ 0 = 0 也是一个很好的约定。\n"
-"但在本游戏中，这不是一个好的约定；所有后面的关卡也全都遵循 0 ^ 0 = 1 的约定。"
+msgstr "有些数学家认为 §0 也是个不错的约定。不过在这个游戏里，采用 §1 的约定会让后面的关卡都变得很顺畅。"
 
 #. §0: `0 ^ 0`
 #. §1: `0 ^ 0 = 1`
@@ -3372,7 +3349,7 @@ msgid ""
 "\n"
 "§0 is the proof that §1."
 msgstr ""
-"乘法在左侧对加法具有分配性。\n"
+"乘法对加法满足左分配律。\n"
 "\n"
 "§0 是 §1 的证明。"
 
@@ -3385,7 +3362,7 @@ msgid ""
 "\n"
 "§0 is a proof that §1."
 msgstr ""
-"乘法在左侧对加法具有分配性。\n"
+"乘法对加法满足右分配律。\n"
 "\n"
 "§0 是 §1 的证明。"
 
@@ -3419,7 +3396,7 @@ msgid ""
 "In other words, for all natural numbers §0, §1 and §2, we have\n"
 "§3."
 msgstr ""
-"乘法对左边的加法具有分配性。\n"
+"乘法对加法满足左分配律。\n"
 "换句话说，对于所有自然数 §0、§1 和 §2，我们有\n"
 "§3。"
 
@@ -3434,7 +3411,7 @@ msgid ""
 "In other words, for all natural numbers §0, §1 and §2, we have\n"
 "§3."
 msgstr ""
-"乘法对左边的加法具有分配性。\n"
+"乘法对加法满足右分配律。\n"
 "换句话说，对于所有自然数 §0、§1 和 §2，我们有\n"
 "§3。"
 
@@ -3466,6 +3443,8 @@ msgid ""
 "My proof:\n"
 "§0"
 msgstr ""
+"这是我的证明。\n"
+"§0"
 
 #: Game.lean:20
 msgid "Natural Number Game"
@@ -3475,8 +3454,9 @@ msgstr "自然数游戏"
 #. §1: `succ 0`
 #. §2: `rw [one_eq_succ_zero]`
 #: Game/Levels/Tutorial/L03two_eq_ss0.lean:73
+#, fuzzy
 msgid "Next turn §0 into §1 with §2."
-msgstr ""
+msgstr "接下来，用 §2 将 §0 改写为 §1。"
 
 #: Game/Levels/Implication/L09zero_ne_succ.lean:43
 #: Game/Levels/AdvAddition/L01add_right_cancel.lean:34
@@ -3642,13 +3622,13 @@ msgstr ""
 #: Game/Levels/Tutorial/L07add_succ.lean:46
 #: Game/Levels/Tutorial/L08twoaddtwo.lean:25
 msgid "Now you can §0"
-msgstr ""
+msgstr "现在可以执行 §0。"
 
 #. §0: `apply zero_ne_succ at «{h}»`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:39
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:75
 msgid "Now you can §0."
-msgstr ""
+msgstr "现在可以执行 §0。"
 
 #. §0: `rw [«{h}»]`
 #. §1: `rfl`
@@ -3706,7 +3686,7 @@ msgstr "现在使用 §0，你也许可以从这里开始证明。"
 #: Game/Levels/Implication/L06intro.lean:38
 #, fuzzy
 msgid "Now §0 finishes the job."
-msgstr "现在，用 `exact h ` 完成证明。"
+msgstr "现在用 §0 就能完成证明。"
 
 #. §0: `«{ha}»`
 #. §1: `«{y}» = «{x}» + «{a}»`
@@ -3725,16 +3705,18 @@ msgstr ""
 #. §1: `«{h}»`
 #. §2: `succ «{x}» = succ «{y}»`
 #: Game/Levels/Implication/L07intro2.lean:18
+#, fuzzy
 msgid ""
 "Now §0 is the quickest way to\n"
 "change §1 to §2."
-msgstr ""
+msgstr "现在，要将 §1 改为 §2，最快的方法是执行 §0。"
 
 #. §0: `rw [«{h}»] at «{h2}»`
 #. §1: `apply le_one at «{h2}»`
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:77
+#, fuzzy
 msgid "Now §0 so you can §1."
-msgstr ""
+msgstr "现在执行 §0，接着就可以执行 §1 了。"
 
 #. §0: `rw [«{h}»]`
 #. §1: `rfl`
@@ -3748,15 +3730,16 @@ msgstr "现在 §0 和 §1 可以完成证明，但 §2 更快。"
 #. §1: `succ`
 #: Game/Levels/Implication/L07intro2.lean:21
 msgid "Now §0 to cancel the §1s."
-msgstr ""
+msgstr "现在用 §0 消去两边的 §1。"
 
 #. §0: `rw [← two_eq_succ_one]`
 #. §1: `succ 1`
 #. §2: `2`
 #: Game/Levels/Tutorial/L04rw_backwards.lean:30
 #: Game/Levels/Tutorial/L05add_zero.lean:99
+#, fuzzy
 msgid "Now §0 will change §1 into §2."
-msgstr ""
+msgstr "现在执行 §0 就能将 §1 改为 §2。"
 
 #. §0: `rfl`
 #: Game/Levels/Tutorial/L02rw.lean:159
@@ -3767,7 +3750,7 @@ msgstr "现在可以用 §0 了。"
 #. §0: `cases «{h2}» with e he`
 #: Game/Levels/LessOrEqual/L08le_total.lean:35
 msgid "Now §0."
-msgstr ""
+msgstr "现在执行 §0。"
 
 #: Game/Levels/Tutorial/L03two_eq_ss0.lean:7
 msgid "Numbers"
@@ -3806,10 +3789,7 @@ msgid ""
 "On the set of natural numbers, addition is associative.\n"
 "In other words, if §0 and §1 are arbitrary natural numbers, we have\n"
 "§2"
-msgstr ""
-"在自然数集上，加法服从结合律。\n"
-"换句话说，如果 §0 和 §1 是任意自然数，我们有\n"
-"$ (a + b) + c = a + (b + c)$ 。"
+msgstr "自然数的加法满足结合律。换句话说，对于任意自然数 §0 和 §1，我们有 §2"
 
 #. §0: `a`
 #. §1: `b`
@@ -3844,12 +3824,9 @@ msgid ""
 "until it becomes the goal, using §4, §5 and\n"
 "§6."
 msgstr ""
-"在质数世界中，我们将证明 §0 是质数。为此，我们必须排除像 $2 ≠ 37 × 42$ 这样的"
-"情况。\n"
-"我们将通过证明 §2 的任何因数最多是 §3 来做到这一点，我们将使用这个引理来实"
-"现。\n"
-"我脑海中的证明会操作假设，直到它变成目标，几乎使用我们到目前为止在这个世界中"
-"已经证明的所有内容。"
+"将来游戏里也许会有一个质数世界，最后一关是证明 §0 是质数。\n"
+"为此，我们得排除 §1 这样的可能性。我们会用本关的引理证明 §2 的任何因数都不超过 §3，从而排除这些情况。\n"
+"我想到的证法是用 §4、§5 和 §6 逐步变换假设，直到它与目标一致。"
 
 #. §0: `pow_pow`
 #: Game/Levels/Power/L08pow_pow.lean:9
@@ -3958,7 +3935,7 @@ msgstr ""
 msgid ""
 "Remember that §0 is a proof of §1. Try\n"
 "§2ing §3 either §4 or directly to the goal."
-msgstr "记住，§0 是 §1 的证明。尝试将 §3 应用（§2）于 `h1` 或直接应用于目标。"
+msgstr "记住，§0 是 §1 的证明。试试用 §2 将 §3 应用于假设（在命令末尾加上 §4），或者直接应用于目标。"
 
 #. §0: `x ≠ y`
 #. §1: `x = y → False`
@@ -4024,20 +4001,21 @@ msgstr "所以这就是算法：现在让我们使用机器来自动执行它。
 #: Game/Levels/Algorithm/L03add_algo2.lean:36
 #, fuzzy
 msgid "Solve this level in one line with §0"
-msgstr "用 `simp [add_assoc, add_left_comm, add_comm]` 在一行中证明这一关"
+msgstr "用 §0，一行就能完成这一关的证明。"
 
 #. §0: `«{c}» = 0`
 #. §1: `«{c}» = succ e`
 #. §2: `cases «{c}» with e`
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:56
+#, fuzzy
 msgid "Split into cases §0 and §1 with §2."
-msgstr ""
+msgstr "用 §2 分成 §0 和 §1 两种情况。"
 
 #. §0: `1`
 #: Game/Levels/Tutorial/L07add_succ.lean:43
 #, fuzzy
 msgid "Start by unravelling the §0."
-msgstr "从展开 \"1 \"开始。"
+msgstr "先展开 §0 的定义。"
 
 #. §0: `«{n}»`
 #: Game/Levels/AdvAddition/L01add_right_cancel.lean:23
@@ -4066,7 +4044,7 @@ msgstr "从 §0 开始，然后再继续。"
 #: Game/Levels/AdvMultiplication/L07mul_ne_zero.lean:22
 #, fuzzy
 msgid "Start with §0 and §1"
-msgstr "从 `intro h` 开始。"
+msgstr "先依次执行 §0 和 §1。"
 
 #. §0: `apply succ_inj`
 #. §1: `succ_inj`
@@ -4117,8 +4095,7 @@ msgstr "从 §0 开始，将所有的括号推到右边。"
 msgid ""
 "Start with §0, to change the goal into its\n"
 "contrapositive, namely a hypothesis of §1 and a goal of §2."
-msgstr ""
-"从 §0 开始，将目标转变为其逆否命题，即假设为 `succ m = succ m`，目标为 §2。"
+msgstr "先用 §0 将目标转化为逆否命题。此时假设为 §1，目标为 §2。"
 
 #. §0: `intro h`
 #: Game/Levels/Implication/L09zero_ne_succ.lean:35
@@ -4185,8 +4162,11 @@ msgid ""
 "\n"
 "You can §3 it §4 any hypothesis of the form §5."
 msgstr ""
-"归纳假设 `hd` 是“对于所有自然数 `c`，`a * d = a * c → d = c`”的证明。你可以在"
-"任何形式为 `a * d = a * ?` 的假设上应用（§3）它。"
+"归纳假设 §0 表示\n"
+"\n"
+"> 对于任意自然数 §1，都有 §2。\n"
+"\n"
+"用 §3 配合 §4，就可以把归纳假设应用于任何形如 §5 的假设。"
 
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:14
 #, fuzzy
@@ -4229,12 +4209,9 @@ msgid ""
 "because §1 swaps the wrong multiplication,\n"
 "then read the documentation of §2 for tips on how to fix this."
 msgstr ""
-"当我们探索时，音乐变得更加戏剧化\n"
-"求幂和乘法之间的相互作用。\n"
+"随着我们开始探索乘方与乘法之间的关系，音乐也越来越激昂了。\n"
 "\n"
-"如果您在更换正确的 `x * y` 时遇到问题\n"
-"因为 §1 交换了错误的乘法，\n"
-"然后阅读 §2 的文档以获取有关如何解决此问题的提示。"
+"如果 §1 交换了别处的因子，让你没能交换 §0 中的两个因子，可以查看 §2 的文档，了解如何指定要交换的因子。"
 
 #. §0: `≤`
 #. §1: `a + b = 0`
@@ -4277,19 +4254,20 @@ msgid ""
 "make a proof of §15! So you will end up with no goals, meaning you have "
 "proved everything."
 msgstr ""
-"在这一关中，让我们证明其中一个事实，而在下一关证明另一个。\n"
+"在 §0 世界中，我们接下来需要用到的结论是，如果 §1，那么 §2 且 §3。\n"
+"我们在这一关证明其中一个结论，下一关再证明另一个。\n"
 "\n"
-"## 一种新的策略：§4\n"
+"## 新策略 §4\n"
 "\n"
-"§5 策略会将一个对象或假设分解为可能的创建方式。\n"
+"§5 策略会按对象或假设的各种构造方式来分类讨论。\n"
 "\n"
-"例如，有时你想分别处理 §3 和 §7 这两种情况，但不需要与 §9 一起来的归纳假设 "
-"§8。在这种情况下，你可以使用 §10。制造一个数字有两种方式：它要么是零，要么是"
-"后继者。所以你最终会得到两个目标，一个是 §6，另一个是 §12。\n"
+"例如，有时你想分别处理 §6 和 §7 这两种情况，却不需要执行 §9 时得到的归纳假设 §8。\n"
+"这时可以改用 §10。自然数只有两种构造方式，要么是零，要么是后继数。\n"
+"因此你会得到两个目标，一个对应 §11，另一个对应 §12。\n"
 "\n"
-"另一个例子：如果你有一个假设 §13，那么你就完成证明了，因为从 §15 可以推出任何"
-"证明。这里 §14 将证明目标，因为没有 *任何* 方法可以证明 §15！所以你最终会没有"
-"目标，意味着你已经证明了一切。"
+"再举个例子，如果你有假设 §13，就可以完成证明，因为从假命题可以推出任何命题。\n"
+"这时执行 §14 就能解决目标，因为*没有任何*方法可以构造 §15 的证明！\n"
+"所以分类讨论后一个目标也不剩，证明就完成了。"
 
 #: Game/Levels/AdvMultiplication/L04one_le_of_ne_zero.lean:14
 msgid "The previous lemma can be used to prove this one."
@@ -4315,20 +4293,20 @@ msgstr "rfl策略"
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:40
 #, fuzzy
 msgid "The way to start this proof is §0."
-msgstr "开始证明的方法是 `induction b with d hd generalizing c`。"
+msgstr "用 §0 开始这个证明。"
 
 #. §0: `exact`
 #: Game/Levels/Implication/L01exact.lean:6
 #: Game/Levels/LessOrEqual/L01le_refl.lean:8
 #, fuzzy
 msgid "The §0 tactic"
-msgstr "rfl策略"
+msgstr "§0策略"
 
 #. §0: `apply`
 #: Game/Levels/Implication/L03apply.lean:5
 #, fuzzy
 msgid "The §0 tactic."
-msgstr "rfl策略"
+msgstr "§0策略"
 
 #: Game/Levels/LessOrEqual/L08le_total.lean:12
 #, fuzzy
@@ -4340,11 +4318,9 @@ msgid ""
 "I've left hidden hints; if you need them, retry from the beginning\n"
 "and click on \"Next hint\""
 msgstr ""
-"我认为这是迄今为止最难的关卡。提示：如果 §0 是一个数字，那么 §1 会分解为 §2 "
-"和 §3 两种情况。不要在你的假设不能保证你能证明最终目标之前选择证明左边或右"
-"边！\n"
+"我觉得这是迄今为止最难的一关。先确认现有假设足以证明你所选的那一边，再选择左边或右边！\n"
 "\n"
-"我留下了一些隐藏的提示；如果你需要，请从头开始重试并点击“显示更多帮助”！"
+"我留了一些隐藏提示。如果需要，请从头再试，点击“下一条提示”。"
 
 #. §0: `x + y = y + x`
 #. §1: `add_comm`
@@ -4390,7 +4366,7 @@ msgstr "这个关卡比你想象的更重要；在之后与一个大boss战斗�
 #. §0: `induction b with d hd`
 #: Game/Levels/Multiplication/L03succ_mul.lean:34
 msgid "This level needs induction. Try §0."
-msgstr ""
+msgstr "这一关需要用归纳法。试试 §0。"
 
 #. §0: `a ≠ 0`
 #. §1: `b ≠ 0`
@@ -4408,9 +4384,9 @@ msgid ""
 "is to write both §3 and §4 as §5 of something, deduce that §6 is\n"
 "also §7 of something, and then §8."
 msgstr ""
-"这个关卡要证明如果 §0 且 §1，那么 §2。\n"
-"一种策略是将 §3 和 §4 都写成某物的 §5（后继），推断出 §6 也是某物的 §7，然后"
-"应用 `zero_ne_succ`。"
+"这一关要证明，如果 §0 且 §1，那么 §2。\n"
+"一种思路是把 §3 和 §4 都写成对某个数应用 §5 的形式，\n"
+"由此推出 §6 也可以写成对某个数应用 §7 的形式，然后执行 §8。"
 
 #. §0: `a * b = 0`
 #. §1: `a = 0`
@@ -4448,10 +4424,11 @@ msgstr ""
 #. §1: `apply [add_left_eq_self] at «{h}»`
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:27
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:32
+#, fuzzy
 msgid ""
 "This state is not provable! Did you maybe use §0\n"
 "instead of §1? You can complare the two in the inventory."
-msgstr ""
+msgstr "当前的目标无法证明！你是不是把 §1 写成了 §0？可以在右侧的清单中比较这两种用法。"
 
 #. §0: `left`
 #: Game/Levels/LessOrEqual/L07or_symm.lean:67
@@ -4513,7 +4490,7 @@ msgstr ""
 #: Game/Levels/LessOrEqual/L02zero_le.lean:9
 #, fuzzy
 msgid "To solve this level, you need to §0 something such that §1."
-msgstr "要通过本关卡，您需要 §0 一个数字 `c` 使得 `x = 0 + c`。"
+msgstr "要通过这一关，你需要用 §0 给出一个数，使 §1 成立。"
 
 #. §0: `≤`
 #. §1: `a`
@@ -4560,14 +4537,15 @@ msgstr ""
 #. §1: `succ 0`
 #. §2: `1`
 #: Game/Levels/Tutorial/L04rw_backwards.lean:27
+#, fuzzy
 msgid "Try §0 to change §1 into §2."
-msgstr ""
+msgstr "试试用 §0 将 §1 改写为 §2。"
 
 #. §0: `rw [add_zero «{c}»]`
 #: Game/Levels/Tutorial/L06add_zero2.lean:24
 #: Game/Levels/LessOrEqual/L08le_total.lean:27
 msgid "Try §0."
-msgstr ""
+msgstr "试试 §0。"
 
 #: Game/Levels/Tutorial.lean:20
 msgid "Tutorial World"
@@ -4588,13 +4566,12 @@ msgstr "通过§0来使用前面的引理。"
 msgid ""
 "Use §0 and remember that §1 will solve a goal\n"
 "if there are hypotheses §2 and §3."
-msgstr ""
-"使用 §0 并记住，如果存在假设 `a = 0` 和 `a ≠ 0`，那么 §1 将解决一个目标。"
+msgstr "使用 §0。记住，如果同时有假设 §2 和 §3，那么 §1 就能完成证明。"
 
 #. §0: `add_succ`
 #: Game/Levels/Addition/L01zero_add.lean:57
 msgid "Use §0."
-msgstr ""
+msgstr "使用 §0。"
 
 #. §0: `ℕ`
 #: Game/Levels/LessOrEqual/L08le_total.lean:52
@@ -4769,22 +4746,17 @@ msgid ""
 msgstr ""
 "我们现在已经有足够的条件来陈述一个数学上准确但有些笨拙的费马大定理了。\n"
 "\n"
-"费马大定理指出，如果 §0 且 §1，那么 $x^m+y^m \\not = z^m$。\n"
-"如果你还没学习过不等式世界，那么我们不能讨论 §3，所以我们不得不采用使用 §4 代"
-"替 §5 的方法，这保证了它足够大。同样，我们用 §7 代替 §6。\n"
+"费马大定理指出，如果 §0 且 §1，那么 §2。\n"
+"如果你还没学习过不等式世界，那么我们不能讨论 §3，所以我们不得不采用使用 §4 代替 §5 的方法，这保证了它足够大。同样，我们用 §7 代替 §6。\n"
 "\n"
-"这一关表面上看起来像我们见过的其他关卡，但人类已知的最短解法也将转化为数百万"
-"行的 Lean 代码。\n"
-"这个游戏的作者，Kevin Buzzard，正在将 Wiles 和 Taylor 的证明翻译成 Lean，尽管"
-"这项任务将花费许多年。\n"
+"这一关表面上看起来像我们见过的其他关卡，但人类已知的最短解法也将转化为数百万行的Lean代码。\n"
+"这个游戏的作者，Kevin Buzzard，正在将Wiles和Taylor的证明翻译成Lean，尽管这项任务将花费许多年。\n"
 "\n"
 "## 祝贺！\n"
 "\n"
 "你已经完成了自然数游戏的主线任务！\n"
-"如果你想了解更多关于如何使用 Lean 来证明数学定理的信息，请查看 [Mathematics "
-"In Lean](https://leanprover-community.github.io/mathematics_in_lean/)，\n"
-"这是一本互动教科书，你可以在浏览器中阅读它，它解释了如何在 Lean 中处理更多的"
-"数学概念。"
+"如果你想了解更多关于如何使用Lean来证明数学定理的信息，请查看 [Mathematics In Lean](https://leanprover-community.github.io/mathematics_in_lean/)，\n"
+"这是一本互动教科书，你可以在浏览器中阅读它，它解释了如何在Lean中处理更多的数学概念。"
 
 #. §0: `0`
 #. §1: `pred`
@@ -4861,17 +4833,13 @@ msgid ""
 "So if your goal is §12 then you had better hope that your hypotheses\n"
 "are contradictory, which they are in this level."
 msgstr ""
-"我们仍然不能证明 §0，因为我们还没有讨论 §1 的定义。在 Lean 中，§2 是 §3 的*符"
-"号表示*。这里的 §4 是一个通用的假命题，§5 是 Lean 中表示“蕴含”的符号\n"
+"我们仍然不能证明 §0，因为我们还没有讨论 §1 的定义。在Lean中，§2 是 §3 的*符号表示*。这里的 §4 是一个通用的假命题，§5 是Lean中表示“蕴含”的符号\n"
 "。\n"
-"在逻辑学中我们学到，§6 是假的，但 §7 是真的。因此，`X → false` 是 §9 的逻辑取"
-"反。\n"
+"在逻辑学中我们学到，§6 是假的，但 §7 是真的。因此，§8 是 §9 的否定。\n"
 "\n"
-"尽管 §10 看起来不像蕴含，你应该将其视为蕴含。接下来的两关将向你展示怎样使用"
-"它。\n"
+"尽管 §10 看起来不像蕴含，你应该将其视为蕴含。接下来的两关将向你展示怎样使用它。\n"
 "\n"
-"§11 是一个无法从一致的假设集中推导出的目标！所以如果你的目标是 §12，那么你最"
-"好希望你的假设是矛盾的，就像在本关中一样。"
+"§11 是一个无法从一致的假设集中推导出的目标！所以如果你的目标是 §12，那么你最好希望你的假设是矛盾的，就像在本关中一样。"
 
 #. §0: `«{b}» = 0`
 #. §1: `«{a}» * «{b}» = 0`
@@ -4884,9 +4852,8 @@ msgid ""
 "which is logically equivalent but much easier to prove. Remember that §2\n"
 "is notation for §3. Click on \"Next hint\" if you need hints."
 msgstr ""
-"我们想将这个问题简化为假设 §0 和目标 §1，这在逻辑上是等价的，但更容易证明。\n"
-"记住，`x ≠ 0` 是 `x = 0 → False` 的符号表示。如果你需要提示，请点击`显示更多"
-"帮助！`。"
+"我们想把问题化简为在假设 §0 下证明目标 §1。这样在逻辑上等价，证明起来却容易得多。\n"
+"记住，§2 是 §3 的简写。如果需要提示，请点击“下一条提示”。"
 
 #. §0: `le_mul_right`
 #. §1: `«{x}» * «{y}» ≠ 0`
@@ -4959,18 +4926,13 @@ msgstr ""
 "\n"
 "## 加法的定义\n"
 "\n"
-"如何实现将任意数字 §2 加到 §1 上呢？在这个游戏里，我们只有两种方式生成数字："
-"§3 和后继数。因此，为了定义 §4，我们需要明白 §5 和 §6 分别是什么。先从加 §7 "
-"的情况开始探索。\n"
+"怎样把 §1 和任意自然数 §2 相加呢？在这个游戏里，我们只有两种方式生成数字：§3 和后继数。因此，为了定义 §4，我们需要明白 §5 和 §6 分别是什么。先从加 §7 的情况开始探索。\n"
 "\n"
 "### 加 0\n"
 "\n"
-"为了让加法操作符合直觉，我们应当*定义* §8 为 §9。更广泛来说，对于任何数字 "
-"§11，我们定义 §10 应等于 §12。在 Lean 中，从这个定义直接衍生出的定理被命名为 "
-"§13。比如，§14 证明了 §15，§16 证明了 §17，而 §18 则证明了 §19。\n"
+"为了让加法操作符合直觉，我们应当*定义* §8 为 §9。更广泛来说，对于任意自然数 §12，我们把 §10 定义为 §11。在Lean中，从这个定义直接衍生出的定理被命名为 §13。比如，§14 证明了 §15，§16 证明了 §17，而 §18 则证明了 §19。\n"
 "\n"
-"我们将定理记作 §20，其中定理的名称位于前面，而定理的表述则位于后面。这和之前"
-"在*假设*中的记法很像。"
+"我们写成 §20，一般格式为 §21。"
 
 #. §0: `∨`
 #. §1: `x = 0 ∨ x = 1 ∨ x = 2`
@@ -5077,10 +5039,9 @@ msgid ""
 "\n"
 "Click on \"Start\" to proceed."
 msgstr ""
-"我们已经证明了 §0；在“蕴含世界”中，我们将学习如何证明 §1。\n"
+"我们已经证明了 §0。在“蕴含世界”中，我们将学习如何证明 §1。\n"
 "\n"
-"在加法世界中，我们证明了像 §2 这样的*等式*。在这第二个教程世界中，我们将学习"
-"一些新的策略，使我们能够证明像 $x+1=4 \\implies x=3$ 这样的*蕴含*。\n"
+"在加法世界中，我们证明了像 §2 这样的*等式*。在这第二个教程世界中，我们将学习一些新策略，来证明*蕴含命题*，比如 §3\n"
 "\n"
 "我们还将学习关于自然数的两个新的基本事实，这些是皮亚诺作为公理引入的。\n"
 "\n"
@@ -5246,7 +5207,7 @@ msgstr "现在您可以使用 §0 来完成证明。"
 #. §0: `apply mul_left_cancel at «{h}»`
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:22
 msgid "You can now §0"
-msgstr ""
+msgstr "现在可以执行 §0。"
 
 #: Game/Levels/LessOrEqual/L01le_refl.lean:81
 msgid "You can probably take it from here."
@@ -5286,7 +5247,7 @@ msgstr ""
 msgid ""
 "You can read more about the §0 tactic by clicking\n"
 "on it in the top right."
-msgstr "你可以通过点击右上角的 §0 来了解更多关于 §0 策略的信息。"
+msgstr "点击右上角的 §0 即可查看这个策略的详细说明。"
 
 #. §0: `«{n}»`
 #. §1: `induction «{n}» with d hd`
@@ -5326,7 +5287,7 @@ msgstr "你现在已经学会了足够的策略来证明 §0！让我们开始�
 #. §0: `induction`
 #: Game/Levels/Multiplication/L02zero_mul.lean:28
 msgid "You should start with §0."
-msgstr ""
+msgstr "你应该从 §0 开始。"
 
 #. §0: `cases «{e}» with a`
 #: Game/Levels/LessOrEqual/L08le_total.lean:37
@@ -5341,8 +5302,7 @@ msgstr "你仍然不知道该走哪个分支，所以要做 §0。"
 msgid ""
 "You want to use §0, which you already\n"
 "proved, but you'll have to start with §1."
-msgstr ""
-"你想使用 §0，这是你已经证明过的，但你需要从对你的假设使用 `symm at` 开始。"
+msgstr "你想用已经证明过的 §0，不过得先执行 §1。"
 
 #. §0: `a = 0`
 #. §1: `x + a = x`
@@ -5650,13 +5610,14 @@ msgstr "zero_pow_zero"
 #: Game/Levels/Algorithm/L09decide2.lean:16
 #: Game/Levels/AdvAddition/L03add_left_eq_self.lean:19
 msgid "§0"
-msgstr ""
+msgstr "§0"
 
 #. §0: `cases`
 #. §1: `«{hx}»`
 #: Game/Levels/LessOrEqual/L05le_zero.lean:25
+#, fuzzy
 msgid "§0 can be used to take §1 apart."
-msgstr ""
+msgstr "可以用 §0 拆解 §1。"
 
 #. §0: `a ≤ b`
 #. §1: `∃ c, b = a + c`
@@ -5716,16 +5677,14 @@ msgid ""
 "form §12 then you can §13 if §14 is a proof\n"
 "of §15."
 msgstr ""
-"§0 是由 §1 定义的 。\n"
+"§0 是 §1 的*简写*。\n"
 "\n"
-"  这在数学上合法的原因是，如果 §2 是一个真假命题，那么 §3\n"
-"  与 §4 的逻辑相反。确实 §5 是假的，\n"
-"  §6 是真的！\n"
+"这样写在数学上是合理的，因为对于命题 §2，§3 就是 §4 的否定。\n"
+"确实，§5 为假，而 §6 为真！\n"
 "\n"
-"  这样做的结果是我们可以用处理任何 §8 的方式处理 §7。例如，\n"
-"  如果 *目标* 的形式为 §9 那么您可以用 §10取得进展；\n"
-"  如果你有一个假设 `h : a ≠ b` 那么你可以 §13 如果 §14 是\n"
-"  §15的假设。"
+"所以，你可以像处理一般的蕴含命题 §8 那样处理 §7。\n"
+"例如，如果*目标*形如 §9，可以先执行 §10。\n"
+"如果你有假设 §11，其形式为 §12，而 §14 又是 §15 的证明，就可以执行 §13。"
 
 #. §0: `a ≤ b`
 #. §1: `∃ c, b = a + c`
@@ -5749,17 +5708,18 @@ msgid ""
 "To *prove* an \"exists\" statement, use the §7 tactic.\n"
 "Let's see an example."
 msgstr ""
-"§0 是 §1 的*符号表示*。这个“倒 E”代表“存在”。所以 §2 意味着存在一个数字 §3 使"
-"得 §4。这个定义有效是因为在这个游戏中没有负数。\n"
+"§0 是 §1 的*简写*。这个“反过来的E”表示“存在”。\n"
+"所以 §2 表示存在一个自然数 §3 使得 §4。这个定义之所以成立，是因为游戏里没有负数。\n"
 "\n"
-"要*证明*一个“存在性”定理，可以使用 §5 策略。\n"
-"让我们看一个例子。"
+"在定理名称中，§5 写作 §6，是“less than or equal”（小于或等于）的缩写。\n"
+"\n"
+"要*证明*一个存在性命题，可以使用 §7 策略。我们来看一个例子。"
 
 #. §0: `nth_rw 2 [two_eq_succ_one]`
 #. §1: `rw [two_eq_succ_one]`
 #: Game/Levels/Tutorial/L08twoaddtwo.lean:23
 msgid "§0 is I think quicker than §1."
-msgstr ""
+msgstr "我觉得用 §0 比用 §1 更快。"
 
 #. §0: `add_assoc a b c`
 #. §1: `(a + b) + c = a + (b + c)`
@@ -5816,7 +5776,7 @@ msgstr ""
 #: Game/Levels/Algorithm/L06is_zero.lean:36
 #: Game/Levels/LessOrEqual/L05le_zero.lean:11
 msgid "§0 is a proof of §1."
-msgstr ""
+msgstr "§0 是 §1 的证明。"
 
 #. §0: `le_refl x`
 #. §1: `x ≤ x`
@@ -5841,7 +5801,7 @@ msgstr ""
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:11
 #: Game/Levels/AdvMultiplication/L10mul_right_eq_self.lean:11
 msgid "§0 is a proof that if §1 and §2 then §3."
-msgstr ""
+msgstr "§0 证明了如果 §1 且 §2，那么 §3。"
 
 #. §0: `le_trans x y z`
 #. §1: `x ≤ y`
@@ -5875,18 +5835,14 @@ msgid ""
 "§14; for them, this usually means that §15\n"
 "and §16."
 msgstr ""
-"§0 证明了如果 §1 和 §2 那么 §3。\n"
-"更确切地说，它是 §4 的证明。换句话说\n"
-"If §5 then (pause) if §6 then §7.\n"
+"§0 证明了如果 §1 且 §2，那么 §3。\n"
+"更准确地说，它是 §4 的证明。读作“如果 §5，那么（停顿一下）如果 §6，就有 §7”。\n"
 "\n"
-"## 关于关联性的说明\n"
+"## 关于结合方向\n"
 "\n"
-"在 Lean 中，§8 表示 §9，因为 §10 是左关联。但是\n"
-"§11 是右关联式。这意味着Lean中的 §12 表示\n"
-"§13 是传递式的。这与数学家使用\n"
-"$P\\implies Q\\implies R$ 的用法不同；对他们来说，这通常意味着 $P\\implies "
-"Q$\n"
-"和 $Q\\implies R$。"
+"在Lean中，§8 表示 §9，因为 §10 是左结合的。\n"
+"而 §11 是右结合的，所以在Lean中，§12 恰好表示 §13 具有传递性。\n"
+"数学家通常用 §14 表示 §15 和 §16 都成立。"
 
 #. §0: `le_two x`
 #. §1: `x ≤ 2`
@@ -5895,7 +5851,7 @@ msgstr ""
 #. §4: `x = 2`
 #: Game/Levels/LessOrEqual/L11le_two.lean:10
 msgid "§0 is a proof that if §1 then §2 or §3 or §4."
-msgstr ""
+msgstr "§0 证明了如果 §1，那么 §2、§3 或 §4。"
 
 #. §0: `le_one x`
 #. §1: `x ≤ 1`
@@ -5904,14 +5860,14 @@ msgstr ""
 #: Game/Levels/LessOrEqual/L10le_one.lean:10
 #: Game/Levels/AdvMultiplication/L08mul_eq_zero.lean:11
 msgid "§0 is a proof that if §1 then §2 or §3."
-msgstr ""
+msgstr "§0 证明了如果 §1，那么 §2 或 §3。"
 
 #. §0: `le_of_succ_le_succ x y`
 #. §1: `succ x ≤ succ y`
 #. §2: `x ≤ y`
 #: Game/Levels/LessOrEqual/L09le_of_succ_le_succ.lean:11
 msgid "§0 is a proof that if §1 then §2."
-msgstr ""
+msgstr "§0 证明了如果 §1，那么 §2。"
 
 #. §0: `pow_add a m n`
 #. §1: $a^{m+n}=a^ma^n.$
@@ -5919,7 +5875,7 @@ msgstr ""
 #: Game/Levels/Power/L08pow_pow.lean:16
 #, fuzzy
 msgid "§0 is a proof that §1"
-msgstr "`one_pow n` 是 $1^n=1$ 的证明。"
+msgstr "§0 证明了 §1"
 
 #. §0: `add_right_comm a b c`
 #. §1: `(a + b) + c = (a + c) + b`
@@ -5927,19 +5883,23 @@ msgstr "`one_pow n` 是 $1^n=1$ 的证明。"
 #. §3: `(a + b) + c`
 #. §4: `a + b + c = a + c + b`
 #: Game/Levels/Addition/L05add_right_comm.lean:26
+#, fuzzy
 msgid ""
 "§0 is a proof that §1\n"
 "\n"
 "In Lean, §2 means §3, so this result gets displayed\n"
 "as §4."
 msgstr ""
+"§0 证明了 §1。\n"
+"\n"
+"在Lean中，§2 表示 §3，因此这个结果会显示为 §4。"
 
 #. §0: `le_total x y`
 #. §1: `x ≤ y`
 #. §2: `y ≤ x`
 #: Game/Levels/LessOrEqual/L08le_total.lean:9
 msgid "§0 is a proof that §1 or §2."
-msgstr ""
+msgstr "§0 证明了 §1 或 §2。"
 
 #. §0: `succ_add a b`
 #. §1: `succ a + b = succ (a + b)`
@@ -5955,7 +5915,7 @@ msgstr ""
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:49
 #, fuzzy
 msgid "§0 is a proof that §1."
-msgstr "`one_pow n` 是 $1^n=1$ 的证明。"
+msgstr "§0 是 §1 的证明。"
 
 #. §0: `add_zero a`
 #. §1: `a + 0 = a`
@@ -5994,15 +5954,13 @@ msgstr ""
 "\n"
 "## 小结\n"
 "\n"
-"§2 实际上是一个函数，它接受一个数字，并返回关于那个数字的定理的证明。例如，"
-"§3 是 §4 的证明。\n"
+"§2 实际上是一个函数，它接受一个数字，并返回关于那个数字的定理的证明。例如，§3 是 §4 的证明。\n"
 "\n"
 "§5 策略会接受 §6 并尝试推断出你省略输入的数字。\n"
 "\n"
 "## 细节\n"
 "\n"
-"数学家有时将 §7 视为“一个东西”，即 $∀ n ∈ ℕ, n + 0 = n$ 的证明。这只是另一种"
-"说法，它是一个函数，可以接受任何数字 n 并返回 §9 的证明。"
+"数学家有时将 §7 视为“一个东西”，即 §8 的证明。这只是另一种说法，它是一个函数，可以接受任何数字n并返回 §9 的证明。"
 
 #. §0: `le_mul_right a b`
 #. §1: `a * b ≠ 0 → a ≤ a * b`
@@ -6115,9 +6073,7 @@ msgstr ""
 msgid ""
 "§0 is one of the\n"
 "two axioms defining exponentiation in this game."
-msgstr ""
-"`pow_zero a : a ^ 0 = 1` 是两个公理之一\n"
-"在这个游戏中定义指数。"
+msgstr "§0 是本游戏中定义乘方运算的两条公理之一。"
 
 #. §0: `pow_zero a : a ^ 0 = 1`
 #: Game/Levels/Power/L01zero_pow_zero.lean:33
@@ -6174,7 +6130,7 @@ msgstr "§0 是 §1 之后再之后的数字。"
 #. §1: `a + succ b = succ (a + b)`
 #: Game/Levels/Tutorial/L07add_succ.lean:13
 msgid "§0 is the proof of §1."
-msgstr ""
+msgstr "§0 是 §1 的证明。"
 
 #. §0: `zero_add n`
 #. §1: `0 + n = n`
@@ -6217,7 +6173,7 @@ msgstr ""
 #: Game/Levels/Algorithm/L07succ_ne_succ.lean:55
 #, fuzzy
 msgid "§0 is the proof that §1."
-msgstr "`mul_one m` 是 `m * 1 = m` 的证明。"
+msgstr "§0 是 §1 的证明。"
 
 #. §0: `zero_ne_succ n`
 #. §1: `0 ≠ succ n`
@@ -6283,13 +6239,13 @@ msgstr ""
 #. §1: `1 * m = m`
 #: Game/Levels/Multiplication/L05one_mul.lean:16
 msgid "§0 is the proof §1."
-msgstr ""
+msgstr "§0 是 §1 的证明。"
 
 #. §0: `add_sq a b`
 #. §1: $(a+b)^2=a^2+b^2+2ab.$
 #: Game/Levels/Power/L09add_sq.lean:16
 msgid "§0 is the statement that §1"
-msgstr ""
+msgstr "§0 的内容是 §1"
 
 #. §0: `add_right_cancel a b n`
 #. §1: $a+n=b+n \\implies a=b.$
@@ -6299,7 +6255,7 @@ msgstr ""
 #: Game/Levels/AdvAddition/L03add_left_eq_self.lean:14
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:11
 msgid "§0 is the theorem that §1"
-msgstr ""
+msgstr "定理 §0 表明 §1"
 
 #. §0: `add_right_eq_self x y`
 #. §1: $x + y = x\\implies y=0.$
@@ -6309,7 +6265,8 @@ msgid ""
 "§0 is the theorem that §1\n"
 "Two ways to do it spring to mind; I'll mention them when you've solved it."
 msgstr ""
-"§0 是 $x + y = x\\implies y=0$ 的定理。我想到了两种方法，等你解出来了我再提。"
+"定理 §0 表明 §1\n"
+"我想到了两种证法，等你解出来再告诉你。"
 
 #. §0: `add_left_cancel a b n`
 #. §1: $n+a=n+b\\implies a=b$
@@ -6328,12 +6285,16 @@ msgstr ""
 #. §2: `a * d = a * ? → d = ?`
 #. §3: `?`
 #: Game/Levels/AdvMultiplication/L09mul_left_cancel.lean:14
+#, fuzzy
 msgid ""
 "§0 means \"for all numbers §1, we have …\".\n"
 "\n"
 "You can treat this as §2 where §3 is a hole which will be filled in\n"
 "from context."
 msgstr ""
+"§0 表示“对于任意自然数 §1，都有……”。\n"
+"\n"
+"你可以把它看作 §2，其中 §3 是一个待填的空位，Lean会根据上下文填入相应的值。"
 
 #. §0: `∃ c, b = a + c`
 #. §1: `c`
@@ -6345,6 +6306,7 @@ msgstr ""
 #. §7: `c`
 #. §8: `hc : b = a + c`
 #: Game/Levels/LessOrEqual/L01le_refl.lean:45
+#, fuzzy
 msgid ""
 "§0 means \"there exists a number §1 such that §2 is true.\"\n"
 "\n"
@@ -6352,6 +6314,10 @@ msgid ""
 "expression. In an assumption §5, you can use §6\n"
 "to get a §7 and a proof §8."
 msgstr ""
+"§0 表示“存在一个自然数 §1，使得 §2 成立”。\n"
+"\n"
+"如果这是目标，你可以用 §3 策略指出哪个 §4 满足条件。\n"
+"如果你有假设 §5，可以用 §6 得到一个数 §7 和一个证明 §8。"
 
 #. §0: `exact`
 #: Game/Levels/Implication/L02exact2.lean:5
@@ -6363,7 +6329,7 @@ msgstr "§0 练习。"
 #. §1: `a ^ 2 = a * a`
 #: Game/Levels/Power/L05pow_two.lean:11
 msgid "§0 says that §1."
-msgstr ""
+msgstr "§0 表明 §1。"
 
 #. §0: `pow_one a`
 #. §1: `a ^ 1 = a`
@@ -6390,19 +6356,19 @@ msgstr ""
 #. §2: `«{b}»`
 #: Game/Levels/Tutorial/L05add_zero.lean:97
 msgid "§0 will change §1 into §2."
-msgstr ""
+msgstr "§0 会将 §1 改为 §2。"
 
 #. §0: `rw [one_eq_succ_zero]`
 #: Game/Levels/Tutorial/L07add_succ.lean:44
 msgid "§0 will do this."
-msgstr ""
+msgstr "用 §0 就能做到这一点。"
 
 #. §0: `add_right_comm`
 #: Game/Levels/Multiplication/L03succ_mul.lean:40
 msgid ""
 "§0, which you proved in the last level of\n"
 "Addition World, will be useful here."
-msgstr ""
+msgstr "你在加法世界最后一关证明的 §0 在这里会派上用场。"
 
 #. §0: `Add a b`
 #. §1: `a + b`
@@ -6439,16 +6405,15 @@ msgstr ""
 #. §2: `pow_zero a : a ^ 0 = 1`
 #. §3: `pow_succ a b : a ^ succ b = a ^ b * a`
 #. §4: `0 ^ 0 = 1`
-#: Game/Levels/Power/L01zero_pow_zero.lean:18
+#: Game/Levels/Power/L01zero_pow_zero.lean:19
 #, fuzzy
 msgid ""
 "§0, with notation §1, is the usual\n"
-"  exponentiation of natural numbers. Internally it is\n"
-"  defined via two axioms:\n"
+"exponentiation of natural numbers. Internally it is\n"
+"defined via two axioms:\n"
 "\n"
-"  * §2\n"
-"\n"
-"  * §3\n"
+"* §2\n"
+"* §3\n"
 "\n"
 "Note in particular that §4."
 msgstr ""
@@ -6502,7 +6467,7 @@ msgstr ""
 #: Game/Levels/AdvAddition/L02add_left_cancel.lean:19
 #: Game/Levels/AdvAddition/L04add_right_eq_self.lean:19
 msgid "§0."
-msgstr ""
+msgstr "§0。"
 
 #: Game/Levels/Implication/L08ne.lean:5
 msgid "≠"
