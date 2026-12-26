@@ -82,9 +82,14 @@ msgid ""
 "You can see §5 and §6 in the *Objects* below, which means that §7 and §8\n"
 "are numbers.\n"
 "\n"
-"We solve goals in Lean using *Tactics*, and the first tactic we're\n"
-"going to learn is called §9, which proves all theorems of the form §10.\n"
-"The name is short for \"reflexivity\".\n"
+"We solve goals in Lean using *Tactics*. You can see a list of all tactics in "
+"the\n"
+"inventory panel. To use one, enter the name of the tactic in the text box\n"
+"under the goal and press Enter or hit \"Execute\".\n"
+"\n"
+"The first tactic we're going to learn is called §9, which proves all "
+"theorems\n"
+"of the form §10. The name is short for \"reflexivity\".\n"
 "\n"
 "Prove that §11 by executing the §12 tactic."
 msgstr ""
@@ -1965,7 +1970,7 @@ msgstr ""
 #. §1: `rfl`
 #. §2: `rfl`
 #. §3: `rw`
-#: Game/Levels/Tutorial/L01rfl.lean:85
+#: Game/Levels/Tutorial/L01rfl.lean:87
 #, fuzzy
 msgid ""
 "Congratulations! You completed your first verified proof!\n"
@@ -2788,7 +2793,7 @@ msgstr "Якщо §0 і ми знаємо, що §1, тоді ми можемо 
 #. §0: $x$
 #. §1: $q$
 #. §2: $37x+q=37x+q.$
-#: Game/Levels/Tutorial/L01rfl.lean:78
+#: Game/Levels/Tutorial/L01rfl.lean:81
 #, fuzzy
 msgid "If §0 and §1 are arbitrary natural numbers, then §2"
 msgstr "Якщо §0 і §1 довільні натуральні числа, то §2"
@@ -3069,16 +3074,6 @@ msgstr ""
 "теорія нерівностей у Світі §1.\n"
 "\n"
 "Натисніть «Почати», щоб продовжити."
-
-#. §0: `rfl`
-#: Game/Levels/Tutorial/L01rfl.lean:81
-#, fuzzy
-msgid ""
-"In order to use the tactic §0 you can enter it in the text box\n"
-"under the goal and hit \"Execute\"."
-msgstr ""
-"Щоб використати тактику §0, ви можете ввести її в текстове поле\n"
-"під метою та натисніть «Виконати»."
 
 #. §0: `(a + a + 1) + (b + b + 1) = (a + b + 1) + (a + b + 1)`
 #. §1: `(a + b) + (c + d) = ((a + c) + d) + b`
@@ -4891,6 +4886,15 @@ msgstr ""
 #: Game/Levels/Tutorial.lean:20
 msgid "Tutorial World"
 msgstr "Навчальний світ"
+
+#. §0: `rfl`
+#: Game/Levels/Tutorial/L01rfl.lean:84
+#, fuzzy
+msgid ""
+"Type §0 in the text box under the goal and press Enter or hit \"Execute\"."
+msgstr ""
+"Щоб використати тактику §0, ви можете ввести її в текстове поле\n"
+"під метою та натисніть «Виконати»."
 
 #. §0: `apply eq_succ_of_ne_zero at «{ha}»`
 #: Game/Levels/AdvMultiplication/L04one_le_of_ne_zero.lean:19
