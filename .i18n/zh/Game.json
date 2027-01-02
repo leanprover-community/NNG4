@@ -44,8 +44,8 @@
  "§0 是 §1 的证明。\n\n这是表达一个正数的除数不会大于这个数的一种方式。",
  "§0 is a proof that §1.\n\n## Summary\n\n§2 is really a function, which\neats a number, and returns a proof of a theorem\nabout that number. For example §3 is\na proof that §4.\n\nThe §5 tactic will accept §6\nand will try to figure out which number you omitted\nto input.\n\n## Details\n\nA mathematician sometimes thinks of §7\nas \\\\\"one thing\\\\\", namely a proof of §8.\nThis is just another way of saying that it's a function which\ncan eat any number n and will return a proof that §9.":
  "§0 是 §1 的证明。\n\n## 小结\n\n§2 实际上是一个函数，它接受一个数字，并返回关于那个数字的定理的证明。例如，§3 是 §4 的证明。\n\n§5 策略会接受 §6 并尝试推断出你省略输入的数字。\n\n## 细节\n\n数学家有时将 §7 视为“一个东西”，即 $∀ n ∈ ℕ, n + 0 = n$ 的证明。这只是另一种说法，它是一个函数，可以接受任何数字 n 并返回 §9 的证明。",
- "§0 is a proof that §1.": "`one_pow n` 是 $1^n=1$ 的证明。",
- "§0 is a proof that §1": "`one_pow n` 是 $1^n=1$ 的证明。",
+ "$0 is a proof that $1.": "$0 是 $1 的证明。",
+ "$0 is a proof that $1": "$0 是 $1 的证明",
  "§0 is a proof that if §1 and §2 then §3.\nMore precisely, it is a proof that §4. In words,\nIf §5 then (pause) if §6 then §7.\n\n## A note on associativity\n\nIn Lean, §8 means §9, because §10 is left associative. However\n§11 is right associative. This means that §12 in Lean means\nexactly that §13 is transitive. This is different to how mathematicians use\n§14; for them, this usually means that §15\nand §16.":
  "§0 证明了如果 §1 和 §2 那么 §3。\n更确切地说，它是 §4 的证明。换句话说\nIf §5 then (pause) if §6 then §7.\n\n## 关于关联性的说明\n\n在 Lean 中，§8 表示 §9，因为 §10 是左关联。但是\n§11 是右关联式。这意味着Lean中的 §12 表示\n§13 是传递式的。这与数学家使用\n$P\\implies Q\\implies R$ 的用法不同；对他们来说，这通常意味着 $P\\implies Q$\n和 $Q\\implies R$。",
  "§0 is a proof of §1.\n\nThe reason for the name is that this lemma is \"reflexivity of §2\"":

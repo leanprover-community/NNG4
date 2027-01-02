@@ -6307,7 +6307,7 @@ msgstr ""
 #: Game/Levels/Power/L08pow_pow.lean:16
 #, fuzzy
 msgid "§0 is a proof that §1"
-msgstr "`one_pow n` є доказом того, що $1^n=1$."
+msgstr "$0 є доказом того, що $1"
 
 #. §0: `add_right_comm a b c`
 #. §1: `(a + b) + c = (a + c) + b`
@@ -6343,7 +6343,7 @@ msgstr ""
 #: Game/Levels/AdvMultiplication/L06mul_right_eq_one.lean:49
 #, fuzzy
 msgid "§0 is a proof that §1."
-msgstr "`one_pow n` є доказом того, що $1^n=1$."
+msgstr "$0 є доказом того, що $1."
 
 #. §0: `add_zero a`
 #. §1: `a + 0 = a`
